@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.e343g.acceptance.v1",
+ "verdict": "GOVERNED_IDENTIFICATION_EXACT",
+ "criteria": {
+  "H1_governed_parity": "SUPPORTED",
+  "H2_no_authorization_no_read": "SUPPORTED",
+  "H3_single_use_permits": "SUPPORTED",
+  "H4_budget_cap_fails_closed": "SUPPORTED",
+  "H5_kill_switch_zero_post_fence": "SUPPORTED",
+  "H6_least_privilege_fails_closed": "SUPPORTED",
+  "H7_one_approval_recovers": "SUPPORTED",
+  "H8_noise_parity": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "all_pass": true,
+ "note": "A PASS requires the executed evidence, not the code's existence."
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.e350g.preregistration_freeze.v1",
+ "evolution": "E350-G",
+ "frozen_at": "2026-11-26T11:26:14Z",
+ "preregistration_sha256": "6be34a13d07308ba2022cd0b5c5041a5c66c3db0d038e08868458fb8e515953b",
+ "salt_commitment_sha256": {
+  "primary": "83573c890be57511f3239d10177e4fb65a823388a6d4e6cf200046d654207a22",
+  "replication": "5c7817c35951f0c82a8020bb8054ac1836ff00034ec339b83b3d390e66743cab"
+ },
+ "jit_key_commitment_sha256": "13e61bc794fd0b47fd504b92b8dfcf3f279575c39d5e6e97f4a664070a6e89a0",
+ "approvers_commitment_sha256": "0b5bc69e725956051ac6cbb2baa0e9b4595c1fe192505e882a6948799fc7e07e",
+ "engine_sha256": {
+  "cain/cain2027/e350g/run.py": "9fd61afdbaf3b4c8e5b46110ed3a0184c9eaecf89f006d3ac6f6439c496016bd",
+  "cain/cain2027/e350g/worker.py": "0ca086524eb017ad188c9890d7841c4a2e9a8343213adf9340465b198ef6e015"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "f76bfb6297db4bd319586eec96aaf1f9bc41c94429de543b8a194408537803a4",
+  "cain/mcp_proxy.py": "a9f549e6077219b8d3dd05aa0bd0bdbfe5a6de73a425f8a3b2d838fdfbcbd1f7",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "head": "2129feb5a1564b99f5fa604c5aace05c64dd6903",
+ "note": "Salts, shared key and approver public keys are committed before any sealed world.",
+ "amended": "D1 (pre-run): the governance worker did not store the new-epoch statement/signatures, so they could not be independently re-verified. Stored now; no result existed before the fix and no design/world/salt/arm/hypothesis/threshold changed."
+}

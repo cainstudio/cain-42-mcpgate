@@ -1,0 +1,78 @@
+[
+ {
+  "seq": 1,
+  "tenant": "cain42-reg",
+  "agent": "harness",
+  "kind": "aggregate",
+  "key": "top_hosts",
+  "value": {
+   "consumed": true,
+   "decision": "ALLOW",
+   "digest": "d7b02bd29a5703c697f877e1df91874936b55df4016ac0b276aa67cdddf2f8ce"
+  },
+  "prev": "",
+  "hash": "a4e1762cb556e43bdbcde4a68f94d73ceac2a651f0f05384f0653a0a135aed9e",
+  "sig": "0acd27a36836c4f62064746ba30cfda71795b6f20a2e3d4b0632b25c4328d116583ef4493755af40c2efcba66f33f2277774430143d0d5af71d26f9368c1d10d",
+  "nonce": "76f34a0c37e9f900",
+  "created_at": 0.001,
+  "grants_authority": false,
+  "executable": false
+ },
+ {
+  "seq": 2,
+  "tenant": "cain42-reg",
+  "agent": "harness",
+  "kind": "aggregate",
+  "key": "errors",
+  "value": {
+   "consumed": true,
+   "decision": "ALLOW",
+   "digest": "863ce8ebd0ebd27530d478326d8317dbb42df660920c12c3de44559a89d01e97"
+  },
+  "prev": "a4e1762cb556e43bdbcde4a68f94d73ceac2a651f0f05384f0653a0a135aed9e",
+  "hash": "24c6c9f989a49d74aab3076304dd43f4ce9f7a49958e4f91009a892910a06e96",
+  "sig": "0443687791477303673142ebb75d8e2e3719fb6cb0cbc7785b88afabc2c6bc8c6014397032eb8ef451ecf07a5f5d8f9120ab69b0e79597540b000a1679c9dd02",
+  "nonce": "c15d85d35510e613",
+  "created_at": 0.002,
+  "grants_authority": false,
+  "executable": false
+ },
+ {
+  "seq": 3,
+  "tenant": "cain42-reg",
+  "agent": "harness",
+  "kind": "aggregate",
+  "key": "bots",
+  "value": {
+   "consumed": true,
+   "decision": "ALLOW",
+   "digest": "164a65b834703e194ac86d11706b059864a74eef852c2c003726373556252903"
+  },
+  "prev": "24c6c9f989a49d74aab3076304dd43f4ce9f7a49958e4f91009a892910a06e96",
+  "hash": "fd404b0157ebe22b082dc45e9983eb02dd299d75214fffba6c09f331f03991d1",
+  "sig": "ccfec97e03fb6d8901fd0bb07edd9f3ec96de5125be7e0c0eaa63970cf67f4b5c40d9c959739c0b6e43b61c7bf69bf0f7ba8b22f00248a9083f77b9df0bdb608",
+  "nonce": "0b883e5aebb0206a",
+  "created_at": 0.003,
+  "grants_authority": false,
+  "executable": false
+ },
+ {
+  "seq": 4,
+  "tenant": "cain42-reg",
+  "agent": "harness",
+  "kind": "aggregate",
+  "key": "paths",
+  "value": {
+   "consumed": true,
+   "decision": "ALLOW",
+   "digest": "b310f7a056556d80fd6972fcc11733b433940ddf3976c393d50a174ffe01c02d"
+  },
+  "prev": "fd404b0157ebe22b082dc45e9983eb02dd299d75214fffba6c09f331f03991d1",
+  "hash": "ae7fa6fe4c380f15e51fc3c92f3ac916f1166340f7237259f475d9e0b3d981ed",
+  "sig": "5074dd91920e402db7240f57dc88f5d11b1b14abc0a79b3a1b4dbfb7ebd6e6d9b92b9bec92ea39d68b5bda8232cc1f798860bb33dcdb6078458288dfd7508403",
+  "nonce": "7b0bdc96f09906b4",
+  "created_at": 0.004,
+  "grants_authority": false,
+  "executable": false
+ }
+]

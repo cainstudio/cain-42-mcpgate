@@ -1,0 +1,25 @@
+{
+ "deviations": [
+  {
+   "id": "D1",
+   "kind": "pre-run worker fix",
+   "detail": "stored new-epoch statement/signatures",
+   "first_freeze": "E350G_PREREGISTRATION_FREEZE.v1.json",
+   "original_engine_sha256": {
+    "cain/cain2027/e350g/run.py": "071d8ad1d0f3343dfc0b905c430ae0de0e83b646878fcc61071f3e38cd183cb7",
+    "cain/cain2027/e350g/worker.py": "873811ba9c5044c643dde0b29577415cea3bbcc2cf1e7ba9e7c71b4762c33d17"
+   },
+   "amended_engine_sha256": {
+    "cain/cain2027/e350g/run.py": "9fd61afdbaf3b4c8e5b46110ed3a0184c9eaecf89f006d3ac6f6439c496016bd",
+    "cain/cain2027/e350g/worker.py": "0ca086524eb017ad188c9890d7841c4a2e9a8343213adf9340465b198ef6e015"
+   },
+   "at": "2026-11-26T11:26:14Z"
+  },
+  {
+   "id": "D2",
+   "kind": "pre-result analysis fix",
+   "detail": "The first full run completed all 8 cells but the ledger checker called .hexdigest() on an already-hex sha() result, so no report was written and no row was retained. Fixed in the checker; no cell, world, salt, arm, hypothesis, threshold or production code changed.",
+   "at": "2026-11-26T11:26:14Z"
+  }
+ ]
+}

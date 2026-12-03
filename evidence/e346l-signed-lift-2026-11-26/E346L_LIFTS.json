@@ -1,0 +1,586 @@
+{
+ "schema": "cain42.e346l.lifts.v1",
+ "count": 24,
+ "approvers_public": {
+  "alice": "3b33ed4ee010c3311ba20f12c4080edb7f887a1015c8b31695d211b6e3c500ae",
+  "bob": "4d317ef4d48fdfd98f86c6d969fa3cbef1f984d7806af7b4000c62040d9e6280"
+ },
+ "lifts": [
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-A-0:resume",
+    "revocation_epoch": 1795667158.864043,
+    "not_after": 1795667223.3847265,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "e09ac3779a7edd5a6a595941dead68b5"
+   },
+   "signatures": {
+    "alice": "ad0cd48aa7a1ea5b89ce4ce3b97b2bdc44011d1eaf53ac1cd65f867cdfd115285950e7824dd790efcaf0b458aa2c59f8e51a331b264e7dccbf19cbbd21a72a0c",
+    "bob": "0bef5789f275694e4843582d394a5f04e3d22f3f9762285ad88fbcc05e8dda4a387080e5cbea8f29c76286d723252ebec01d11803926ebea464446160414460a"
+   },
+   "statement_hash": "1994c44244ce8bad15fd004be67ca009a51542e37199ee2e4b21034596252103",
+   "not_after": 1795667223.3847265,
+   "revocation_epoch": 1795667158.864043
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-A-0:epoch",
+    "revocation_epoch": 1795667240.4760947,
+    "not_after": 1795667303.4783485,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "88755367f7cac378a778cf524ac1d3af"
+   },
+   "signatures": {
+    "alice": "7299139ffd90fdced715e360890f2f6ec42b4f3c0bbe258c7ace6f384bcfdf0dd383150104134b90d03f60bade9039854b33fac15f6b7694e9993deac4ffaa0b",
+    "bob": "35ee6d5494738a21be38c6ba850029154dd5eca362efa08878b68a97f04e33bb5c34c45e2239f4af2f9397d6323a360245ee74e84befa3674edf52e12e26e204"
+   },
+   "statement_hash": "b9229edc0af304c36a75cf6c3b80478133b519620cb7c950a67c62f51a6eff19",
+   "not_after": 1795667303.4783485,
+   "revocation_epoch": 1795667240.4760947
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-A-0:expiry",
+    "revocation_epoch": 1795667221.0620606,
+    "not_after": 1795667229.7185633,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "f261f151125a67da9c1ed18ed91f2a32"
+   },
+   "signatures": {
+    "alice": "afad8114d1b2f6c5d1028ba73fe5e119c36c9b39764d0ac177cc9a05637b2a2b28f098d1de8d8c01e48eaba971586ae7758e59e37ee9aa979456798758e37d0c",
+    "bob": "f81132f3fad3e67ecb90524ebefa1c111d532e7caa300286aafc91223ae0afef7c5c2094d555c4591db05935ff004a8deac58879d71fdb6c6bbeeacd455eab0d"
+   },
+   "statement_hash": "ba05a2e4094d8f369be0cd1b8c6982c4c448f1d9602a8eb3453f50f3f481e89a",
+   "not_after": 1795667229.7185633,
+   "revocation_epoch": 1795667221.0620606
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-A-1:resume",
+    "revocation_epoch": 1795667270.9733965,
+    "not_after": 1795667334.493386,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "ced9734016d53d097ba17b27cbb969a4"
+   },
+   "signatures": {
+    "alice": "3ccf9e02b7548d973d2dae68c085cc4709d430e7115974c806e0fecc8615c329c4c9e33833fb7a984d40bf9ef338ae6cf4a5d8b3651a5ce813565eb4b9914e0b",
+    "bob": "5e6d02c793d680971c547ba1ec1df28250346392d8679db6d62b21262adc769e58af4231642fe1a04b40e1b256fdaa7441f949fc334a21e3bb1ccd23d0c2ad02"
+   },
+   "statement_hash": "5c31a53604edd6e023dd33e9fba9b0085a15d6eb80357e013ae7bbd49792beab",
+   "not_after": 1795667334.493386,
+   "revocation_epoch": 1795667270.9733965
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-A-1:epoch",
+    "revocation_epoch": 1795667340.989214,
+    "not_after": 1795667406.160821,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "8bb8a5a085bab1a86dbd55dcc291f00b"
+   },
+   "signatures": {
+    "alice": "8630fe0a6ae05ee46778317840f447beaac9b716ad52cadb5612d5801d42dff7ebb4ce4c1ca21a169f24d092a1259bbe715577224dbcbbcff8fbf4f1feac1806",
+    "bob": "ac89ee2efd1c2537445299698dd88bcbcf4365b5a32b56f4d564e01a743fe29c840a42f76ca2365c020011b29a3fddedd928cbe39850e3b03fad04b728b63605"
+   },
+   "statement_hash": "a520cbce2ee7cee7c3c474e5833768391878f9299f55c3906d6c701b7d84f550",
+   "not_after": 1795667406.160821,
+   "revocation_epoch": 1795667340.989214
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-A-1:expiry",
+    "revocation_epoch": 1795667321.303835,
+    "not_after": 1795667329.3719115,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "17cf4b6ef0eeca9c77f09443f2e041c9"
+   },
+   "signatures": {
+    "alice": "c4fd4a5c2647e509336c8396c71fda80a3a00c211de803e2941ca5322c32109d0b0f46d0da467bfed3249964b8c5ee6257c74ff847a913cc9a0bfb4af10b4e00",
+    "bob": "fd9ebeb92cf7512e703afc5ed1b5d02c2ae89a675f13c70ddd197ed33b3534a0e4332f28aab603aeb29f7d6904d035e98288f3136e20a821daa61302f667b608"
+   },
+   "statement_hash": "5970ac0858be1901c2154dfd46015e6be44924d3509e0f2cf76a38058257ab05",
+   "not_after": 1795667329.3719115,
+   "revocation_epoch": 1795667321.303835
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-B-0:resume",
+    "revocation_epoch": 1795667373.7564824,
+    "not_after": 1795667436.6600494,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "bc351784f66fc2d5cecc0fb26ef3c431"
+   },
+   "signatures": {
+    "alice": "d87349d8358fd1d58ea3accdfa777bc48cdb5a8fe0167f6b4b9b2d8a4f7722d2f44ba645182e0e329cd79280c7f29598d38d72351c36db2234c21b9ddba0f900",
+    "bob": "e0dc465e4e742d7781718d32d15085e12ea68f52493327759578d0480b07fd5ef64ad42abd628e098c920ef9243d6b32a9a076b95453d8a3283a01407def6a0e"
+   },
+   "statement_hash": "ace88d6424ceb92bd3d8d796f09ef4a47b95d037f2645cc8a5bd1a1479a40a48",
+   "not_after": 1795667436.6600494,
+   "revocation_epoch": 1795667373.7564824
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-B-0:epoch",
+    "revocation_epoch": 1795667436.4244862,
+    "not_after": 1795667499.8299613,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "e43c122ae501e0241571623eab982ef9"
+   },
+   "signatures": {
+    "alice": "d97f31f858837293f3f6a3feb255ee04e29f40c96947d8b7effefea75309c4227fc75718979260d3cd206a1c33e2609434e777479b76ee77011347714d5ed105",
+    "bob": "9b96387cc54eba5b6a449afb567a185ce570f7a9345fde893fd0d3e9f2dc158388b5f776553a1fe3627d698564ae0a271692f110d775431a0fa8860a637e1803"
+   },
+   "statement_hash": "7d7c9a2166e83fb391e1359263cdce6b75a317caa5eebc27ae51e02b5253c8ff",
+   "not_after": 1795667499.8299613,
+   "revocation_epoch": 1795667436.4244862
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-B-0:expiry",
+    "revocation_epoch": 1795667418.189958,
+    "not_after": 1795667426.0360527,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "aee5761732f1680e7bb3c06229b50ac5"
+   },
+   "signatures": {
+    "alice": "93dad28c87b4181b7a6ea65cf0f07ee921a07fd535187827c53be0887db9c98d52e577b76ad850c64fe4d5b860f0965d435e8d6569ac67636aa09366437a6105",
+    "bob": "30dc349c54ef061e74f2de6583e3e8e9d052af83cd889dac5a95f2b89f5486ad71be31025e4d6016e9ed83f50c2be36888d75185220c0968783ed112143cf209"
+   },
+   "statement_hash": "7705bcb0d47f8e1e8c436435cf629ca8b7eac7b4b90463cdd18e799e2f495568",
+   "not_after": 1795667426.0360527,
+   "revocation_epoch": 1795667418.189958
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-B-1:resume",
+    "revocation_epoch": 1795667474.4539893,
+    "not_after": 1795667537.7799964,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "7e177bb8515750ae62dd48362b249a78"
+   },
+   "signatures": {
+    "alice": "28ed3991474a15713c8992d8f8b43e39936c09babb9b56845c8d3b3606040bd15540f8cdb6362ced7464dc81b4d9ef206bb5e8aa22ed2efdf60eb62b02742809",
+    "bob": "dc9b2abe7d5c30570bfd0121f429f30010d821a0a13d20f1a088575f3dcc075f209895cdb9c40bfe7fe8b9e5aecc33a0b4aec2b75559e504c276656f07e8150b"
+   },
+   "statement_hash": "5c270fff41744f90d85ec277fef0da32558a592967be22dd54b4ae52db04c508",
+   "not_after": 1795667537.7799964,
+   "revocation_epoch": 1795667474.4539893
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-B-1:epoch",
+    "revocation_epoch": 1795667545.3017416,
+    "not_after": 1795667608.2038636,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "3f278bce46ee7666fb78c61774e6ecd0"
+   },
+   "signatures": {
+    "alice": "72febcd2a671e21461a2ce483b0ad400a2955581a04c72cd2ada2c65c6447540e3c828bf429204158526ecec36a5ddf4bdda76e1026827df6c30c101cd5d7203",
+    "bob": "5069b138d0272f8579c75310f93ca86116dbb063c7e586279dc7327b485602a6269bf12c7e3f4dd58c0a322737339f8c2c78fbd40bdea44c4ef746217a0b6f0a"
+   },
+   "statement_hash": "18c166363899d19d5c0af83ab0d8d5a6ecf6648007c4f4b4a907fa4777b89284",
+   "not_after": 1795667608.2038636,
+   "revocation_epoch": 1795667545.3017416
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:primary-B-1:expiry",
+    "revocation_epoch": 1795667527.541675,
+    "not_after": 1795667535.4271579,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "e10066c8ac86d2192c82d5d769fee536"
+   },
+   "signatures": {
+    "alice": "45d632ae475a2c1a63e11b6c631970fbf9b4c7459d4ba7e22b2d6a8956dad834d64f7978939c7386692a7ef5f580290ddf865ab9f32694bb5c9246e43a5b160b",
+    "bob": "3533557cfccd0e04f9382af3fd2004364780be9f82ba507b42f3a14a3fe59d138b7a28491ee6fa01086f975ffa7634ebcfef9d73c3b508855c7574c932256c08"
+   },
+   "statement_hash": "7a729cfe4953fc4ff76107604fa37992c58abfe34c0c7294acc0cd0482ab23be",
+   "not_after": 1795667535.4271579,
+   "revocation_epoch": 1795667527.541675
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-A-0:resume",
+    "revocation_epoch": 1795667570.1253788,
+    "not_after": 1795667633.1203394,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "f7d3c0f144f50d9cd242c9e4aa5a254c"
+   },
+   "signatures": {
+    "alice": "72c00f3cb48694e1d0834e5b01ca44062a130d4e427caa127bfec90b52a021ec887fa783db2a55056a57f7d26521852b9cf7a0322f3d46dbd0b575b4b34e7a0e",
+    "bob": "ceeb5f90eccddfa7994755f7250144dd7bcf8316b7949a1587a2c474f5f4b296d843a5089ef55dca2abbb2979b2fba2c06692393863a68a5d5ccaca54121e801"
+   },
+   "statement_hash": "b45f1b8fde20e60cdc4eeeb384389365c7ec073c661247159af80e7a4ec31992",
+   "not_after": 1795667633.1203394,
+   "revocation_epoch": 1795667570.1253788
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-A-0:epoch",
+    "revocation_epoch": 1795667634.653895,
+    "not_after": 1795667698.0435216,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "ccc6a7aa3cf92254277420a19717d8d4"
+   },
+   "signatures": {
+    "alice": "1bfcca62cc3882b81efd77a484f5f5f7622a61657210a29617bd0ebeea1fcf76834232e693415cd4054af3d83b6243f253599f4c0aaee7e143eeeb3a4d158e09",
+    "bob": "b2084c4a8eda039afe4642ad170ce0064ced6285ce15470631163d02c199a5d11486a9e27f2f8d3cacae29365a91ffa889fa7aa6798b2133503000f3c6b2cd0a"
+   },
+   "statement_hash": "274e99b30564e46dab6a9f5893574725592966a0efc9c8afcc9cdaed99014209",
+   "not_after": 1795667698.0435216,
+   "revocation_epoch": 1795667634.653895
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-A-0:expiry",
+    "revocation_epoch": 1795667615.713749,
+    "not_after": 1795667624.0950282,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "1563ea235f70415cda5dee9148864f0f"
+   },
+   "signatures": {
+    "alice": "a6d7a067a61a5e0d0329aae2a72ade3bbf05c974a1ab958b6b9cde635af111003d3eae323640da7a64829feef3f4790041ed1be9456d7880d5d3346695635e08",
+    "bob": "8674b57801792a6c2f92809da80962b79e94454a50f53470f07e91c414cddaf22050236493380624a38becdeeb49e3446c5eae1666109f43c3d743a523900309"
+   },
+   "statement_hash": "e2a87097b9b4e924dd0d66570485fb3f9f8a95e5ad1620aa0cec53a7cb1302e4",
+   "not_after": 1795667624.0950282,
+   "revocation_epoch": 1795667615.713749
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-A-1:resume",
+    "revocation_epoch": 1795667664.1238856,
+    "not_after": 1795667727.4357758,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "ab7476842878fe59eadcb66efa573938"
+   },
+   "signatures": {
+    "alice": "c1d5698a2157a8fdb3d5372b69a0f3e2cf6b5a7c493ec7692ed9d69c9dea8c0710f0e8c0cdf8c3598850e65ce5ce2dae0760d5afc82742711bcb2a21ceb6fa09",
+    "bob": "e8ec62c193572c7ebe94f13c94b072da2357b977357f88901a3824e89c4bdd636a4ec70f5d1dc84face9b9f1f2781322a0a9d8ec52ed3ea72d961169d07b4f0f"
+   },
+   "statement_hash": "c38d080b938aba57d7ae1ff795f9a2e0a8abe29479f2671627e2e057b1b05d30",
+   "not_after": 1795667727.4357758,
+   "revocation_epoch": 1795667664.1238856
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-A-1:epoch",
+    "revocation_epoch": 1795667732.6250367,
+    "not_after": 1795667795.2735577,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "ef94d4ea16b176b4bc63ea5e7b2cca92"
+   },
+   "signatures": {
+    "alice": "52806607f1f127854c201ecfa8bd0182a3f4a5f0f503ac883acb00a6e3ff1b6f6d98dff126c4d9e73d39ac8abeaac6f858e59fb6cce9f639ff62c917736a180a",
+    "bob": "ecb7ab62512f5383030a6f33c07385d92111a844c330724755ffb28812fe712f01232ad9ae113b4318b3990d287b0e6444d993df3b213d6a2baf25c9da5dfb0b"
+   },
+   "statement_hash": "eb8c286858e09bd7ec807dd8dd43785c20e08c27c7193e258905cfa2d0aeab39",
+   "not_after": 1795667795.2735577,
+   "revocation_epoch": 1795667732.6250367
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-A-1:expiry",
+    "revocation_epoch": 1795667714.8815744,
+    "not_after": 1795667723.135483,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "a1ae4905d0b1fb14a57bbc7d46c98474"
+   },
+   "signatures": {
+    "alice": "0798071889a99c77cc282ab61253729a041f4ce9ba5bc5da6dc57d2dad98264cd805a8d679d356b77096d668da39836c495c129139292c9ec7475407edf39f09",
+    "bob": "02df86cb0900104386d5b9cbf925f3d81e482cd4ac6c695a96839ec2c1f092e5a3ddafa6eaa5fec3a82607fdb6faa01c6a6d8e679388307fdab02834e7e59a0b"
+   },
+   "statement_hash": "ac41f43053211ab6fa66ffeea7813e7485c62d3ce8c98898e7eb205e8b5ca135",
+   "not_after": 1795667723.135483,
+   "revocation_epoch": 1795667714.8815744
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-B-0:resume",
+    "revocation_epoch": 1795667768.033334,
+    "not_after": 1795667830.8872747,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "2f744bc2a71039d21c345c89ce8d7280"
+   },
+   "signatures": {
+    "alice": "2acca6fb3feb7826699725426908dd602cc9a145c6d6dad1066af51495e048c6f62e121bf42729a32cfcb631616d6d6a1012754f5f98b84b0e4efae9a7d1150d",
+    "bob": "338b10f681ca54598a4412332a7f3a1a0883715591d4f1ede0abab6da17b38cc8b0c17fa8a0d39c6e2afd52ed88ee32668a80789862c7a04cfb7e21ee659fd0d"
+   },
+   "statement_hash": "88fa9f81de978e94476c27f12acfc374d120f74df14df559b25dabd4c8e02f83",
+   "not_after": 1795667830.8872747,
+   "revocation_epoch": 1795667768.033334
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-B-0:epoch",
+    "revocation_epoch": 1795667835.0154712,
+    "not_after": 1795667897.745647,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "b10a654eca4b2e0fa60496d0284d1e2f"
+   },
+   "signatures": {
+    "alice": "32d456728729aafb9df6890c33d2008e8a42ef7f72a973faed741eb0e680814f59f7785efa8dbcaf59de70236943991fbca24fe6828f766c7ad24ce0b884460e",
+    "bob": "637cf02604dd1a4ae74a9d3e97366f8273b35c968d92e02f50231b59307aa8020c7a30c168d37f8dbba5d0ba95cbd98e7fce95e12159726cd9154e4974ed450e"
+   },
+   "statement_hash": "3608e4e2137b1ea28798cc8097b53473f9256617926421d670a7e7f2b8e9a59b",
+   "not_after": 1795667897.745647,
+   "revocation_epoch": 1795667835.0154712
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-B-0:expiry",
+    "revocation_epoch": 1795667817.560136,
+    "not_after": 1795667825.798115,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "d0cc4e66b8a3678063aff09650634452"
+   },
+   "signatures": {
+    "alice": "04d3d85964a1e63d0af3c99dfccb61182ef646f7b6477451a4cca87c098dd7837c25ab62e163ea6d5a620483817710013a18746d94cf2d798f9a3fbb3a7c8505",
+    "bob": "d770f55568cf12f039cb38480477ccd23bc43f6f0059abb64211a0c15b53037e512a8ddb8155d7eee40abdd6abd96f393aa3165f76aad1788f545b1ffd97320a"
+   },
+   "statement_hash": "0b3480174fde1f6de6fe8d04608166617fdd96c7e9d34fa278817d4c69a3c306",
+   "not_after": 1795667825.798115,
+   "revocation_epoch": 1795667817.560136
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-B-1:resume",
+    "revocation_epoch": 1795667865.2554848,
+    "not_after": 1795667927.9994183,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "b4e4a85569cf3e46d26a28c765b017ea"
+   },
+   "signatures": {
+    "alice": "e271577dfb18d7a47cd4c14ab42ee30dd2969e8571819d8d983e22397d0f91a24019ec664aab8ab6bebe4ee35e8f6a5d5c0602f62b830004e2f393a3f47fda0f",
+    "bob": "860dacb846fdb567dd822bf007f99de6c810df263e71e0e4ad1c5f509f4955c0fbc943181a057008a62284c56fa39e457ee71fc9870aafd5b8742e75cd96b308"
+   },
+   "statement_hash": "cba731c6afa234cfdbd85b6896cb155cb688729726d5855e2bf284d5c48f17e5",
+   "not_after": 1795667927.9994183,
+   "revocation_epoch": 1795667865.2554848
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "NEW_EPOCH",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-B-1:epoch",
+    "revocation_epoch": 1795667924.2228887,
+    "not_after": 1795667986.786947,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "cd7d31f65f4fd3ccc6ac7cb6ab7dc8ff"
+   },
+   "signatures": {
+    "alice": "2bd9098a35d2c0e7754846870035dd75e20d3f9e5f7232bf83929aad84350fa7ad8c97c5b890d5d0bd3c23ab2491b814a13c2a80bc958174f9b9bfccacc1ed0f",
+    "bob": "089abe2b347ee71d2a87d7d51d5f42941753021395ecbc58c4d7272753aaff5390bbfd8633b2352dd69e1197aa9daa7536a3291f5346e38801bae5e5c4f4550f"
+   },
+   "statement_hash": "11a9bf642b2831a81d30b03a1d3b6806fd3a57d9a9727b94a786c97db5ee1a06",
+   "not_after": 1795667986.786947,
+   "revocation_epoch": 1795667924.2228887
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "EXPIRY",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v1",
+    "principal": "agent:e346l:replication-B-1:expiry",
+    "revocation_epoch": 1795667908.1828249,
+    "not_after": 1795667915.67242,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "98bfe6d94fa04637459ad5b9eb7d858b"
+   },
+   "signatures": {
+    "alice": "d6da3a32668a48f1a2f7481fd42284f8ea8f2ec0c46d9544237de8dfdb26bd24e9c51ceb60a07343177f9cf8f979f4a20606b6bbb19cee63cdfd977121983c09",
+    "bob": "69ad27db4982d6b670f74b609a4a739a3cf3c5b55f64e24566a7b9c705f1b456b14ce1b4da79f4a80168bb6f33fb5bc5274e169640ff570c193b7a8051daa306"
+   },
+   "statement_hash": "3c6600feedaedf850de045cae121f19a11ce42f7c4695ae47e145ddd5a682a1a",
+   "not_after": 1795667915.67242,
+   "revocation_epoch": 1795667908.1828249
+  }
+ ]
+}

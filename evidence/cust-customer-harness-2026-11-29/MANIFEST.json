@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.cust.manifest.v1",
+ "name": "cust-customer-harness-2026-11-29",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "created_at": "2026-11-29T00:00:00Z",
+ "verifier": "verify_cust_offline.py",
+ "pubkey_ed25519": "32651aeef05069c57a4ea49e14f482372ef89b424ccf5322c12765e741dc2278",
+ "files": {
+  "BUNDLE.json": "34f07e7395432a3aff04c50c414b63db5f252ac2bad01a06b546842870edd0bd",
+  "MEMORY.json": "e06a00aab47f4aec9175cacabb4ae0c62e284be71661d58d146b4bde7c2ef65a",
+  "REPORT.md": "5caad6c5e0d3788f64811211974c6d6ab2dadccadd93153dac4b235f8a881423",
+  "policy.json": "d96a42fe1b7dd8b0631f93381b22e96d88bb1f1bd8118fd2b562519af0586958",
+  "verify_cust_offline.py": "e70c7bda44089e3e06214a58eae2227b52dc46c6ddeb92ff7e232d513c49aa8e"
+ },
+ "merkle_root": "3c220cf90639e397c20353c964b6278dedc8d46b9683d8fb58df266dba4703d8",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "signature": "13ecd2c633b3fb192c4a5e8a22b3049194745947cbaa1d844136faa8a7562da5e2802530cd15cd986de6ce090600579a668f13f4e5bfd0c61f6f17a59066a100"
+}

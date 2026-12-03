@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.e350g.publication.v1",
+ "evolution": "E350-G",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T11:34:28Z",
+ "verdict": "LIFT_GOVERNANCE_BOUNDED",
+ "merkle_root": "4e8d644a8f493a8af6811aefe08bd84442d9144e891638397efd58c39bdaf84a",
+ "seal": "OMEGA-000000351",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e350g.html",
+  "mcpgate": "https://mcpgate.online/e350g.html",
+  "clawx": "https://clawx.click/e350g.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e350g_offline.py",
+ "verifier_checks": "36/36",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "Approver keys are study-generated Ed25519 keys; real identity, hardware tokens and KMS are not solved.",
+  "The lift budget is policy (1 per epoch by default) and the window is capped at 300 s; neither is a proof of the right policy.",
+  "The reason and ticket are recorded, not validated against an external ticketing system.",
+  "The ledger chain detects edits in the study verifier; SQLite itself is not tamper-proof.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "production_change": "v2 lift statement (reason+ticket), 1 lift per epoch, hash-chained ledger; default unchanged"
+}

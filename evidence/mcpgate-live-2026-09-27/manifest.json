@@ -1,0 +1,33 @@
+{
+ "classification": "MEASURED: authorizations committed by the LIVE 4-region cluster cain-mr-02; every call sent over HTTP through the MCPGate proxy to a separate MCP server process; 'forwarded' taken from the server's own execution log; self-attested",
+ "cluster_id": "cain-mr-02",
+ "files": {
+  "calls.json": "d841d64bd89933e273487790396ffec5a930bf9c668348248ade276f19443cbf",
+  "cluster_commits.json": "bc6e2e943078d49362271c59bc81fd9008545d0e286d34f2269823e85bc69727",
+  "gate_proofs.json": "bbba0255296226ee3bf5d0856e49a20f6977ee5993f3d7cfdde9f45f3cf8d644",
+  "mcp_server_executed.json": "460a1fb18f541c589126001227ec36760a7ba9db1347aa13b1cbc63125bb6747",
+  "membership.json": "cf75cf5cac0d4792e5bd4e3e4108053bedf71e7d424d9c4a05a022fcc8e0bde2",
+  "sandbox_state.json": "330497767c74fbc71b87fea5226395091f13d7ab7d9e90f3e67a42cea739be87",
+  "verifiers/cain_proof_verify.py": "ef27973261eb2fd0e4d262db4dfd2ccdbf39c00df4d89a37ffda897205bde362",
+  "verifiers/verify_dag_bundle.py": "f544555b9275d412bdd2b459cf780d351058b3755792f44dfb7f8377a5d58fd5",
+  "verifiers/verify_pbft_qc_bundle.py": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+ },
+ "generated_at": "2026-09-27T02:57:57Z",
+ "manifest_signature_b64": "j4vY6cABQ4knjb+q23hJZ8+enq3a27j+b6cMwWrNAR2VjvXn3l1AFqVqGv6AUQoE1/hGr/FVSBDU7Bmi2kwEBw==",
+ "not_claimed": [
+  "the hosted cainstudio.online gateway enforcing this gate for customer tool calls",
+  "a customer MCP server (the downstream is a sandbox key-value server)",
+  "hardware attestation (the context's attestation field is a declared hash)",
+  "independent operators or providers",
+  "third-party review"
+ ],
+ "package": "CAIN42-PROOF-PACKAGE/v1",
+ "package_public_key_b64": "xUskYMZKgX/ZDOtRwguDEGMauaN537qkwO6EM5wJVFM=",
+ "run_problems": [],
+ "source_commitment": {
+  "cluster_git_commit": "521f84c0456bf118645722073f09df140167b16b",
+  "cluster_image_id": "sha256:3fb3e6f9eb8770c5db09c98de62d854e89b1a806b88593de04380c553df27e7a",
+  "gateway_git_commit": "73b9012814ecc51b0b1d7f8f71c4da52f42472fb",
+  "note": "source not published"
+ }
+}

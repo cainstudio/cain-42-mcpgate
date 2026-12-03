@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.e357a.acceptance.v1",
+ "verdict": "ANCHOR_BEFORE_ACCEPT",
+ "criteria": {
+  "H1_anchored_lifts_accepted": "SUPPORTED",
+  "H2_receipts_verify_offline": "SUPPORTED",
+  "H3_anchor_down_fails_closed": "SUPPORTED",
+  "H4_unanchored_opt_out": "SUPPORTED",
+  "H5_ledger_chain": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "all_pass": true
+}

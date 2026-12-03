@@ -1,0 +1,58 @@
+[
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "pay-0",
+  "sequence": 54
+ },
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "pay-1",
+  "sequence": 55
+ },
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "pay-2",
+  "sequence": 56
+ },
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "pay-3",
+  "sequence": 57
+ },
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "escalate",
+  "sequence": 58
+ },
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "expiring",
+  "sequence": 59
+ },
+ {
+  "cluster_id": "cain-mr-02",
+  "entry": "cain-mr2-node-1",
+  "fetched_from": "cain-mr2-node-3",
+  "rid": "sub",
+  "sequence": 60
+ },
+ {
+  "cluster_id": "cain-mr-01",
+  "entry": "cain-mr-node-1",
+  "fetched_from": "cain-mr-node-3",
+  "rid": "other-cluster",
+  "sequence": 3420
+ }
+]

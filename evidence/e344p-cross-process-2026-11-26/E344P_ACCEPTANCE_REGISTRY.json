@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.e344p.acceptance.v1",
+ "verdict": "NOT_SUPPORTED",
+ "criteria": {
+  "H1_cross_process_parity": "SUPPORTED",
+  "H2_cross_process_replay_refused": "SUPPORTED",
+  "H3_cross_process_kill_zero_post_fence": "NOT_SUPPORTED",
+  "H4_shared_budget_fails_closed": "SUPPORTED",
+  "H5_shared_ledger_integrity": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "all_pass": false,
+ "note": "A PASS requires executed evidence, not the code's existence."
+}

@@ -1,0 +1,7 @@
+{
+ "revealed_at": "2026-11-26T04:04:36Z",
+ "primary": "8f83bae2bb5a5ec4d33371caba082df01aafb424c98e966e187da7780f2566a2",
+ "replication": "f5317965f8ea1db283733e271e7f808250bae61f7799e74010e3aa9eaa3c2f7e",
+ "jit_key_commitment_sha256": "3a0be96624862d47e7c582a5330ab03580080d855913eecb02cace94ddbee9df",
+ "note": "Salts are published after the run. The shared JIT signing key is NOT published; only its commitment is."
+}

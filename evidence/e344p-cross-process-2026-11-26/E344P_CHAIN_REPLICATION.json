@@ -1,0 +1,25 @@
+{
+ "salt": "replication",
+ "chain": [
+  {
+   "i": 0,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "bb51a6114210b8c0085a858efb09db4477c7377992bfaa2334130c4a39e3c52e"
+  },
+  {
+   "i": 1,
+   "prev": "bb51a6114210b8c0085a858efb09db4477c7377992bfaa2334130c4a39e3c52e",
+   "hash": "45cfb096701199547f2de5df47deecd4a233f8cf0260d6333e3cccd8a41bf6b7"
+  },
+  {
+   "i": 2,
+   "prev": "45cfb096701199547f2de5df47deecd4a233f8cf0260d6333e3cccd8a41bf6b7",
+   "hash": "63c5ac84990e7acfcc27de26e174d31b928d0df43e741615636b9cbcf8d9e90c"
+  },
+  {
+   "i": 3,
+   "prev": "63c5ac84990e7acfcc27de26e174d31b928d0df43e741615636b9cbcf8d9e90c",
+   "hash": "28abdc81111207dd65bfd68fffefa7d1052f9b98b3659065a73afb9dfa63aa2f"
+  }
+ ]
+}

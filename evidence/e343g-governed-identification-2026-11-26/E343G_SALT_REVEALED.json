@@ -1,0 +1,6 @@
+{
+ "revealed_at": "2026-11-26T03:10:13Z",
+ "primary": "6f7618e50da9a39a3edb91e08bc71c76aa1da1488b39ec720dd24b3a455035c4",
+ "replication": "00b659a0422e91efc5f19922b885d68076d6aecfcd0cc1b2caf86f3b17ef60b7",
+ "note": "Published after the sealed run; each value's SHA-256 equals the preregistration commitment."
+}

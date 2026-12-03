@@ -1,0 +1,36 @@
+{
+ "schema": "cain42.e357a.publication.v1",
+ "evolution": "E357-A",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T12:57:28Z",
+ "verdict": "ANCHOR_BEFORE_ACCEPT",
+ "merkle_root": "b58a07252b49daeb457a37bae6ffc7da225fb18f86ea976d4451b3d06206936b",
+ "seal": "OMEGA-000000372",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e357a.html",
+  "mcpgate": "https://mcpgate.online/e357a.html",
+  "clawx": "https://clawx.click/e357a.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e357a_offline.py",
+ "verifier_checks": "23/23",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; the receipts are verifiable offline.",
+  "The production gate trusts the QaaS response (HTTPS + verdict + digest); the study re-verifies the receipt offline.",
+  "The cluster is cain-mr-03, quarantined for customer anchoring; this is a study anchor, not a customer anchor or a safety claim.",
+  "A per-lift anchor adds the live notarization latency to every accepted lift; no latency SLA is claimed.",
+  "The API key is read from .env and is never written to the report or bundle.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "anchor": {
+  "sequences": [
+   804521,
+   804528,
+   804535
+  ],
+  "cluster": "cain-mr-03"
+ }
+}

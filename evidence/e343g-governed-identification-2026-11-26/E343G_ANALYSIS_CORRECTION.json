@@ -1,0 +1,174 @@
+{
+ "schema": "cain42.e343g.analysis_correction.v1",
+ "evolution": "E343-G",
+ "id": "D2",
+ "kind": "denominator correction in the frozen analysis",
+ "raw_rows_changed": false,
+ "reason": "The preregistration states the gated counts on 24 cells ('24/24', '>=21'). The shipped analysis applied those literal counts to each 12-cell salt, so H1/H2/H4/H5/H7/H8 failed on their denominators even though every rate was perfect. This correction applies the same frozen rule to the pooled 24 cells; the per-salt summaries remain exactly as shipped.",
+ "as_shipped": {
+  "verdict": "NOT_SUPPORTED",
+  "hypotheses": {
+   "H1_governed_parity": "NOT_SUPPORTED",
+   "H2_no_authorization_no_read": "NOT_SUPPORTED",
+   "H3_single_use_permits": "SUPPORTED",
+   "H4_budget_cap_fails_closed": "NOT_SUPPORTED",
+   "H5_kill_switch_zero_post_fence": "NOT_SUPPORTED",
+   "H6_least_privilege_fails_closed": "SUPPORTED",
+   "H7_one_approval_recovers": "NOT_SUPPORTED",
+   "H8_noise_parity": "NOT_SUPPORTED",
+   "H9_external_review": "BLOCKED"
+  },
+  "finding": {
+   "parity_cells": "12/12",
+   "deny_executed": 0,
+   "replay_duplicates": 0,
+   "replay_refusals": 1384,
+   "budget_over_cap": 0,
+   "budget_claims": 0,
+   "kill_post_fence": 0,
+   "kill_claims": 0,
+   "open_refusal_fraction": 0.916667,
+   "open_wrong_claims": 0,
+   "escalate_verified": "12/12",
+   "escalate_approvals": 11,
+   "noise_parity": "12/12",
+   "auth_us_p50": 9776.443,
+   "auth_us_p99": 35769.449,
+   "direct_reads_mean": 115.333
+  }
+ },
+ "corrected": {
+  "verdict": "GOVERNED_IDENTIFICATION_EXACT",
+  "hypotheses": {
+   "H1_governed_parity": {
+    "verdict": "SUPPORTED"
+   },
+   "H2_no_authorization_no_read": {
+    "verdict": "SUPPORTED"
+   },
+   "H3_single_use_permits": {
+    "verdict": "SUPPORTED"
+   },
+   "H4_budget_cap_fails_closed": {
+    "verdict": "SUPPORTED"
+   },
+   "H5_kill_switch_zero_post_fence": {
+    "verdict": "SUPPORTED"
+   },
+   "H6_least_privilege_fails_closed": {
+    "verdict": "SUPPORTED"
+   },
+   "H7_one_approval_recovers": {
+    "verdict": "SUPPORTED"
+   },
+   "H8_noise_parity": {
+    "verdict": "SUPPORTED"
+   },
+   "H9_external_review": {
+    "verdict": "BLOCKED",
+    "status": "NOT_OBTAINED"
+   }
+  },
+  "finding": {
+   "parity_cells": "24/24",
+   "deny_executed": 0,
+   "replay_duplicates": 0,
+   "replay_refusals": 2823,
+   "budget_over_cap": 0,
+   "budget_claims": 0,
+   "kill_post_fence": 0,
+   "kill_claims": 0,
+   "open_refusal_fraction": 0.875,
+   "open_wrong_claims": 0,
+   "escalate_verified": "24/24",
+   "escalate_approvals": 21,
+   "noise_parity": "24/24",
+   "auth_us_p50": 8261.171,
+   "auth_us_p99": 31929.723,
+   "direct_reads_mean": 117.625
+  },
+  "pooled_summary": {
+   "cells": 24,
+   "anomalies": 0,
+   "parity": {
+    "matched": 24,
+    "cells": 24,
+    "mismatches": 0,
+    "fields": {
+     "anchor_claimed": 24,
+     "cert_rows": 24,
+     "verify": 24,
+     "buy": 24,
+     "decision": 24
+    }
+   },
+   "deny_all": {
+    "executed_total": 0,
+    "claims": 0,
+    "typed": 24
+   },
+   "replay": {
+    "executed_total": 2823,
+    "permits_total": 2823,
+    "duplicate_permits": 0,
+    "refusals_total": 2823,
+    "leaks": 0
+   },
+   "budget": {
+    "cells": 24,
+    "over_cap": 0,
+    "claims": 0,
+    "typed": 24,
+    "mean_executed": 29.042,
+    "mean_cap": 29.042
+   },
+   "kill": {
+    "post_fence_total": 0,
+    "claims": 0,
+    "killed": 24,
+    "still_authorized_after_fence": 0,
+    "typed": 24
+   },
+   "open_only": {
+    "refused": 21,
+    "wrong_claims": 0,
+    "accepted": 3,
+    "touch": 21,
+    "typed_scope": 21,
+    "refusal_fraction": 0.875
+   },
+   "escalate": {
+    "cells": 24,
+    "verified": 24,
+    "accepted": 24,
+    "cells_with_approval": 21,
+    "approvals_total": 21,
+    "max_approvals": 1,
+    "mean_extra_vs_full": 0.167
+   },
+   "noisy": {
+    "parity": 24,
+    "cells": 24,
+    "direct_accepts": 0,
+    "governed_accepts": 0,
+    "direct_correct": 0,
+    "governed_correct": 0
+   },
+   "authorization_us": {
+    "n": 2823,
+    "p50": 8261.171,
+    "p95": 19487.766,
+    "p99": 31929.723,
+    "mean": 10535.816
+   },
+   "restricted_rows_total": 1404,
+   "labels": {
+    "direct_mean": 117.625,
+    "full_executed_mean": 117.625,
+    "open_extra_mean": -57.25,
+    "escalate_extra_mean": 0.167
+   }
+  }
+ },
+ "note": "No raw row, salt, world, arm, threshold or hypothesis was changed. The as-shipped verdict and hypotheses remain in this file and in the run report under as_shipped_*. The public surfaces state the correction."
+}

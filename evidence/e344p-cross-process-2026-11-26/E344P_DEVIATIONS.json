@@ -1,0 +1,27 @@
+{
+ "deviations": [
+  {
+   "id": "D1",
+   "kind": "harness metric fix after the first completed launch",
+   "detail": "The shared nonce ledger was counted as net rows; the issuer deletes expired nonces (30 s TTL), so rows were pruned during the 214 s run and deltas went negative. The frozen H2/H5 row-delta clauses could not hold by construction. The TTL is now 3600 s for the run; no design, salt, arm, hypothesis or threshold changed.",
+   "first_freeze": "E344P_PREREGISTRATION_FREEZE.v1.json",
+   "original_engine_sha256": {
+    "cain/cain2027/e344p/run.py": "da07db6b7407c6da01a3968940a08d884ca0b6357b1cde8fdf291450b492368c",
+    "cain/cain2027/e344p/worker.py": "3e32990198eb0e3f7217adf06e36039add0324f0f566be417ebf9c4334d5a142",
+    "cain/cain2027/e344p/shared.py": "1a2c05e302f0cddfce2f612e27ceb8049182b7701b3de89f2d0fc58a86adb6a0"
+   },
+   "amended_engine_sha256": {
+    "cain/cain2027/e344p/run.py": "b112b3ddbd80d34b6d78fadc0fa4e77dd4dee399b36c9e022827f5044940f7fa",
+    "cain/cain2027/e344p/worker.py": "3e32990198eb0e3f7217adf06e36039add0324f0f566be417ebf9c4334d5a142",
+    "cain/cain2027/e344p/shared.py": "1a2c05e302f0cddfce2f612e27ceb8049182b7701b3de89f2d0fc58a86adb6a0"
+   },
+   "at": "2026-11-26T03:30:57Z"
+  },
+  {
+   "id": "D2",
+   "kind": "reporting-only text correction after the sealed run",
+   "detail": "The H3 result is a genuine negative: the supervisor killed 8/8, but 3/8 cells executed 6, 55 and 74 reads after the fence before the worker's cached containment view updated (135 total). The pre-written summary text assumed 0 and has been corrected; the measured containment-lag limit was added. No raw row, hypothesis, threshold, arm or verdict changed.",
+   "at": "2026-11-26T03:36:00Z"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.e346l.preregistration.v1",
+ "evolution": "E346-L",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "designation": "E346-L. The E346 identifier belongs to the concurrent exact-minimum certificate study. This signed-lift study is a suffix designation with its own package, bundle, page, claim and block.",
+ "written_at": "2026-11-26T04:23:49Z",
+ "head_at_freeze": "f431e401a13cef9f3349ade13c2ba3c946eea1aa",
+ "title": "Signed, Time-Boxed Revocation Lifts",
+ "question": "E345-R made revocation immediate but permanent. Can two distinct external approvers reverse a kill for a bounded window, bound to the exact epoch, with an automatic re-lapse and refusal of every malformed approval?",
+ "motivation": "A permanent kill with no governed recovery is operationally brittle: a false positive can only be fixed by a new principal. A two-person, signed, time-boxed lift is the recovery primitive the trust fabric needs, and it must fail closed on one approval, a wrong signer, self-approval, an over-long window, replay after a new revocation, and expiry.",
+ "design": {
+  "grammars": {
+   "A": [
+    8,
+    3,
+    3
+   ],
+   "B": [
+    9,
+    4,
+    3
+   ]
+  },
+  "worlds_per_grammar_per_salt": 2,
+  "salts": 2,
+  "cells": 8,
+  "boundary": "production interceptor/JIT issuer with CAIN_JIT_REVOCATION_ENFORCE=1 and CAIN_JIT_LIFT_APPROVERS; two OS processes on one host sharing SQLite",
+  "arms": {
+   "PARITY": "no revocation",
+   "RESUME": "pause -> revoke -> two-approver 60 s lift -> continue",
+   "ONE": "one approval",
+   "WRONG": "one bad signature",
+   "SELF": "principal as approver",
+   "OVER": "window above 300 s",
+   "EXPIRY": "5 s lift then re-lapse",
+   "NEW_EPOCH": "lift then a new revocation, then replay the old statement"
+  },
+  "verdict_rule": "SIGNED_TIMEBOXED_LIFT iff on the pooled 8 cells: RESUME lifts 8/8 and completes with 8/8 parity; PARITY 8/8; ONE refused 8/8 and probe denied; WRONG refused 8/8 and denied; SELF and OVER refused 8/8 each and denied; EXPIRY valid before, re-lapsed after 8/8; NEW_EPOCH replay refused EPOCH_MISMATCH 8/8 and denied. H8 external review is BLOCKED.",
+  "external": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_signed_lift_resumes": "two approvers lift a live revocation and the paused worker completes with exact parity in 8/8",
+  "H2_parity": "the non-revoked worker matches the in-process run in 8/8",
+  "H3_one_approval_refused": "one approval is refused NEED_TWO_DISTINCT_APPROVERS and the principal stays denied in 8/8",
+  "H4_wrong_signer_refused": "a bad signature is refused and the principal stays denied in 8/8",
+  "H5_expiry_relapses": "a 5 s lift is valid before and the principal is revoked again after 8/8",
+  "H6_new_epoch_invalidates": "a lift does not survive a new revocation; replay is refused EPOCH_MISMATCH and the principal stays denied in 8/8",
+  "H7_self_and_over_window_refused": "self-approval and an over-300 s window are refused and denied in 8/8 each",
+  "H8_external_review": "an external reviewer has not reviewed this study (BLOCKED)"
+ },
+ "salt_commitment_sha256": {
+  "primary": "1b990b6a4e563b04df9856e8e5eb5d5785ade2e54bf2cbcfd9dd9457f8baf89c",
+  "replication": "815f9b7f075008f00c1dd54ee538e73fdda776e2d994fee26888520a7953c743"
+ },
+ "jit_key_commitment_sha256": "3cea6feb152a2e9467ee2f0835ccb7e683e5c43bd4b7f28633e866bb2c9d87bd",
+ "approvers_commitment_sha256": "395fa295109956072494620a35223666abcfaf7aa6401021322cb3c02e92b401",
+ "engine_sha256": {
+  "cain/cain2027/e346l/run.py": "5f6d03af3ca9ad70ce94301dd04de224adf0089c7fca1b9f5d91149b127ad537",
+  "cain/cain2027/e346l/worker.py": "16289e1a7ab1deea528e3d5dbf8096a8709f1dcb2bb35e9d682312a91f0a4211"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "449b226b628e72124987a2a16729b66b7ef80bd69d9f6bcac1d14a043d56dbf8",
+  "cain/mcp_proxy.py": "a9f549e6077219b8d3dd05aa0bd0bdbfe5a6de73a425f8a3b2d838fdfbcbd1f7",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "safety": {
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "weights_changed": 0,
+  "production_mutation": "opt-in lift verification; default unchanged; loopback/one host"
+ }
+}

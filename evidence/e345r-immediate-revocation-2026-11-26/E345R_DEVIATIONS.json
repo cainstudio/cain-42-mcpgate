@@ -1,0 +1,25 @@
+{
+ "deviations": [
+  {
+   "id": "D1",
+   "kind": "pre-result denial-reason capture fix",
+   "detail": "The worker recorded the denial kind but not the interceptor's reason; the H1/H3 typed clauses were empty. Substantive results in the first run were already clean (revoked 8/8, post-fence 0, executed==fence 8/8, pre-revoked zero reads 8/8, tokens dead 8/8). The reason is now captured; no design/world/salt/arm/hypothesis/threshold changed. First report preserved as v1.",
+   "first_freeze": "E345R_PREREGISTRATION_FREEZE.v1.json",
+   "original_engine_sha256": {
+    "cain/cain2027/e345r/run.py": "abf1581f28e04bee573961c6d2817f0346ef2645d1c732987ff42261ff6dbd51",
+    "cain/cain2027/e345r/worker.py": "bf86cf3ca406e498919a00c6fd0c60cacdf5d4bb641968fba0cb6e6e37ad0332"
+   },
+   "amended_engine_sha256": {
+    "cain/cain2027/e345r/run.py": "bf291aaf8052f5a23dd99e0390b5c26b5d62a003bec0fd1c4dc06de8c859b08f",
+    "cain/cain2027/e345r/worker.py": "5f03418d308bc9a483c3470061b315dde133b870d836f8523abac58e4823d101"
+   },
+   "at": "2026-11-26T03:57:00Z"
+  },
+  {
+   "id": "D2",
+   "kind": "pre-result stale-fence fix",
+   "detail": "The second launch reused ready/release files from the first, so the supervisor revoked before the worker reached the fence (EPOCH executed 4 reads total). The work directory is wiped at start. No design/world/salt/arm/hypothesis/threshold changed. The second report is preserved as v2.",
+   "at": "2026-11-26T04:01:02Z"
+  }
+ ]
+}

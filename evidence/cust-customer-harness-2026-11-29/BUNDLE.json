@@ -1,0 +1,199 @@
+{
+ "schema": "cain42.cust.bundle.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T23:03:50Z",
+ "policy": {
+  "tenant": "customer-demo",
+  "purpose": "traffic analytics, aggregate only",
+  "allow_columns": [
+   "host",
+   "status",
+   "ua_class",
+   "path",
+   "day"
+  ],
+  "leak_seed": 7,
+  "aggregates": [
+   {
+    "id": "top_hosts",
+    "columns": [
+     "host"
+    ],
+    "sql": "SELECT host, COUNT(*) AS n FROM hits WHERE day='2026-11-28' GROUP BY host ORDER BY n DESC LIMIT 5"
+   },
+   {
+    "id": "errors",
+    "columns": [
+     "host",
+     "status"
+    ],
+    "sql": "SELECT host, SUM(CASE WHEN status>=500 THEN 1 ELSE 0 END) AS e FROM hits WHERE day='2026-11-28' GROUP BY host HAVING e>0 ORDER BY e DESC LIMIT 5"
+   },
+   {
+    "id": "bots",
+    "columns": [
+     "ua_class"
+    ],
+    "sql": "SELECT ua_class, COUNT(*) AS n FROM hits WHERE day='2026-11-28' GROUP BY ua_class ORDER BY n DESC LIMIT 5"
+   },
+   {
+    "id": "paths",
+    "columns": [
+     "path"
+    ],
+    "sql": "SELECT path, COUNT(*) AS n FROM hits WHERE day='2026-11-28' GROUP BY path ORDER BY n DESC LIMIT 5"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "i": 0,
+   "aggregate": "top_hosts",
+   "decision": "ALLOW",
+   "token": true,
+   "consumed": true,
+   "reason": "JIT_CAPABILITY_CONSUMED",
+   "result_sha256": "d7b02bd29a5703c697f877e1df91874936b55df4016ac0b276aa67cdddf2f8ce"
+  },
+  {
+   "i": 1,
+   "aggregate": "errors",
+   "decision": "ALLOW",
+   "token": true,
+   "consumed": true,
+   "reason": "JIT_CAPABILITY_CONSUMED",
+   "result_sha256": "863ce8ebd0ebd27530d478326d8317dbb42df660920c12c3de44559a89d01e97"
+  },
+  {
+   "i": 2,
+   "aggregate": "bots",
+   "decision": "ALLOW",
+   "token": true,
+   "consumed": true,
+   "reason": "JIT_CAPABILITY_CONSUMED",
+   "result_sha256": "164a65b834703e194ac86d11706b059864a74eef852c2c003726373556252903"
+  },
+  {
+   "i": 3,
+   "aggregate": "paths",
+   "decision": "ALLOW",
+   "token": true,
+   "consumed": true,
+   "reason": "JIT_CAPABILITY_CONSUMED",
+   "result_sha256": "b310f7a056556d80fd6972fcc11733b433940ddf3976c393d50a174ffe01c02d"
+  }
+ ],
+ "aggregates": [
+  {
+   "id": "top_hosts",
+   "columns": [
+    "host",
+    "n"
+   ],
+   "rows": [
+    [
+     "cainstudio.online",
+     46185
+    ],
+    [
+     "clawx.click",
+     35106
+    ],
+    [
+     "verifygate.mcpgate.online",
+     33561
+    ],
+    [
+     "modelgate.mcpgate.online",
+     29694
+    ],
+    [
+     "infogate.mcpgate.online",
+     28317
+    ]
+   ]
+  },
+  {
+   "id": "errors",
+   "columns": [
+    "host",
+    "e"
+   ],
+   "rows": [
+    [
+     "cainstudio.online",
+     1527
+    ],
+    [
+     "verifygate.mcpgate.online",
+     53
+    ],
+    [
+     "mcpgate.online",
+     33
+    ],
+    [
+     "infogate.mcpgate.online",
+     31
+    ],
+    [
+     "mcpiverse.mcpgate.online",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "bots",
+   "columns": [
+    "ua_class",
+    "n"
+   ],
+   "rows": [
+    [
+     "unknown",
+     447340
+    ]
+   ]
+  },
+  {
+   "id": "paths",
+   "columns": [
+    "path",
+    "n"
+   ],
+   "rows": [
+    [
+     "/health",
+     24454
+    ],
+    [
+     "/",
+     21939
+    ],
+    [
+     "/agi-evidence-index.html",
+     664
+    ],
+    [
+     "/testing.html",
+     615
+    ],
+    [
+     "/changelog.html",
+     565
+    ]
+   ]
+  }
+ ],
+ "leak_check": {
+  "sampled": 50,
+  "leaked": 0,
+  "values_kept_local": true
+ },
+ "memory": {
+  "entries": 4,
+  "chain_ok": true
+ },
+ "data_rows_in_source": 3399405,
+ "model_calls": 0
+}

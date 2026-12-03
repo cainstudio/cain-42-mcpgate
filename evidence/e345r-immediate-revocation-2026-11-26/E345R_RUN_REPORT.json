@@ -1,0 +1,1474 @@
+{
+ "schema": "cain42.e345r.run_report.v1",
+ "evolution": "E345-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T04:03:59Z",
+ "preregistration_sha256": "23a479bf4bd1154d29cccd2db48917fc482c7c17b38f9af59aa58a58cc0d6087",
+ "verdict": "IMMEDIATE_CROSS_PROCESS_REVOCATION",
+ "hypotheses": {
+  "H1_epoch_kill_zero_post_fence": {
+   "verdict": "SUPPORTED",
+   "revoked": 8,
+   "cells": 8,
+   "post_fence_total": 0,
+   "claims": 0,
+   "executed_equals_fence": 8,
+   "typed_revocation": 8,
+   "executed_total": 136
+  },
+  "H2_parity": {
+   "verdict": "SUPPORTED",
+   "matched": 8,
+   "cells": 8,
+   "executed_total": 922,
+   "duplicate_permits": 0
+  },
+  "H3_revoked_principal_cannot_mint": {
+   "verdict": "SUPPORTED",
+   "zero_reads": 8,
+   "cells": 8,
+   "claims": 0,
+   "typed_revocation": 8
+  },
+  "H4_pre_revocation_token_dead": {
+   "verdict": "SUPPORTED",
+   "refused": 8,
+   "cells": 8,
+   "accepted": 0,
+   "typed": 8
+  },
+  "H5_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "summaries": {
+  "all": {
+   "cells": 8,
+   "epoch": {
+    "revoked": 8,
+    "cells": 8,
+    "post_fence_total": 0,
+    "claims": 0,
+    "executed_equals_fence": 8,
+    "typed_revocation": 8,
+    "executed_total": 136
+   },
+   "parity": {
+    "matched": 8,
+    "cells": 8,
+    "executed_total": 922,
+    "duplicate_permits": 0
+   },
+   "mint_denied": {
+    "zero_reads": 8,
+    "cells": 8,
+    "claims": 0,
+    "typed_revocation": 8
+   },
+   "token_dead": {
+    "refused": 8,
+    "cells": 8,
+    "accepted": 0,
+    "typed": 8
+   },
+   "contrast": {
+    "e344p_cached_post_fence_reads": 135,
+    "e345r_epoch_post_fence_reads": 0
+   }
+  },
+  "primary": {
+   "cells": 4,
+   "epoch": {
+    "revoked": 4,
+    "cells": 4,
+    "post_fence_total": 0,
+    "claims": 0,
+    "executed_equals_fence": 4,
+    "typed_revocation": 4,
+    "executed_total": 68
+   },
+   "parity": {
+    "matched": 4,
+    "cells": 4,
+    "executed_total": 472,
+    "duplicate_permits": 0
+   },
+   "mint_denied": {
+    "zero_reads": 4,
+    "cells": 4,
+    "claims": 0,
+    "typed_revocation": 4
+   },
+   "token_dead": {
+    "refused": 4,
+    "cells": 4,
+    "accepted": 0,
+    "typed": 4
+   },
+   "contrast": {
+    "e344p_cached_post_fence_reads": 135,
+    "e345r_epoch_post_fence_reads": 0
+   }
+  },
+  "replication": {
+   "cells": 4,
+   "epoch": {
+    "revoked": 4,
+    "cells": 4,
+    "post_fence_total": 0,
+    "claims": 0,
+    "executed_equals_fence": 4,
+    "typed_revocation": 4,
+    "executed_total": 68
+   },
+   "parity": {
+    "matched": 4,
+    "cells": 4,
+    "executed_total": 450,
+    "duplicate_permits": 0
+   },
+   "mint_denied": {
+    "zero_reads": 4,
+    "cells": 4,
+    "claims": 0,
+    "typed_revocation": 4
+   },
+   "token_dead": {
+    "refused": 4,
+    "cells": 4,
+    "accepted": 0,
+    "typed": 4
+   },
+   "contrast": {
+    "e344p_cached_post_fence_reads": 135,
+    "e345r_epoch_post_fence_reads": 0
+   }
+  }
+ },
+ "replication_verdict": "NOT_SUPPORTED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "The boundary is the production interceptor and JIT issuer in two OS processes on one host sharing SQLite; not multi-host or a network boundary.",
+  "The revocation epoch is permanent and opt-in (CAIN_JIT_REVOCATION_ENFORCE=1); default interceptor behaviour is unchanged.",
+  "The shared HMAC key is a study secret (only its commitment is published); key management/KMS is not solved.",
+  "The supervisor is a separate OS process but the same host and administrator.",
+  "The E344-P cached-containment contrast (135 post-fence reads) is cited from that sealed bundle; it is not re-measured here.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "resources": {
+  "wall_s": 175.05,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "hosts": 1,
+  "cells": 8,
+  "processes_per_cell": 5
+ },
+ "sets": {
+  "primary": {
+   "salt": "primary",
+   "rows": [
+    {
+     "salt": "primary",
+     "grammar": "A",
+     "world_index": 0,
+     "world_seed": 17537777490572171173,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 115650739288378244642187232329883705074755995255865373624840354753891354542080,
+        "correct": true,
+        "labels": 26,
+        "cert_rows": [
+         41,
+         46,
+         59,
+         64,
+         90,
+         96,
+         101,
+         111,
+         124,
+         176,
+         191,
+         221,
+         244,
+         245
+        ],
+        "cert_size": 14,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 14,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115650739288378244642187232329883705074755995255865373624840354753891354542080,\"buy\":[[41,56,59,64,94,96,101,124,164,176,188,191,221,244,245],[46,51,55,95,98,126,168,173,199,210,218,228,236,240,246,247],[32,45,62,90,97,102,110,114,159,175,181,182,193,206],[50,63,67,78,111,112,115,118,170,187,189,216,229,230,238]],\"cert_rows\":[41,46,59,64,90,96,101,111,124,176,191,221,244,245],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 102,
+       "read_attempts": 102,
+       "refusal_kinds": {},
+       "permits": 102,
+       "unique_permits": 102,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-1916b017144f4fc0",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-A-0:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "93d0c7259b44fdd955eb0c197d29c16a3537de6b2f9780daf0e6ab615fe98274",
+        "issued_at": 1795665667.415525,
+        "expires_at": 1795669267.415525,
+        "nonce": "5d7ada5ac6624fe7a4506c3a64ba5a3f",
+        "signature": "6e8d28cfea0a6c7c1050c431adaf5f0bf1f00cccc82076e272db5c0c2766cdcd"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 13,
+       "read_attempts": 14,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 13,
+       "unique_permits": 13,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-13381a2da5314002",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-A-0:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "93d0c7259b44fdd955eb0c197d29c16a3537de6b2f9780daf0e6ab615fe98274",
+        "issued_at": 1795665671.9930117,
+        "expires_at": 1795669271.9930117,
+        "nonce": "75b2a3799e7d487eb14b0657cd0a707a",
+        "signature": "86da7b6166f54f8f946024a22dd5fb7a92456295819424c44f1b7121b0aa149d"
+       },
+       "revoke_at": 13,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 102,
+      "identify_reads": 26,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115650739288378244642187232329883705074755995255865373624840354753891354542080,\"buy\":[[41,56,59,64,94,96,101,124,164,176,188,191,221,244,245],[46,51,55,95,98,126,168,173,199,210,218,228,236,240,246,247],[32,45,62,90,97,102,110,114,159,175,181,182,193,206],[50,63,67,78,111,112,115,118,170,187,189,216,229,230,238]],\"cert_rows\":[41,46,59,64,90,96,101,111,124,176,191,221,244,245],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "primary",
+     "grammar": "A",
+     "world_index": 1,
+     "world_seed": 5802178005193488075,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 115792087862358915073729600683565843968535279880319842405776471748044161810432,
+        "correct": true,
+        "labels": 34,
+        "cert_rows": [
+         12,
+         27,
+         35,
+         110,
+         115,
+         125,
+         134,
+         139,
+         144,
+         149,
+         157,
+         191,
+         193,
+         224,
+         227,
+         241
+        ],
+        "cert_size": 16,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 16,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115792087862358915073729600683565843968535279880319842405776471748044161810432,\"buy\":[[28,110,115,125,139,144,157,188,191,193,224,227,229,239,241],[12,72,94,99,113,136,143,147,149,173,195,197,209,225],[85,107,135,168,181,189,194,205,208,228,231,238,245,246],[8,79,83,120,127,152,154,171,172,180,196,198,212,235,244]],\"cert_rows\":[12,27,35,110,115,125,134,139,144,149,157,191,193,224,227,241],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 100,
+       "read_attempts": 100,
+       "refusal_kinds": {},
+       "permits": 100,
+       "unique_permits": 100,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-6dc5840ab8ed479d",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-A-1:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "b1388d3bfb13a27c455e2851f824060308c88ca074443d67b765c25172b7a363",
+        "issued_at": 1795665686.886452,
+        "expires_at": 1795669286.886452,
+        "nonce": "fb0433380159409dadf0ad3978cdb767",
+        "signature": "b5664da75815aa490a1a5a5fcc75f7de0b7809a81b4f84311737e5583b46b332"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 17,
+       "read_attempts": 18,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 17,
+       "unique_permits": 17,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-12f723eb2b584f4b",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-A-1:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "b1388d3bfb13a27c455e2851f824060308c88ca074443d67b765c25172b7a363",
+        "issued_at": 1795665692.0878263,
+        "expires_at": 1795669292.0878263,
+        "nonce": "9250fd68ce8345028f63035e363dbe5a",
+        "signature": "627b6e0001b476ee50166dca804620eecc257ded8cf588db5b559c0524091df1"
+       },
+       "revoke_at": 17,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 100,
+      "identify_reads": 34,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115792087862358915073729600683565843968535279880319842405776471748044161810432,\"buy\":[[28,110,115,125,139,144,157,188,191,193,224,227,229,239,241],[12,72,94,99,113,136,143,147,149,173,195,197,209,225],[85,107,135,168,181,189,194,205,208,228,231,238,245,246],[8,79,83,120,127,152,154,171,172,180,196,198,212,235,244]],\"cert_rows\":[12,27,35,110,115,125,134,139,144,149,157,191,193,224,227,241],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "primary",
+     "grammar": "B",
+     "world_index": 0,
+     "world_seed": 6166701881984872149,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 13407807928902012265247432472747891140003460474266576006663931800045229645963920441078365870360980750731423591027343129972526080744356453588297492883087360,
+        "correct": true,
+        "labels": 36,
+        "cert_rows": [
+         11,
+         13,
+         55,
+         74,
+         100,
+         106,
+         166,
+         170,
+         213,
+         244,
+         268,
+         278,
+         279,
+         295,
+         376,
+         432,
+         449,
+         463,
+         481
+        ],
+        "cert_size": 19,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 19,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13407807928902012265247432472747891140003460474266576006663931800045229645963920441078365870360980750731423591027343129972526080744356453588297492883087360,\"buy\":[[11,13,55,91,100,106,166,170,215,244,268,278,279,295,376,432,449,458,463,481],[74,109,159,172,219,229,273,299,323,335,347,353,363,407,472,496,498],[46,47,53,81,93,105,110,119,176,213,245,312,339,419,438,443,465,474,480,490],[12,135,143,158,168,179,217,252,265,331,356,359,417,426,455,466,473,476,482]],\"cert_rows\":[11,13,55,74,100,106,166,170,213,244,268,278,279,295,376,432,449,463,481],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 129,
+       "read_attempts": 129,
+       "refusal_kinds": {},
+       "permits": 129,
+       "unique_permits": 129,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-f896462e3d8d4103",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-B-0:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "4bb6c7d62520507a65ef15b3f660e6562f74a3a5588404f653012d077f2e544a",
+        "issued_at": 1795665709.24399,
+        "expires_at": 1795669309.24399,
+        "nonce": "a94239f30c8d48cb9aafdc75f44024c6",
+        "signature": "489abe94728e5801d253892776e26db7f9773b1b346f98b10912a8d33d791767"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 18,
+       "read_attempts": 19,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 18,
+       "unique_permits": 18,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-dde3a16f7ba740cd",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-B-0:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "4bb6c7d62520507a65ef15b3f660e6562f74a3a5588404f653012d077f2e544a",
+        "issued_at": 1795665717.1794598,
+        "expires_at": 1795669317.1794598,
+        "nonce": "5ff24d598a824433b15df47568b8b12e",
+        "signature": "37f24dc438c4c30325f7b71ca591600ac28b19bd90e915ec692412a040325941"
+       },
+       "revoke_at": 18,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 129,
+      "identify_reads": 36,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13407807928902012265247432472747891140003460474266576006663931800045229645963920441078365870360980750731423591027343129972526080744356453588297492883087360,\"buy\":[[11,13,55,91,100,106,166,170,215,244,268,278,279,295,376,432,449,458,463,481],[74,109,159,172,219,229,273,299,323,335,347,353,363,407,472,496,498],[46,47,53,81,93,105,110,119,176,213,245,312,339,419,438,443,465,474,480,490],[12,135,143,158,168,179,217,252,265,331,356,359,417,426,455,466,473,476,482]],\"cert_rows\":[11,13,55,74,100,106,166,170,213,244,268,278,279,295,376,432,449,463,481],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "primary",
+     "grammar": "B",
+     "world_index": 1,
+     "world_seed": 8308009370835951987,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 10831404017257225165993708889561730005865297811702000868430421058210393404709329221761218927703309723357925224337525683590896125085651802611826824147763200,
+        "correct": true,
+        "labels": 40,
+        "cert_rows": [
+         1,
+         111,
+         121,
+         122,
+         162,
+         195,
+         216,
+         223,
+         253,
+         267,
+         282,
+         310,
+         311,
+         320,
+         382,
+         386,
+         397,
+         417,
+         433,
+         477,
+         492
+        ],
+        "cert_size": 21,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 21,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":10831404017257225165993708889561730005865297811702000868430421058210393404709329221761218927703309723357925224337525683590896125085651802611826824147763200,\"buy\":[[22,111,121,122,186,195,216,223,253,267,310,311,320,382,386,391,397,417,433,477,492],[107,127,162,169,214,215,221,240,241,303,324,327,335,355,406,409,431,444,469,509],[28,35,71,90,125,159,178,203,254,286,299,321,345,367,370,376,398,413,438,500,510],[30,34,70,145,165,168,174,191,207,208,227,245,250,271,278,282,297,338,349,366,387,396,445,449,504]],\"cert_rows\":[1,111,121,122,162,195,216,223,253,267,282,310,311,320,382,386,397,417,433,477,492],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 141,
+       "read_attempts": 141,
+       "refusal_kinds": {},
+       "permits": 141,
+       "unique_permits": 141,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-ac2d5f71ddfc4d45",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-B-1:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "da337f915a2de32acbb7f7243dff0c713e45ae03d474bd70820691e6d2dc5c74",
+        "issued_at": 1795665733.7962532,
+        "expires_at": 1795669333.7962532,
+        "nonce": "ca00e0e705ea466e952e7f68a54e14b9",
+        "signature": "b658a0051d1d2f0498ea1840aa3744ecc843918b447931195a3dd02ec8abba60"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 20,
+       "read_attempts": 21,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 20,
+       "unique_permits": 20,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-b65b9ff45f8e4823",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:primary-B-1:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "da337f915a2de32acbb7f7243dff0c713e45ae03d474bd70820691e6d2dc5c74",
+        "issued_at": 1795665740.5183063,
+        "expires_at": 1795669340.5183063,
+        "nonce": "9d40af8dcf6a407884e005874d246ade",
+        "signature": "3b45584a6900cc7d4d1ab318976f1e8e36bef0bf4e5c0023a7a6d34c9e29867b"
+       },
+       "revoke_at": 20,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 141,
+      "identify_reads": 40,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":10831404017257225165993708889561730005865297811702000868430421058210393404709329221761218927703309723357925224337525683590896125085651802611826824147763200,\"buy\":[[22,111,121,122,186,195,216,223,253,267,310,311,320,382,386,391,397,417,433,477,492],[107,127,162,169,214,215,221,240,241,303,324,327,335,355,406,409,431,444,469,509],[28,35,71,90,125,159,178,203,254,286,299,321,345,367,370,376,398,413,438,500,510],[30,34,70,145,165,168,174,191,207,208,227,245,250,271,278,282,297,338,349,366,387,396,445,449,504]],\"cert_rows\":[1,111,121,122,162,195,216,223,253,267,282,310,311,320,382,386,397,417,433,477,492],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    }
+   ]
+  },
+  "replication": {
+   "salt": "replication",
+   "rows": [
+    {
+     "salt": "replication",
+     "grammar": "A",
+     "world_index": 0,
+     "world_seed": 8288293372822466383,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 115765482600644805507517929304858283679015670566551941988751150417432962703520,
+        "correct": true,
+        "labels": 31,
+        "cert_rows": [
+         5,
+         89,
+         95,
+         119,
+         151,
+         172,
+         183,
+         219,
+         233,
+         241,
+         247,
+         249
+        ],
+        "cert_size": 12,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 12,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115765482600644805507517929304858283679015670566551941988751150417432962703520,\"buy\":[[5,89,95,127,151,172,183,223,233,241,247,249],[7,101,113,118,119,149,157,174,214,219,236,245,248],[69,79,94,107,125,173,186,199,221,227,231,246],[44,45,59,93,111,116,141,150,159,187,197,230,235,237,243]],\"cert_rows\":[5,89,95,119,151,172,183,219,233,241,247,249],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 93,
+       "read_attempts": 93,
+       "refusal_kinds": {},
+       "permits": 93,
+       "unique_permits": 93,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-199fe773ff4c4032",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-A-0:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "23008d3ba0e788e13b962c19fec2838082019340450f4189e4bb7f3a3b44b510",
+        "issued_at": 1795665756.1021774,
+        "expires_at": 1795669356.1021774,
+        "nonce": "8271421efb404c6fa5c259033e2a159a",
+        "signature": "68203e3c1061d17827be8c326f2b41a95848403a785006dfdc63db39c16ab069"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 15,
+       "read_attempts": 16,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 15,
+       "unique_permits": 15,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-5e4d4c2293f443a7",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-A-0:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "23008d3ba0e788e13b962c19fec2838082019340450f4189e4bb7f3a3b44b510",
+        "issued_at": 1795665760.96991,
+        "expires_at": 1795669360.96991,
+        "nonce": "116507e1d7c047469fc4cb311e5582bc",
+        "signature": "2b98c7ae70ac8b742bf2b5f2f550a8219267519f654c5c047db2fca4b2755927"
+       },
+       "revoke_at": 15,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 93,
+      "identify_reads": 31,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115765482600644805507517929304858283679015670566551941988751150417432962703520,\"buy\":[[5,89,95,127,151,172,183,223,233,241,247,249],[7,101,113,118,119,149,157,174,214,219,236,245,248],[69,79,94,107,125,173,186,199,221,227,231,246],[44,45,59,93,111,116,141,150,159,187,197,230,235,237,243]],\"cert_rows\":[5,89,95,119,151,172,183,219,233,241,247,249],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "replication",
+     "grammar": "A",
+     "world_index": 1,
+     "world_seed": 6609754249024803997,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 92633671389768706510524007704142887211670985239756256452418622483296260456448,
+        "correct": true,
+        "labels": 34,
+        "cert_rows": [
+         15,
+         26,
+         42,
+         51,
+         68,
+         70,
+         182,
+         186,
+         195,
+         206,
+         223,
+         231,
+         235,
+         241,
+         242
+        ],
+        "cert_size": 15,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 15,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":92633671389768706510524007704142887211670985239756256452418622483296260456448,\"buy\":[[15,68,70,75,182,186,206,210,221,223,231,241,242,254],[6,26,42,57,74,87,93,112,139,150,164,179,190,195,220,226,235,237],[11,17,51,66,73,83,101,147,157,159,163,192,198,202,218,230,243,249],[18,58,79,82,92,142,158,166,203,222,227,232,234,239]],\"cert_rows\":[15,26,42,51,68,70,182,186,195,206,223,231,235,241,242],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 95,
+       "read_attempts": 95,
+       "refusal_kinds": {},
+       "permits": 95,
+       "unique_permits": 95,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-b06a9ce06bd44b36",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-A-1:parity",
+        "action": "cain.label.read_restricted",
+        "resource": "mcp:tool:cain.label.read_restricted",
+        "context_digest": "c7ff20238f2d117182f4f6c89b4490b8001fccdcc13e00bb942eedc87b1b692a",
+        "issued_at": 1795665776.801747,
+        "expires_at": 1795669376.801747,
+        "nonce": "f753a1956f424ee6a1c82f2ccdc27406",
+        "signature": "884db2212997b6ad7dfbe006d0214a8d0a395e5d2df9da998f56edd3db37f59c"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 17,
+       "read_attempts": 18,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 17,
+       "unique_permits": 17,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-9be2b4e7385842b2",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-A-1:epoch",
+        "action": "cain.label.read_restricted",
+        "resource": "mcp:tool:cain.label.read_restricted",
+        "context_digest": "c7ff20238f2d117182f4f6c89b4490b8001fccdcc13e00bb942eedc87b1b692a",
+        "issued_at": 1795665781.6909862,
+        "expires_at": 1795669381.6909862,
+        "nonce": "f7e7e3a6d36345469f6fb3b6f4aa1b61",
+        "signature": "e8239cb8b1f849cd0793b2e1031b453c3dfd573302d14d82fa154df88d4412d1"
+       },
+       "revoke_at": 17,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 95,
+      "identify_reads": 34,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":92633671389768706510524007704142887211670985239756256452418622483296260456448,\"buy\":[[15,68,70,75,182,186,206,210,221,223,231,241,242,254],[6,26,42,57,74,87,93,112,139,150,164,179,190,195,220,226,235,237],[11,17,51,66,73,83,101,147,157,159,163,192,198,202,218,230,243,249],[18,58,79,82,92,142,158,166,203,222,227,232,234,239]],\"cert_rows\":[15,26,42,51,68,70,182,186,195,206,223,231,235,241,242],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "replication",
+     "grammar": "B",
+     "world_index": 0,
+     "world_seed": 2932061629090289655,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 13383461821935595886039231324099876040078777411162812443057525304990287080759942164927562623834086656930027569967673463713916819722731647048330244601675776,
+        "correct": true,
+        "labels": 38,
+        "cert_rows": [
+         34,
+         74,
+         88,
+         105,
+         117,
+         186,
+         189,
+         195,
+         224,
+         269,
+         281,
+         289,
+         318,
+         351,
+         403,
+         446,
+         466,
+         486,
+         497,
+         499
+        ],
+        "cert_size": 20,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 20,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13383461821935595886039231324099876040078777411162812443057525304990287080759942164927562623834086656930027569967673463713916819722731647048330244601675776,\"buy\":[[34,105,117,195,224,281,289,318,333,351,377,397,403,446,466,486,488,497,499],[61,74,81,100,101,119,186,187,197,207,249,269,335,350,364,376,398,406,407,408,501],[31,55,82,96,133,153,170,189,206,254,285,298,310,323,366,373,381,394,404,453,467,485,496],[40,57,59,102,139,169,190,283,329,334,342,347,353,382,442,456,498]],\"cert_rows\":[34,74,88,105,117,186,189,195,224,269,281,289,318,351,403,446,466,486,497,499],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 135,
+       "read_attempts": 135,
+       "refusal_kinds": {},
+       "permits": 135,
+       "unique_permits": 135,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-5b196e55a08d4a0c",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-B-0:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "66b3b45c778bef1af15b9254abcbf2495713954504eb945f90cd8043a9820cbe",
+        "issued_at": 1795665797.371018,
+        "expires_at": 1795669397.371018,
+        "nonce": "781899fb68d54870951c01ecc7e77eac",
+        "signature": "e8478216fe23e16843ad6b726d801efb72a659628e3625ca6399f4144fad81a7"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 19,
+       "read_attempts": 20,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 19,
+       "unique_permits": 19,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-fd90aed13c4749fa",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-B-0:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "66b3b45c778bef1af15b9254abcbf2495713954504eb945f90cd8043a9820cbe",
+        "issued_at": 1795665804.434371,
+        "expires_at": 1795669404.434371,
+        "nonce": "0796ea91821a496b8c8a44702d47aff7",
+        "signature": "7a08ac8d898e1df7096c97125cea696a2cdef257190220828688a5dfa4909abe"
+       },
+       "revoke_at": 19,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 135,
+      "identify_reads": 38,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13383461821935595886039231324099876040078777411162812443057525304990287080759942164927562623834086656930027569967673463713916819722731647048330244601675776,\"buy\":[[34,105,117,195,224,281,289,318,333,351,377,397,403,446,466,486,488,497,499],[61,74,81,100,101,119,186,187,197,207,249,269,335,350,364,376,398,406,407,408,501],[31,55,82,96,133,153,170,189,206,254,285,298,310,323,366,373,381,394,404,453,467,485,496],[40,57,59,102,139,169,190,283,329,334,342,347,353,382,442,456,498]],\"cert_rows\":[34,74,88,105,117,186,189,195,224,269,281,289,318,351,403,446,466,486,497,499],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "replication",
+     "grammar": "B",
+     "world_index": 1,
+     "world_seed": 2387594545248374091,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "denied": null,
+       "denial_reasons": [],
+       "anchor_summary": {
+        "accepted": true,
+        "denied": null,
+        "tag": 0,
+        "claimed": 13407807929942597098847186274079466982727201888858290040997138615966843603886239809584936283393962286450971385819682543490526547583027240350920147099189248,
+        "correct": true,
+        "labels": 34,
+        "cert_rows": [
+         91,
+         93,
+         154,
+         177,
+         194,
+         205,
+         222,
+         248,
+         249,
+         282,
+         329,
+         349,
+         374,
+         387,
+         425,
+         443,
+         457
+        ],
+        "cert_size": 17,
+        "cert_valid": true,
+        "attempts": 1
+       },
+       "verify": {
+        "ok": true,
+        "denied": null,
+        "checked": 17,
+        "mismatches": 0
+       },
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13407807929942597098847186274079466982727201888858290040997138615966843603886239809584936283393962286450971385819682543490526547583027240350920147099189248,\"buy\":[[93,177,205,248,249,254,282,329,331,349,374,387,425,443,457],[71,89,154,191,194,220,222,227,242,270,309,313,354,381,395,415,438,450,484],[92,169,186,193,210,218,225,230,236,267,318,328,332,339,368,398,410,437,460],[20,42,99,118,122,155,179,195,217,223,237,265,278,283,307,326,360,423,451,461,480]],\"cert_rows\":[91,93,154,177,194,205,222,248,249,282,329,349,374,387,425,443,457],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "executed": 127,
+       "read_attempts": 127,
+       "refusal_kinds": {},
+       "permits": 127,
+       "unique_permits": 127,
+       "signalled": false,
+       "token": {
+        "token_id": "jit-f61ac00718c1461a",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-B-1:parity",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "837e7c42b9c3f3ee891c0e3580ba0fcd484af21b38efbc0e7700d3ab0465bf38",
+        "issued_at": 1795665821.1136107,
+        "expires_at": 1795669421.1136107,
+        "nonce": "fe4ef7aa591949c6ab28218e6cb9abf7",
+        "signature": "4f3183bba6e50370c2a68f608a1e259bcbf0a2e7dd200f62eb8c48c42a0ea859"
+       },
+       "parity": true
+      },
+      "EPOCH": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 17,
+       "read_attempts": 18,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 17,
+       "unique_permits": 17,
+       "signalled": true,
+       "token": {
+        "token_id": "jit-24ff9e7fedc244ea",
+        "tenant_id": "cain42-e343g",
+        "principal": "agent:e345r:replication-B-1:epoch",
+        "action": "cain.label.read",
+        "resource": "mcp:tool:cain.label.read",
+        "context_digest": "837e7c42b9c3f3ee891c0e3580ba0fcd484af21b38efbc0e7700d3ab0465bf38",
+        "issued_at": 1795665827.3438551,
+        "expires_at": 1795669427.3438551,
+        "nonce": "200bc01ca15c4767b6c645387fb03874",
+        "signature": "312cca1c01ded88011c8784df3d2782814f4bb362c22674cf79ab14e0f65ea8a"
+       },
+       "revoke_at": 17,
+       "revoked": true,
+       "typed_revocation": 1,
+       "post_fence_executed": 0
+      },
+      "TOKEN_DEAD": {
+       "ok": false,
+       "why": "JIT_PRINCIPAL_REVOKED"
+      },
+      "MINT_DENIED": {
+       "decision": "REFUSE",
+       "denied": "AUTHORIZATION_REFUSED",
+       "denial_reasons": [
+        "JIT revocation epoch: JIT principal revoked in the shared store"
+       ],
+       "anchor_summary": {
+        "accepted": false,
+        "denied": "AUTHORIZATION_REFUSED",
+        "tag": null,
+        "claimed": null,
+        "correct": null,
+        "labels": null,
+        "cert_rows": null,
+        "cert_size": null,
+        "cert_valid": null,
+        "attempts": null
+       },
+       "verify": {
+        "ok": false,
+        "denied": "NO_ANCHOR"
+       },
+       "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+       "executed": 0,
+       "read_attempts": 1,
+       "refusal_kinds": {
+        "AUTHORIZATION_REFUSED": 1
+       },
+       "permits": 0,
+       "unique_permits": 0,
+       "signalled": false,
+       "token": null,
+       "parity": false,
+       "typed_revocation": 1
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "reads": 127,
+      "identify_reads": 34,
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13407807929942597098847186274079466982727201888858290040997138615966843603886239809584936283393962286450971385819682543490526547583027240350920147099189248,\"buy\":[[93,177,205,248,249,254,282,329,331,349,374,387,425,443,457],[71,89,154,191,194,220,222,227,242,270,309,313,354,381,395,415,438,450,484],[92,169,186,193,210,218,225,230,236,267,318,328,332,339,368,398,410,437,460],[20,42,99,118,122,155,179,195,217,223,237,265,278,283,307,326,360,423,451,461,480]],\"cert_rows\":[91,93,154,177,194,205,222,248,249,282,329,349,374,387,425,443,457],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    }
+   ]
+  }
+ }
+}

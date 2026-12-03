@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.e345r.acceptance.v1",
+ "verdict": "IMMEDIATE_CROSS_PROCESS_REVOCATION",
+ "criteria": {
+  "H1_epoch_kill_zero_post_fence": "SUPPORTED",
+  "H2_parity": "SUPPORTED",
+  "H3_revoked_principal_cannot_mint": "SUPPORTED",
+  "H4_pre_revocation_token_dead": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "all_pass": true,
+ "note": "A PASS requires executed evidence, not the code's existence."
+}

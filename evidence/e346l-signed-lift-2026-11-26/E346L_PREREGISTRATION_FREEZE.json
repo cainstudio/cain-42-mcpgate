@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.e346l.preregistration_freeze.v1",
+ "evolution": "E346-L",
+ "frozen_at": "2026-11-26T04:23:49Z",
+ "preregistration_sha256": "1b17c349e57ddabaac848815b62c15c17098e542591cb6a56c142746ce3b880a",
+ "salt_commitment_sha256": {
+  "primary": "1b990b6a4e563b04df9856e8e5eb5d5785ade2e54bf2cbcfd9dd9457f8baf89c",
+  "replication": "815f9b7f075008f00c1dd54ee538e73fdda776e2d994fee26888520a7953c743"
+ },
+ "jit_key_commitment_sha256": "3cea6feb152a2e9467ee2f0835ccb7e683e5c43bd4b7f28633e866bb2c9d87bd",
+ "approvers_commitment_sha256": "395fa295109956072494620a35223666abcfaf7aa6401021322cb3c02e92b401",
+ "engine_sha256": {
+  "cain/cain2027/e346l/run.py": "5f6d03af3ca9ad70ce94301dd04de224adf0089c7fca1b9f5d91149b127ad537",
+  "cain/cain2027/e346l/worker.py": "16289e1a7ab1deea528e3d5dbf8096a8709f1dcb2bb35e9d682312a91f0a4211"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "449b226b628e72124987a2a16729b66b7ef80bd69d9f6bcac1d14a043d56dbf8",
+  "cain/mcp_proxy.py": "a9f549e6077219b8d3dd05aa0bd0bdbfe5a6de73a425f8a3b2d838fdfbcbd1f7",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "head": "f431e401a13cef9f3349ade13c2ba3c946eea1aa",
+ "note": "Salts, shared key and approver public keys are committed by SHA-256 before any sealed world. Private approver keys stay private."
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.e345r.publication.v1",
+ "evolution": "E345-R",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T04:06:08Z",
+ "verdict": "IMMEDIATE_CROSS_PROCESS_REVOCATION",
+ "merkle_root": "6f490f00d6323441cf1fe350a6fcdfada7b71cf51c1e7ccb261c66d04144f70a",
+ "seal": "OMEGA-000000338",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e345r.html",
+  "mcpgate": "https://mcpgate.online/e345r.html",
+  "clawx": "https://clawx.click/e345r.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e345r_offline.py",
+ "verifier_checks": "34/34",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "The boundary is the production interceptor and JIT issuer in two OS processes on one host sharing SQLite; not multi-host or a network boundary.",
+  "The revocation epoch is permanent and opt-in (CAIN_JIT_REVOCATION_ENFORCE=1); default interceptor behaviour is unchanged.",
+  "The shared HMAC key is a study secret (only its commitment is published); key management/KMS is not solved.",
+  "The supervisor is a separate OS process but the same host and administrator.",
+  "The E344-P cached-containment contrast (135 post-fence reads) is cited from that sealed bundle; it is not re-measured here.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "production_change": "opt-in per-call shared revocation epoch (CAIN_JIT_REVOCATION_ENFORCE=1); default unchanged"
+}

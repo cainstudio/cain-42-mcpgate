@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.e350g.preregistration.v1",
+ "evolution": "E350-G",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "written_at": "2026-11-26T11:16:21Z",
+ "head_at_freeze": "222e808d45928c4d7589eabbcc51e845f935f308",
+ "title": "Bounded, Auditable Revocation Lifts",
+ "question": "E346-L proved a two-person, time-boxed, epoch-bound lift, but repeated lifts in one epoch could keep a compromised principal alive indefinitely, and a lift carried no reason or ticket. Can recovery be bounded to one lift per epoch, require a signed reason and ticket, and record every lift in an append-only hash chain?",
+ "motivation": "A recovery primitive without a budget is a bypass. E350-G bounds the number of lifts per revocation epoch, makes the operator reason and ticket part of the signed statement, and makes every lift auditable in a hash-chained ledger.",
+ "design": {
+  "grammars": {
+   "A": [
+    8,
+    3,
+    3
+   ],
+   "B": [
+    9,
+    4,
+    3
+   ]
+  },
+  "worlds_per_grammar_per_salt": 2,
+  "salts": 2,
+  "cells": 8,
+  "production_change": "v2 lift statement (reason + ticket); at most CAIN_JIT_LIFTS_PER_EPOCH (1) lift per (principal, epoch); append-only hash-chained lift ledger.",
+  "arms": {
+   "PARITY": "no revocation",
+   "RESUME": "pause -> revoke -> v2 lift -> continue",
+   "GOVERNANCE": "second lift same epoch, replay, new epoch, no reason, no ticket, probes"
+  },
+  "verdict_rule": "LIFT_GOVERNANCE_BOUNDED iff on the pooled 8 cells: RESUME lifts 8/8 with 8/8 parity; the second lift in the same epoch is refused LIFT_BUDGET_EXHAUSTED 8/8; a new revocation resets the budget and a lift succeeds 8/8 with a probe allowed 8/8; a lift with no reason is refused REASON_REQUIRED 8/8 and denied; no ticket is refused TICKET_REQUIRED 8/8 and denied; a replay is refused 8/8; the ledger has 16 entries, its hash chain verifies, every successful lift appears exactly once, and every entry has a reason, a ticket and two approvers; PARITY 8/8. H9 external review is BLOCKED.",
+  "external": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_resume_once": "a v2 lift resumes the paused worker with exact parity in 8/8",
+  "H2_one_lift_per_epoch": "a second lift in the same epoch is refused LIFT_BUDGET_EXHAUSTED in 8/8",
+  "H3_new_epoch_resets_budget": "a new revocation starts a fresh budget and a new lift succeeds with a probe allowed in 8/8",
+  "H4_reason_required": "a v2 lift with no reason is refused REASON_REQUIRED and the principal stays denied in 8/8",
+  "H5_ticket_required": "a v2 lift with no ticket is refused TICKET_REQUIRED and the principal stays denied in 8/8",
+  "H6_replay_refused": "replaying the first statement is refused in 8/8",
+  "H7_audit_chain": "the ledger has 16 entries, its hash chain verifies, each successful lift appears once, and every entry has a reason, ticket and two approvers",
+  "H8_parity": "the non-revoked worker matches the in-process run in 8/8",
+  "H9_external_review": "an external reviewer has not reviewed this study (BLOCKED)"
+ },
+ "salt_commitment_sha256": {
+  "primary": "83573c890be57511f3239d10177e4fb65a823388a6d4e6cf200046d654207a22",
+  "replication": "5c7817c35951f0c82a8020bb8054ac1836ff00034ec339b83b3d390e66743cab"
+ },
+ "jit_key_commitment_sha256": "13e61bc794fd0b47fd504b92b8dfcf3f279575c39d5e6e97f4a664070a6e89a0",
+ "approvers_commitment_sha256": "0b5bc69e725956051ac6cbb2baa0e9b4595c1fe192505e882a6948799fc7e07e",
+ "engine_sha256": {
+  "cain/cain2027/e350g/run.py": "071d8ad1d0f3343dfc0b905c430ae0de0e83b646878fcc61071f3e38cd183cb7",
+  "cain/cain2027/e350g/worker.py": "873811ba9c5044c643dde0b29577415cea3bbcc2cf1e7ba9e7c71b4762c33d17"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "f76bfb6297db4bd319586eec96aaf1f9bc41c94429de543b8a194408537803a4",
+  "cain/mcp_proxy.py": "a9f549e6077219b8d3dd05aa0bd0bdbfe5a6de73a425f8a3b2d838fdfbcbd1f7",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "safety": {
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "weights_changed": 0,
+  "production_mutation": "opt-in v2 lift + budget + ledger; default unchanged; loopback/one host"
+ }
+}

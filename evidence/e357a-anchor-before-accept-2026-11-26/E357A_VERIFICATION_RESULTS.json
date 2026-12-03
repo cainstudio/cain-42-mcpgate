@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS evolution\nPASS status line\nPASS prereg hash\nPASS three anchored lifts\nPASS receipts verify offline\nPASS anchor down fails closed\nPASS unanchored opt-out\nPASS ledger chain\nPASS anchored rows carry sequences\nPASS no API key in report\nPASS hypotheses recomputed\nPASS verdict\nPASS external blocked\nPASS deviations\nPASS model calls zero\nPASS limits\nPASS headline matches\nPASS manifest files\nPASS merkle root\nPASS manifest signature\nPASS receipt verifiers shipped\nPASS status in public summary\n23/23 checks passed",
+ "passed": true
+}

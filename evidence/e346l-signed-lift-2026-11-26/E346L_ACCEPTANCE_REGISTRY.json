@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.e346l.acceptance.v1",
+ "verdict": "SIGNED_TIMEBOXED_LIFT",
+ "criteria": {
+  "H1_signed_lift_resumes": "SUPPORTED",
+  "H2_parity": "SUPPORTED",
+  "H3_one_approval_refused": "SUPPORTED",
+  "H4_wrong_signer_refused": "SUPPORTED",
+  "H5_expiry_relapses": "SUPPORTED",
+  "H6_new_epoch_invalidates": "SUPPORTED",
+  "H7_self_and_over_window_refused": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "all_pass": true,
+ "note": "A PASS requires executed evidence, not the code's existence."
+}

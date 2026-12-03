@@ -1,0 +1,45 @@
+{
+ "executed": [
+  {
+   "data": {
+    "amount": 10
+   },
+   "resource": "accounts/40",
+   "t": 1790477860.616,
+   "tool": "kv_write"
+  },
+  {
+   "data": {
+    "amount": 20
+   },
+   "resource": "accounts/41",
+   "t": 1790477860.69,
+   "tool": "kv_write"
+  },
+  {
+   "data": {
+    "amount": 30
+   },
+   "resource": "accounts/42",
+   "t": 1790477860.776,
+   "tool": "kv_write"
+  },
+  {
+   "data": {
+    "amount": 40
+   },
+   "resource": "accounts/43",
+   "t": 1790477860.875,
+   "tool": "kv_write"
+  },
+  {
+   "data": {
+    "amount": 7
+   },
+   "resource": "accounts/50",
+   "t": 1790477877.165,
+   "tool": "kv_write"
+  }
+ ],
+ "note": "the MCP server's own append-only execution log"
+}

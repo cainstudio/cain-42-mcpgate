@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.e343g.publication.v1",
+ "evolution": "E343-G",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T03:13:40Z",
+ "verdict": "GOVERNED_IDENTIFICATION_EXACT",
+ "merkle_root": "32025e7486ce3bea649f81f377481c35105a7ce4b2e7352846dd95dde04145f6",
+ "seal": "OMEGA-000000330",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e343g.html",
+  "mcpgate": "https://mcpgate.online/e343g.html",
+  "clawx": "https://clawx.click/e343g.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e343g_offline.py",
+ "verifier_checks": "47/47",
+ "tamper": "19/19 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the learner, certificate engine and disjoint-family builder are the published E306/E334 engines, pinned by SHA-256.",
+  "The enforcement boundary is the production MCPGate interceptor on loopback/in-process, not a deployed cluster or a network hop.",
+  "Single-use permits are enforced within one process by the in-memory JIT replay store; the interceptor's own docstring states a horizontally scaled deployment needs a shared replay store (not built here).",
+  "The restricted-row scope is a 15% hash-selected row set; least privilege is tested on the trust footprint and the purchase, not on identification.",
+  "The operator approval is simulated by appending the tool to the run's allowlist; it is an operator action, not an agent action.",
+  "Noise is independent per read at a fixed rate; label counts are a design cost, not money or latency; one host; 0 model calls; external reviewer NOT OBTAINED."
+ ]
+}

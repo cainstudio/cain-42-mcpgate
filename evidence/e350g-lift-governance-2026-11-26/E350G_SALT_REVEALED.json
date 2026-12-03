@@ -1,0 +1,11 @@
+{
+ "revealed_at": "2026-11-26T11:32:06Z",
+ "primary": "991312fe83744a8cad4c7d8d1eb4dc2080a98f3008c4187396cea58eb6b1cebf",
+ "replication": "884575e202c710d6490e198f0721fb02b170a94abda2eefdc96514f36de2390e",
+ "jit_key_commitment_sha256": "13e61bc794fd0b47fd504b92b8dfcf3f279575c39d5e6e97f4a664070a6e89a0",
+ "approvers_public": {
+  "alice": "47d65b55012537cd900bf88d04d8f9119b82f2aaa922f4999f8912ade48c2f34",
+  "bob": "a1252a22ba8beae81ddbb0583cfb19af8225a00a7a9ee584b4507f7e0b73ec3d"
+ },
+ "note": "Salts are published after the run. The shared JIT key and the approver private keys are NOT published; only commitments and public keys are."
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.e353p.preregistration_freeze.v1",
+ "evolution": "E353-P",
+ "frozen_at": "2026-11-26T12:04:33Z",
+ "preregistration_sha256": "7bdac6f4add19f28c023f43cb11a566d1b3f0f9376c6263a36ce25e65c21aa31",
+ "salt_commitment_sha256": {
+  "primary": "7be9de1a06083affed0947dcda3a8af2330616765b5e4f12b53655d48b9f0bcc",
+  "replication": "c98e2e3806c6c2ea285ada53826d327c9b0cd56a5d9cec81b01e732ac70b4c8d"
+ },
+ "jit_key_commitment_sha256": "267d5b254f2bc47c016ab8fccf6eb68dae90f847fb5fcfbd7634b5d3dce8002a",
+ "approvers_commitment_sha256": "284dfefa783335af9e410dbf40fb86ef440f0bace3afd785e3db6d6e2aaa615e",
+ "engine_sha256": {
+  "cain/cain2027/e353p/run.py": "6dee0d1854c4c05c32cc1993368877e0218894522f4bf8067f8431de67d9e235",
+  "cain/cain2027/e353p/worker.py": "b5c1edf06c4873979239668ee87a44924e09d3154c50f397b88bee0c8f367683"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "d7613b71fa45527058fef81bc8e23e3e9106089558073a40fc9fd0c23d7e7592",
+  "cain/mcp_proxy.py": "a9f549e6077219b8d3dd05aa0bd0bdbfe5a6de73a425f8a3b2d838fdfbcbd1f7",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "head": "8daefec7f659e1f4e8d4b5176aaccb70872cdcf8",
+ "note": "Salts, key and approver public keys are committed before any sealed world."
+}

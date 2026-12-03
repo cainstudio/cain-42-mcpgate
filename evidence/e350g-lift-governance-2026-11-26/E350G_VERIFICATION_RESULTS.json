@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS evolution\nPASS status line\nPASS prereg hash\nPASS salt commitments\nPASS approver commitment\nPASS two salts\nPASS primary 4 cells\nPASS replication 4 cells\nPASS pooled 8 cells\nPASS resume per cell\nPASS parity per cell\nPASS governance per cell\nPASS ledger recomputed\nPASS ledger bounded and chained\nPASS 16 successful lift signatures present\nPASS lift signatures verified\nPASS pooled summary recomputed\nPASS primary summary recomputed\nPASS replication summary recomputed\nPASS pooled verdict recomputed\nPASS pooled hypotheses recomputed\nPASS replication direction\nPASS external review blocked\nPASS deviations recorded\nPASS model calls zero\nPASS limits present\nPASS budget declared\nPASS primary chain\nPASS replication chain\nPASS headline matches report\nPASS manifest files\nPASS merkle root\nPASS manifest signature\nPASS engine source withheld\nPASS status in public summary\n36/36 checks passed",
+ "passed": true
+}

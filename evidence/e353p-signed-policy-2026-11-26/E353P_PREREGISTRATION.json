@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.e353p.preregistration.v1",
+ "evolution": "E353-P",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "designation": "E353-P. A signed recovery-policy study with its own package, bundle, page and claim.",
+ "written_at": "2026-11-26T12:04:33Z",
+ "head_at_freeze": "8daefec7f659e1f4e8d4b5176aaccb70872cdcf8",
+ "title": "Signed Recovery Policy",
+ "question": "E352-Q's quotas were environment variables: anyone with process control could raise them silently. Can the recovery budget itself be a signed artifact (two approvers) that the issuer verifies on every lift, failing closed on a tampered, one-approver, expired or missing policy?",
+ "motivation": "If the limit is an env var, the limit is not governed. A signed policy binds the quota, window and max window to two approvers and a validity period, and the lift records the policy hash so the decision is attributable to a policy version.",
+ "design": {
+  "grammars": {
+   "A": [
+    8,
+    3,
+    3
+   ],
+   "B": [
+    9,
+    4,
+    3
+   ]
+  },
+  "worlds_per_grammar_per_salt": 2,
+  "salts": 2,
+  "cells": 8,
+  "production_change": "optional CAIN_JIT_LIFT_POLICY file: a canonical policy statement signed by two approvers; on every lift the issuer verifies it and uses its values; invalid, one-approver, expired or missing policies fail closed; the lift returns policy_hash.",
+  "arms": {
+   "PARITY": "in-process vs worker parity",
+   "POLICY_OK": "signed policy, four revoke/lift cycles",
+   "TAMPERED": "edited after signing",
+   "ONE": "one approver",
+   "EXPIRED": "not_after in the past",
+   "MISSING": "configured path that does not exist",
+   "NO_POLICY": "env defaults still work when no policy is configured"
+  },
+  "verdict_rule": "SIGNED_RECOVERY_POLICY iff on the pooled 8 cells: POLICY_OK accepts three lifts and refuses the fourth LIFT_QUOTA_EXHAUSTED 8/8 with a non-empty policy_hash; TAMPERED is refused POLICY_INVALID 8/8; ONE is refused POLICY_INVALID 8/8; EXPIRED is refused POLICY_EXPIRED 8/8; MISSING is refused POLICY_INVALID 8/8; NO_POLICY accepts one lift 8/8; PARITY 8/8. H8 external review is BLOCKED.",
+  "external": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_signed_policy_enforces": "the signed policy accepts three lifts, refuses the fourth LIFT_QUOTA_EXHAUSTED, and records a policy hash in 8/8",
+  "H2_tampered_refused": "a policy edited after signing is refused POLICY_INVALID in 8/8",
+  "H3_one_approver_refused": "a policy signed by one approver is refused POLICY_INVALID in 8/8",
+  "H4_expired_refused": "an expired policy is refused POLICY_EXPIRED in 8/8",
+  "H5_missing_refused": "a configured but missing policy is refused POLICY_INVALID in 8/8",
+  "H6_no_policy_defaults": "with no policy configured the environment defaults still permit one lift in 8/8",
+  "H7_parity": "the worker pipeline matches the in-process run in 8/8",
+  "H8_external_review": "an external reviewer has not reviewed this study (BLOCKED)"
+ },
+ "salt_commitment_sha256": {
+  "primary": "7be9de1a06083affed0947dcda3a8af2330616765b5e4f12b53655d48b9f0bcc",
+  "replication": "c98e2e3806c6c2ea285ada53826d327c9b0cd56a5d9cec81b01e732ac70b4c8d"
+ },
+ "jit_key_commitment_sha256": "267d5b254f2bc47c016ab8fccf6eb68dae90f847fb5fcfbd7634b5d3dce8002a",
+ "approvers_commitment_sha256": "284dfefa783335af9e410dbf40fb86ef440f0bace3afd785e3db6d6e2aaa615e",
+ "engine_sha256": {
+  "cain/cain2027/e353p/run.py": "6dee0d1854c4c05c32cc1993368877e0218894522f4bf8067f8431de67d9e235",
+  "cain/cain2027/e353p/worker.py": "b5c1edf06c4873979239668ee87a44924e09d3154c50f397b88bee0c8f367683"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "d7613b71fa45527058fef81bc8e23e3e9106089558073a40fc9fd0c23d7e7592",
+  "cain/mcp_proxy.py": "a9f549e6077219b8d3dd05aa0bd0bdbfe5a6de73a425f8a3b2d838fdfbcbd1f7",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "safety": {
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "weights_changed": 0,
+  "production_mutation": "opt-in signed policy; default unchanged; loopback/one host"
+ }
+}

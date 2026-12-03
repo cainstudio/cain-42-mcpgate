@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.e345r.revocations.v1",
+ "count": 16,
+ "rows": [
+  {
+   "principal": "agent:e345r:primary-A-0:epoch",
+   "not_before": 1795665674.607659,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:primary-A-0:mint",
+   "not_before": 1795665680.6823258,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:primary-A-1:epoch",
+   "not_before": 1795665695.037461,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:primary-A-1:mint",
+   "not_before": 1795665701.174017,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:primary-B-0:epoch",
+   "not_before": 1795665719.8990183,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:primary-B-0:mint",
+   "not_before": 1795665726.4932275,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:primary-B-1:epoch",
+   "not_before": 1795665743.5493207,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:primary-B-1:mint",
+   "not_before": 1795665749.849852,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:replication-A-0:epoch",
+   "not_before": 1795665763.5886436,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:replication-A-0:mint",
+   "not_before": 1795665770.2057378,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:replication-A-1:epoch",
+   "not_before": 1795665784.4766304,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:replication-A-1:mint",
+   "not_before": 1795665790.190043,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:replication-B-0:epoch",
+   "not_before": 1795665807.5578969,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:replication-B-0:mint",
+   "not_before": 1795665813.6033003,
+   "reason": "revoke before any call"
+  },
+  {
+   "principal": "agent:e345r:replication-B-1:epoch",
+   "not_before": 1795665830.49254,
+   "reason": "E345-R per-read revocation"
+  },
+  {
+   "principal": "agent:e345r:replication-B-1:mint",
+   "not_before": 1795665836.582234,
+   "reason": "revoke before any call"
+  }
+ ]
+}

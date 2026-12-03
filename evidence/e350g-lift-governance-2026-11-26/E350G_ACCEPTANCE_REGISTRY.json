@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.e350g.acceptance.v1",
+ "verdict": "LIFT_GOVERNANCE_BOUNDED",
+ "criteria": {
+  "H1_resume_once": "SUPPORTED",
+  "H2_one_lift_per_epoch": "SUPPORTED",
+  "H3_new_epoch_resets_budget": "SUPPORTED",
+  "H4_reason_required": "SUPPORTED",
+  "H5_ticket_required": "SUPPORTED",
+  "H6_replay_refused": "SUPPORTED",
+  "H7_audit_chain": "SUPPORTED",
+  "H8_parity": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "all_pass": true,
+ "note": "A PASS requires executed evidence, not the code's existence."
+}

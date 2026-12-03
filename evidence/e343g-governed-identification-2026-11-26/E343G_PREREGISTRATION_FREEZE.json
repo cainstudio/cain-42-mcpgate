@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.e343g.preregistration_freeze.v1",
+ "evolution": "E343-G",
+ "frozen_at": "2026-11-26T02:58:32Z",
+ "preregistration_sha256": "81f46a8c0c9da7049f426fd9907b5e85bf331f0d4b807e5ec7359ff8365c3431",
+ "salt_commitment_sha256": {
+  "primary": "eda375f9c0291fa9c2a3e793c5282dbe8cc90d2b1d1971353ce153fa76ef12a9",
+  "replication": "da0542b2724c1d174da6bc3a55c9a005d571e6a8e6ae39803387aa9ef5a63b1e"
+ },
+ "engine_sha256": {
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "dependency_sha256": {
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/mcp_proxy.py": "5790143b9135cc9e67985f2a50c71fd67232852a547d63fce2b94195462715fe",
+  "cain/jit_capability.py": "0feb80f8fbafff77fd57bdf1ebe2c454bf0d91be9ef82031774cedcc95510e64",
+  "cain/quarantine.py": "4440126db88010953a2eef0f76b3c50103404b7aa7425b77e7968c2cc2ac238c"
+ },
+ "head": "87313d8fcbfe64190cf72bedfc7268f7e71215c2",
+ "note": "Salts are committed by SHA-256 before any sealed world is generated; the engine and dependency hashes are the run that follows.",
+ "amended": "D1: the first sealed launch completed all 48 cells but crashed in report assembly (`prim['escalate']['cells']` was missing); no report, no row retained. The line was fixed; design, salts, worlds, arms and thresholds unchanged. v1 freeze preserved."
+}

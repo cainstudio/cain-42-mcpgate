@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.e357a.preregistration.v1",
+ "evolution": "E357-A",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "written_at": "2026-11-26T12:53:25Z",
+ "head_at_freeze": "f45497d281f757bc906bc45a1a6dbd994cb3dd9c",
+ "title": "Anchor-Before-Accept: a lift is accepted only if the Byzantine quorum anchors it",
+ "question": "E355-A anchored a ledger head once. Can the issuer make the anchor a synchronous gate: compute the pending entry hash, notarize it in the live PBFT quorum, and accept the lift only if the quorum returns a verified receipt for exactly that hash?",
+ "motivation": "A post-hoc anchor is an audit record; a synchronous anchor is an authorization gate. If the fabric cannot anchor the entry, the recovery action must fail closed and write nothing.",
+ "design": {
+  "kind": "live gate study",
+  "gate": "CAIN_JIT_ANCHOR_URL / CAIN_JIT_ANCHOR_KEY; the issuer notarizes the pending v2 entry hash before insert",
+  "arms": {
+   "ANCHORED": "three lifts with the live anchor; receipts re-verified offline",
+   "ANCHOR_DOWN": "one lift with an unreachable anchor; must refuse and write no entry",
+   "UNANCHORED": "one lift with no anchor configured; opt-out still works"
+  },
+  "verdict_rule": "ANCHOR_BEFORE_ACCEPT iff three live anchored lifts are accepted with anchor sequences and their receipts verify offline; an unreachable anchor refuses with an ANCHOR_FAILED reason and writes zero entries; an unanchored lift is accepted with no anchor sequence and one entry; the ledger chain verifies. H6 external review is BLOCKED.",
+  "external": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_anchored_lifts_accepted": "three lifts with the live anchor are accepted and each records an anchor sequence",
+  "H2_receipts_verify_offline": "each anchor receipt verifies offline for its own entry hash",
+  "H3_anchor_down_fails_closed": "an unreachable anchor refuses the lift with ANCHOR_FAILED and writes zero entries",
+  "H4_unanchored_opt_out": "without an anchor configured one lift is accepted with no anchor sequence and one entry",
+  "H5_ledger_chain": "the ledger contains the anchored and unanchored entries in one valid chain",
+  "H6_external_review": "an external reviewer has not reviewed this study (BLOCKED)"
+ },
+ "engine_sha256": {
+  "cain/cain2027/e357a/run.py": "51f59109da001b8a2640e1e54814331c1ae1c7b402d0a9cbf905ee9fd723bb23"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "a598604625ab73101d7e0482a9e42e3976a7e02919fffd72785a6da31c7c051c",
+  "scripts/cain42_bft/verify_qaas_receipt.py": "609e1d41656a32eb0e873714c9975662bb070ff47ecf0dd5c810502577e9884f",
+  "scripts/cain42_bft/verify_pbft_qc_bundle.py": "1d90370f3ab7270d95b4c104f2dda318ea9b21fe062c99da9b58d78da9234132"
+ },
+ "safety": {
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "weights_changed": 0,
+  "notes": "live API calls; the key is read from .env and never written to the report"
+ }
+}

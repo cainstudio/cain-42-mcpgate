@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.e353p.policies.v1",
+ "approvers_public": {
+  "alice": "424a1193b88bd19070f530f6da233d318f5904614062760b3d2861cd9463f2b5",
+  "bob": "944e48ee77c2129b13d12c74464f508819dbeecc7b5b2650dc88f2d1325b4637"
+ },
+ "policies": {
+  "ok": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 3,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.1844134,
+    "not_after": 1795698273.1844144
+   },
+   "signatures": {
+    "alice": "2a42961eb733285bf96513c6aa4da4599cacdf0a62a2c7f789a917e75a15635aa8e5b1d94176b9632f94a49d2c047102e6ddcc5f8f7c0188754d99b756042a0c",
+    "bob": "84649d2aeec8be4df2cdaf63d8103ab9a1d0f28befcd8a338b062f39d9bda1ae631d072fa54e41a64b0716d4cef1b854282ae92d70d589b0bf94973bd2029a04"
+   }
+  },
+  "tampered": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 5,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.1885614,
+    "not_after": 1795698273.188563
+   },
+   "signatures": {
+    "alice": "83ec7f552c181ce471dfea1d1a7351011c2c94eb685e9d500ea0830ed320c234762ac350f2502984f228c1b094570390f97d288f2d3a7eb9a2ed268c0b83dd02",
+    "bob": "bd4913982167237f821511031bfa7182c1a15c0398363109381f2aea7c21c50410a02ec8eb249a1decae2e3cf6147a24fb56391e559f4fc9c964523f4e5ef702"
+   }
+  },
+  "one": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 3,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.188832,
+    "not_after": 1795698273.1888325
+   },
+   "signatures": {
+    "alice": "12c16166c7f7a1774961debf3dce8c708aca152e7537c71c1d6f43373b63e1ef971c49a13a42f56d208ccb8724d0da5a86512f70b9c25ee0c461cb9ed39e0700"
+   }
+  },
+  "expired": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 3,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.1889496,
+    "not_after": 1795694663.188946
+   },
+   "signatures": {
+    "alice": "abe23df74d654147608b674ca4e4392f5985cb19a73102545c5ec799ef37eac2eaeb75f6adffe9021ae6e92d8d00a28477aa8df95b22894530e13d0de1e9c302",
+    "bob": "ff6130c6820ca1ef7abcb5deb02aa76d5efce17c73a362a021f937efb3a7074ce7cc63cb50960f08bfe8a526f0abaabfa9e6b6bdfedacf75ab4e907a61464e04"
+   }
+  }
+ }
+}

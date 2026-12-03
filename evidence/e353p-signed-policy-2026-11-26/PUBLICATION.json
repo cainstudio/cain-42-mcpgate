@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.e353p.publication.v1",
+ "evolution": "E353-P",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T12:11:02Z",
+ "verdict": "SIGNED_RECOVERY_POLICY",
+ "merkle_root": "305eced36924896bf03f4f99a650731e5610671ee3530261ef606bf86ce3b570",
+ "seal": "OMEGA-000000365",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e353p.html",
+  "mcpgate": "https://mcpgate.online/e353p.html",
+  "clawx": "https://clawx.click/e353p.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e353p_offline.py",
+ "verifier_checks": "40/40",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; E306/E334 and production paths are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "The policy signatures use study-generated Ed25519 approver keys; real identity/KMS is not solved.",
+  "The policy values (3 lifetime, max 300 s) are policy, not proofs of the right policy.",
+  "A signed policy bounds the issuer's check; it does not prevent an operator from replacing the file with another validly signed policy (by the same approvers).",
+  "The lift records the policy hash; the ledger chain does not yet include it.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "production_change": "opt-in signed recovery policy (CAIN_JIT_LIFT_POLICY); default unchanged"
+}

@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.e353p.acceptance.v1",
+ "verdict": "SIGNED_RECOVERY_POLICY",
+ "criteria": {
+  "H1_signed_policy_enforces": "SUPPORTED",
+  "H2_tampered_refused": "SUPPORTED",
+  "H3_one_approver_refused": "SUPPORTED",
+  "H4_expired_refused": "SUPPORTED",
+  "H5_missing_refused": "SUPPORTED",
+  "H6_no_policy_defaults": "SUPPORTED",
+  "H7_parity": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "all_pass": true,
+ "note": "A PASS requires executed evidence, not the code's existence."
+}

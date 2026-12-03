@@ -1,0 +1,17 @@
+{
+ "deviations": [
+  {
+   "id": "D1",
+   "kind": "reporting-only engine fix after the first completed launch",
+   "detail": "The first launch finished primary and replication (48 cells) but crashed while building the report because `prim['escalate']['cells']` did not exist. No report and no row were written, so no result was retained or selectively reported. The missing counter was added; no world, salt, arm, threshold or hypothesis changed.",
+   "first_freeze": "E343G_PREREGISTRATION_FREEZE.v1.json",
+   "original_engine_sha256": {
+    "cain/cain2027/e343g/run.py": "6e2087d9c9bbcc0bcb5558aa029fcc147dc9df40a5f731e633261622b73724a9"
+   },
+   "amended_engine_sha256": {
+    "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+   },
+   "at": "2026-11-26T02:58:32Z"
+  }
+ ]
+}

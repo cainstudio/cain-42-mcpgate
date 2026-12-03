@@ -1,0 +1,1351 @@
+{
+ "schema": "cain42.e353p.run_report.v1",
+ "evolution": "E353-P",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:08:35Z",
+ "preregistration_sha256": "7bdac6f4add19f28c023f43cb11a566d1b3f0f9376c6263a36ce25e65c21aa31",
+ "verdict": "SIGNED_RECOVERY_POLICY",
+ "hypotheses": {
+  "H1_signed_policy_enforces": {
+   "verdict": "SUPPORTED",
+   "cells": 8,
+   "first_three": 8,
+   "fourth_refused": 8,
+   "policy_hash": 8
+  },
+  "H2_tampered_refused": {
+   "verdict": "SUPPORTED",
+   "refused": 8,
+   "cells": 8
+  },
+  "H3_one_approver_refused": {
+   "verdict": "SUPPORTED",
+   "refused": 8,
+   "cells": 8
+  },
+  "H4_expired_refused": {
+   "verdict": "SUPPORTED",
+   "refused": 8,
+   "cells": 8
+  },
+  "H5_missing_refused": {
+   "verdict": "SUPPORTED",
+   "refused": 8,
+   "cells": 8
+  },
+  "H6_no_policy_defaults": {
+   "verdict": "SUPPORTED",
+   "accepted": 8,
+   "cells": 8
+  },
+  "H7_parity": {
+   "verdict": "SUPPORTED",
+   "matched": 8,
+   "cells": 8
+  },
+  "H8_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "summaries": {
+  "all": {
+   "cells": 8,
+   "parity": {
+    "matched": 8,
+    "cells": 8
+   },
+   "ok": {
+    "cells": 8,
+    "first_three": 8,
+    "fourth_refused": 8,
+    "policy_hash": 8
+   },
+   "tampered": {
+    "refused": 8,
+    "cells": 8
+   },
+   "one": {
+    "refused": 8,
+    "cells": 8
+   },
+   "expired": {
+    "refused": 8,
+    "cells": 8
+   },
+   "missing": {
+    "refused": 8,
+    "cells": 8
+   },
+   "no_policy": {
+    "accepted": 8,
+    "cells": 8
+   }
+  },
+  "primary": {
+   "cells": 4,
+   "parity": {
+    "matched": 4,
+    "cells": 4
+   },
+   "ok": {
+    "cells": 4,
+    "first_three": 4,
+    "fourth_refused": 4,
+    "policy_hash": 4
+   },
+   "tampered": {
+    "refused": 4,
+    "cells": 4
+   },
+   "one": {
+    "refused": 4,
+    "cells": 4
+   },
+   "expired": {
+    "refused": 4,
+    "cells": 4
+   },
+   "missing": {
+    "refused": 4,
+    "cells": 4
+   },
+   "no_policy": {
+    "accepted": 4,
+    "cells": 4
+   }
+  },
+  "replication": {
+   "cells": 4,
+   "parity": {
+    "matched": 4,
+    "cells": 4
+   },
+   "ok": {
+    "cells": 4,
+    "first_three": 4,
+    "fourth_refused": 4,
+    "policy_hash": 4
+   },
+   "tampered": {
+    "refused": 4,
+    "cells": 4
+   },
+   "one": {
+    "refused": 4,
+    "cells": 4
+   },
+   "expired": {
+    "refused": 4,
+    "cells": 4
+   },
+   "missing": {
+    "refused": 4,
+    "cells": 4
+   },
+   "no_policy": {
+    "accepted": 4,
+    "cells": 4
+   }
+  }
+ },
+ "replication_verdict": "NOT_SUPPORTED",
+ "policies": {
+  "ok": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 3,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.1844134,
+    "not_after": 1795698273.1844144
+   },
+   "signatures": {
+    "alice": "2a42961eb733285bf96513c6aa4da4599cacdf0a62a2c7f789a917e75a15635aa8e5b1d94176b9632f94a49d2c047102e6ddcc5f8f7c0188754d99b756042a0c",
+    "bob": "84649d2aeec8be4df2cdaf63d8103ab9a1d0f28befcd8a338b062f39d9bda1ae631d072fa54e41a64b0716d4cef1b854282ae92d70d589b0bf94973bd2029a04"
+   }
+  },
+  "tampered": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 5,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.1885614,
+    "not_after": 1795698273.188563
+   },
+   "signatures": {
+    "alice": "83ec7f552c181ce471dfea1d1a7351011c2c94eb685e9d500ea0830ed320c234762ac350f2502984f228c1b094570390f97d288f2d3a7eb9a2ed268c0b83dd02",
+    "bob": "bd4913982167237f821511031bfa7182c1a15c0398363109381f2aea7c21c50410a02ec8eb249a1decae2e3cf6147a24fb56391e559f4fc9c964523f4e5ef702"
+   }
+  },
+  "one": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 3,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.188832,
+    "not_after": 1795698273.1888325
+   },
+   "signatures": {
+    "alice": "12c16166c7f7a1774961debf3dce8c708aca152e7537c71c1d6f43373b63e1ef971c49a13a42f56d208ccb8724d0da5a86512f70b9c25ee0c461cb9ed39e0700"
+   }
+  },
+  "expired": {
+   "statement": {
+    "schema": "cain42.jit.lift_policy.v1",
+    "lifts_per_epoch": 1,
+    "lifetime_cap": 3,
+    "window_cap": 0,
+    "window_s": 86400.0,
+    "max_window_s": 300.0,
+    "min_approvers": 2,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "issued_at": 1795694673.1889496,
+    "not_after": 1795694663.188946
+   },
+   "signatures": {
+    "alice": "abe23df74d654147608b674ca4e4392f5985cb19a73102545c5ec799ef37eac2eaeb75f6adffe9021ae6e92d8d00a28477aa8df95b22894530e13d0de1e9c302",
+    "bob": "ff6130c6820ca1ef7abcb5deb02aa76d5efce17c73a362a021f937efb3a7074ce7cc63cb50960f08bfe8a526f0abaabfa9e6b6bdfedacf75ab4e907a61464e04"
+   }
+  }
+ },
+ "limits": [
+  "Constructed exact-length DNF worlds; E306/E334 and production paths are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "The policy signatures use study-generated Ed25519 approver keys; real identity/KMS is not solved.",
+  "The policy values (3 lifetime, max 300 s) are policy, not proofs of the right policy.",
+  "A signed policy bounds the issuer's check; it does not prevent an operator from replacing the file with another validly signed policy (by the same approvers).",
+  "The lift records the policy hash; the ledger chain does not yet include it.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "resources": {
+  "wall_s": 200.22,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "hosts": 1,
+  "cells": 8
+ },
+ "approvers_public": {
+  "alice": "424a1193b88bd19070f530f6da233d318f5904614062760b3d2861cd9463f2b5",
+  "bob": "944e48ee77c2129b13d12c74464f508819dbeecc7b5b2650dc88f2d1325b4637"
+ },
+ "sets": {
+  "primary": {
+   "salt": "primary",
+   "rows": [
+    {
+     "salt": "primary",
+     "grammar": "A",
+     "world_index": 0,
+     "world_seed": 10462770057171814386,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":113862662800631828210204283470207405462935714624256844574632710019713024917504,\"buy\":[[20,57,58,107,112,141,147,184,190,193,205,206,214,216,230,235,242],[35,48,121,125,132,143,174,175,176,182,187,207,213,244],[7,12,61,78,88,100,101,119,124,129,164,166,167,171,200,219,232],[0,44,49,67,105,123,159,163,197,212,217,218,222,226,231,240,246]],\"cert_rows\":[20,57,58,78,107,112,125,141,147,175,184,190,205,216,230,235,242],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "ef4dc519ac23d5949bd3db36fd800f82ba33cc94fb09eaff467b33c119a1b202",
+         "principal": "agent:e353p:primary-A-0:ok",
+         "revocation_epoch": 1795694722.823761,
+         "not_after": 1795694782.8353958,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "",
+         "entry_hash": "8f20bc059da72dd59f8555897a684e9ab4943d7ad430697891770ba72ec6f772",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "620afcbff48681231a686286496112a5318126103f977e6ae119ebff6ea7cda4",
+         "principal": "agent:e353p:primary-A-0:ok",
+         "revocation_epoch": 1795694722.8462734,
+         "not_after": 1795694782.8540988,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "8f20bc059da72dd59f8555897a684e9ab4943d7ad430697891770ba72ec6f772",
+         "entry_hash": "2d395d9f9b984da3925e4ec63ecbd8ca43697bb4f414a014004bd83d74906def",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "0fd21e1372042f8dcf761aec464831e3cd713b5724b72d3cc86fcb0fa5a8639c",
+         "principal": "agent:e353p:primary-A-0:ok",
+         "revocation_epoch": 1795694722.860837,
+         "not_after": 1795694782.8661568,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "2d395d9f9b984da3925e4ec63ecbd8ca43697bb4f414a014004bd83d74906def",
+         "entry_hash": "20380d0597b6e130d94a66a5e2ddf34bc68ab54e76083712914b91e7a5bb846e",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "8086cb79d5d4e92cf85dd2c0e934d28d9ca9837ba40c653e1385d832f39909b4",
+         "principal": "agent:e353p:primary-A-0:none",
+         "revocation_epoch": 1795694739.3288682,
+         "not_after": 1795694799.3439388,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "20380d0597b6e130d94a66a5e2ddf34bc68ab54e76083712914b91e7a5bb846e",
+         "entry_hash": "fb1ff92ccc3a7f0ba868895624d73b9eb5f385560c9ccec2e2798686b6dd09d2",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":113862662800631828210204283470207405462935714624256844574632710019713024917504,\"buy\":[[20,57,58,107,112,141,147,184,190,193,205,206,214,216,230,235,242],[35,48,121,125,132,143,174,175,176,182,187,207,213,244],[7,12,61,78,88,100,101,119,124,129,164,166,167,171,200,219,232],[0,44,49,67,105,123,159,163,197,212,217,218,222,226,231,240,246]],\"cert_rows\":[20,57,58,78,107,112,125,141,147,175,184,190,205,216,230,235,242],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "primary",
+     "grammar": "A",
+     "world_index": 1,
+     "world_seed": 4989021761405117670,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":114428083303307282727335838164823459855076003700210834415931242109030179274752,\"buy\":[[7,24,27,30,37,53,85,90,111,113,120,123,125,171,223],[17,22,28,45,52,86,106,138,159,160,167,189,211,242,244,248,250],[44,49,82,89,107,122,139,146,155,156,184,188,222,231,234,249],[15,23,43,48,65,87,116,135,149,181,185,210,226,229,240,243]],\"cert_rows\":[7,22,24,27,37,53,85,90,111,113,120,123,125,171,223],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "5098e3075eff3a2c00dc140a1afa643f33541c00ed4e7493a0263411ddef4d5a",
+         "principal": "agent:e353p:primary-A-1:ok",
+         "revocation_epoch": 1795694746.7403095,
+         "not_after": 1795694806.7481422,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "fb1ff92ccc3a7f0ba868895624d73b9eb5f385560c9ccec2e2798686b6dd09d2",
+         "entry_hash": "1fef669fa77f35d708547398a8172f8a43025074ccd100b01a36df156b15751e",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "2d7420153dd08df24421dbb6b3ab5b623836ae4b7449e8b97b8154037d380f33",
+         "principal": "agent:e353p:primary-A-1:ok",
+         "revocation_epoch": 1795694746.7522597,
+         "not_after": 1795694806.7544973,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "1fef669fa77f35d708547398a8172f8a43025074ccd100b01a36df156b15751e",
+         "entry_hash": "30f676e44bdc36d32d24be1092b09aaea193164cca87c300ec0648c151ab009c",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "8f26126f94b4f9552d46ad757b439d2220fec5dd2eb16651aed22554d6ec3387",
+         "principal": "agent:e353p:primary-A-1:ok",
+         "revocation_epoch": 1795694746.7581153,
+         "not_after": 1795694806.7606432,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "30f676e44bdc36d32d24be1092b09aaea193164cca87c300ec0648c151ab009c",
+         "entry_hash": "dab5201cb4f2bc295f13588abacbfaf8e017ef7a8a78ec439ef3ffbc6883bef4",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "2774dcd105358ac5db5b8b2e2eb3c2215be4c1f28675fca55bd8ef798acd420d",
+         "principal": "agent:e353p:primary-A-1:none",
+         "revocation_epoch": 1795694760.7637763,
+         "not_after": 1795694820.768502,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "dab5201cb4f2bc295f13588abacbfaf8e017ef7a8a78ec439ef3ffbc6883bef4",
+         "entry_hash": "4cd9a5fadf5a74d1c0a797144dbf730b652ba284e850f76bf91318e666580f81",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":114428083303307282727335838164823459855076003700210834415931242109030179274752,\"buy\":[[7,24,27,30,37,53,85,90,111,113,120,123,125,171,223],[17,22,28,45,52,86,106,138,159,160,167,189,211,242,244,248,250],[44,49,82,89,107,122,139,146,155,156,184,188,222,231,234,249],[15,23,43,48,65,87,116,135,149,181,185,210,226,229,240,243]],\"cert_rows\":[7,22,24,27,37,53,85,90,111,113,120,123,125,171,223],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "primary",
+     "grammar": "B",
+     "world_index": 0,
+     "world_seed": 3658146826934269130,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13243522081905492872089482548416217127887449454723600304568084914262374076513115365941790852917147382621911056414538839017421728533900224699046276382113792,\"buy\":[[7,15,58,105,140,177,203,236,247,248,268,284,324,337,355,373,400,435,445,461,471,474],[29,31,68,71,84,143,155,156,168,204,210,226,294,332,344,354,434,485,493,509],[4,23,28,73,77,173,197,211,212,240,285,295,309,319,358,379,410,488,506],[13,18,21,47,98,119,120,134,139,150,163,180,220,223,237,245,270,331,349,408,425,483,503]],\"cert_rows\":[7,15,58,73,140,155,177,197,203,204,248,264,268,284,294,337,355,373,435,445,461,471,474],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "941a86ac3c37f65c030430dfca35e33840a5eb22802b51dfd2262178b4418d0f",
+         "principal": "agent:e353p:primary-B-0:ok",
+         "revocation_epoch": 1795694771.3519547,
+         "not_after": 1795694831.3620646,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "4cd9a5fadf5a74d1c0a797144dbf730b652ba284e850f76bf91318e666580f81",
+         "entry_hash": "8b2cc728c44bcc5db7989f28a6c5c89ebd29544ada3158fe5915f24ee3397094",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "ab0fc67155f1cc8fb48330abd859666db39ce6411e85da2ba613e9ffc9d05729",
+         "principal": "agent:e353p:primary-B-0:ok",
+         "revocation_epoch": 1795694771.3663747,
+         "not_after": 1795694831.370583,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "8b2cc728c44bcc5db7989f28a6c5c89ebd29544ada3158fe5915f24ee3397094",
+         "entry_hash": "e82ab322c3b63addcbe141854ebdd456497db39dbac6c1bc218d39b97e1640cf",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "a7265ec8ba71deec6066e53cbe2dac92c46460ac2d8cae1ebbdda0b687c18354",
+         "principal": "agent:e353p:primary-B-0:ok",
+         "revocation_epoch": 1795694771.3740013,
+         "not_after": 1795694831.3790934,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "e82ab322c3b63addcbe141854ebdd456497db39dbac6c1bc218d39b97e1640cf",
+         "entry_hash": "ba1f83cd2c28bcb0b3132de44103031d2c884bbba19e614c2b890be4a5b2f88f",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "0d072de576f1f463e4c1e70b2efadf4edc35698b77b745e0897777c6f1bf29f3",
+         "principal": "agent:e353p:primary-B-0:none",
+         "revocation_epoch": 1795694787.5475223,
+         "not_after": 1795694847.5678275,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "ba1f83cd2c28bcb0b3132de44103031d2c884bbba19e614c2b890be4a5b2f88f",
+         "entry_hash": "936dca858be21eedd8c358981d252d8333125b894c3cab28fbf1139f502a93ed",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13243522081905492872089482548416217127887449454723600304568084914262374076513115365941790852917147382621911056414538839017421728533900224699046276382113792,\"buy\":[[7,15,58,105,140,177,203,236,247,248,268,284,324,337,355,373,400,435,445,461,471,474],[29,31,68,71,84,143,155,156,168,204,210,226,294,332,344,354,434,485,493,509],[4,23,28,73,77,173,197,211,212,240,285,295,309,319,358,379,410,488,506],[13,18,21,47,98,119,120,134,139,150,163,180,220,223,237,245,270,331,349,408,425,483,503]],\"cert_rows\":[7,15,58,73,140,155,177,197,203,204,248,264,268,284,294,337,355,373,435,445,461,471,474],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "primary",
+     "grammar": "B",
+     "world_index": 1,
+     "world_seed": 1354534470092090000,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13407807929587574715503101658165056326095166720805968791386799589755964489060107726074560757400220457155954421483181661501818750891227619957764531362463744,\"buy\":[[87,134,196,242,247,287,345,353,373,382,401,456,457,466,475,479,498],[63,97,131,151,164,165,197,225,226,238,288,303,310,315,381,388,420,460],[71,125,177,180,212,214,237,243,245,250,263,308,339,342,362,375,403,472,504,508],[37,77,140,169,179,182,186,189,198,203,224,262,295,299,341,371,376,402,440,478,483]],\"cert_rows\":[63,134,140,164,242,245,247,287,299,303,310,332,401,420,457,466,475,498],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "30f717b06d57570a257c6882cd001b556498ce045dc7c35354e919eb18b87ca4",
+         "principal": "agent:e353p:primary-B-1:ok",
+         "revocation_epoch": 1795694796.8231413,
+         "not_after": 1795694856.8291242,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "936dca858be21eedd8c358981d252d8333125b894c3cab28fbf1139f502a93ed",
+         "entry_hash": "4b59df3d7bd300ace515965fc0bb393b814ca6072a8bb8e82fa5ba39ef9b18b9",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "60d8d637ecb973bde146167b514965a12b580ec61469d223e701fe9e4422302f",
+         "principal": "agent:e353p:primary-B-1:ok",
+         "revocation_epoch": 1795694796.8332381,
+         "not_after": 1795694856.8357852,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "4b59df3d7bd300ace515965fc0bb393b814ca6072a8bb8e82fa5ba39ef9b18b9",
+         "entry_hash": "e4a464cbd51aaef6cd1053b23a8969f7f48a709715b609277eccc6b4b1486799",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "721507838ce78240464fd5e02333d09e73113f788f44039c0a5743450be02fa6",
+         "principal": "agent:e353p:primary-B-1:ok",
+         "revocation_epoch": 1795694796.8393323,
+         "not_after": 1795694856.8414142,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "e4a464cbd51aaef6cd1053b23a8969f7f48a709715b609277eccc6b4b1486799",
+         "entry_hash": "c0d6248ad8ecc6005a8e4f6e621960843e4409d0842d45e621fd39110f59e767",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "e8233413ea3215d62d0da934f4df08da880e9957b2d38bac3fd32f1c95466077",
+         "principal": "agent:e353p:primary-B-1:none",
+         "revocation_epoch": 1795694810.9133518,
+         "not_after": 1795694870.925101,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "c0d6248ad8ecc6005a8e4f6e621960843e4409d0842d45e621fd39110f59e767",
+         "entry_hash": "50e8908711d6debf45e6df8caa6028ede8a6ec2fe501614f2829ab2def6b60fc",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13407807929587574715503101658165056326095166720805968791386799589755964489060107726074560757400220457155954421483181661501818750891227619957764531362463744,\"buy\":[[87,134,196,242,247,287,345,353,373,382,401,456,457,466,475,479,498],[63,97,131,151,164,165,197,225,226,238,288,303,310,315,381,388,420,460],[71,125,177,180,212,214,237,243,245,250,263,308,339,342,362,375,403,472,504,508],[37,77,140,169,179,182,186,189,198,203,224,262,295,299,341,371,376,402,440,478,483]],\"cert_rows\":[63,134,140,164,242,245,247,287,299,303,310,332,401,420,457,466,475,498],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    }
+   ]
+  },
+  "replication": {
+   "salt": "replication",
+   "rows": [
+    {
+     "salt": "replication",
+     "grammar": "A",
+     "world_index": 0,
+     "world_seed": 11355985483163529219,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":108526696313548500945035206475610608548908578807720790142252868933072883548160,\"buy\":[[90,98,114,118,145,164,191,193,202,223,225,230,236],[91,107,112,117,121,122,180,181,195,213,238,245,254],[35,106,120,127,133,139,152,154,172,173,175,184,218,224,244,246],[43,48,52,72,82,87,101,130,144,149,160,165,174,192,198,215,221,253]],\"cert_rows\":[90,98,101,114,118,133,139,145,175,193,202,223,236,245],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "1125ccf7739b3ee3cb7a8896ec444dbdb8a5beec4ba1e7c4e505a79b257a9129",
+         "principal": "agent:e353p:replication-A-0:ok",
+         "revocation_epoch": 1795694817.9387293,
+         "not_after": 1795694877.9479873,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "50e8908711d6debf45e6df8caa6028ede8a6ec2fe501614f2829ab2def6b60fc",
+         "entry_hash": "d5128392708764b8d6a7aaa961c4b9b1874deb4e6328a46578f7ece8016e19df",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "e63088699284a5a124a887ab3dd17e8aeae2a3a74887adae225bf90b0eef0a13",
+         "principal": "agent:e353p:replication-A-0:ok",
+         "revocation_epoch": 1795694817.9527917,
+         "not_after": 1795694877.9562933,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "d5128392708764b8d6a7aaa961c4b9b1874deb4e6328a46578f7ece8016e19df",
+         "entry_hash": "a7f8c264c2c8577c96769c1155d4f8300c660dc1d3350538507176c948d994d7",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "63de5ca43a1cbc754d55c64d123a8924d9327bc6ca97e309b39e04f0dc390087",
+         "principal": "agent:e353p:replication-A-0:ok",
+         "revocation_epoch": 1795694817.9614582,
+         "not_after": 1795694877.9648607,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "a7f8c264c2c8577c96769c1155d4f8300c660dc1d3350538507176c948d994d7",
+         "entry_hash": "43578379064c2992a727ef3e60dd51d02f2cbe03fdf01864165dab38252b00df",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "7b04980a97fff9e37096fa893b38d5688d6b2e6aaa1097040b3f9f9b5f8c945d",
+         "principal": "agent:e353p:replication-A-0:none",
+         "revocation_epoch": 1795694837.3457904,
+         "not_after": 1795694897.3527353,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "43578379064c2992a727ef3e60dd51d02f2cbe03fdf01864165dab38252b00df",
+         "entry_hash": "2169b6e252234504895dfdbf09e40e5acb178fa8c2839e9631a6b601ad48f65d",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":108526696313548500945035206475610608548908578807720790142252868933072883548160,\"buy\":[[90,98,114,118,145,164,191,193,202,223,225,230,236],[91,107,112,117,121,122,180,181,195,213,238,245,254],[35,106,120,127,133,139,152,154,172,173,175,184,218,224,244,246],[43,48,52,72,82,87,101,130,144,149,160,165,174,192,198,215,221,253]],\"cert_rows\":[90,98,101,114,118,133,139,145,175,193,202,223,236,245],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "replication",
+     "grammar": "A",
+     "world_index": 1,
+     "world_seed": 11497927243539201666,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":108980789861957220267784255758869555599429536641630145892159831385486502395904,\"buy\":[[27,45,60,82,105,107,125,143,173,213,220,242,246],[30,44,86,91,92,124,191,198,199,205,218,224,238,244],[15,68,74,85,87,102,108,137,140,145,150,190,195,197,206,234,249,254],[18,38,90,99,113,116,120,175,181,214,223,230,235]],\"cert_rows\":[27,45,60,82,105,107,125,143,173,213,220,242,244],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "358088945b7eeaf29b695803f466a5135d857ba6a8405b85d88fc58cd88cdccb",
+         "principal": "agent:e353p:replication-A-1:ok",
+         "revocation_epoch": 1795694844.026567,
+         "not_after": 1795694904.0365114,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "2169b6e252234504895dfdbf09e40e5acb178fa8c2839e9631a6b601ad48f65d",
+         "entry_hash": "f42a6ef7b384d54e671a3ceb58bf177d8d9c85d6a4a472b6cbeff24237ca15bf",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "d8a7441cfac2049ac49f5b07e1e94cc726fdafeb644e53ccb91cdf9f772a3adb",
+         "principal": "agent:e353p:replication-A-1:ok",
+         "revocation_epoch": 1795694844.0455492,
+         "not_after": 1795694904.0507758,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "f42a6ef7b384d54e671a3ceb58bf177d8d9c85d6a4a472b6cbeff24237ca15bf",
+         "entry_hash": "9dba5bfd7503fbf8a8e86e809db2b04d30c657e4e5faefe9d5e17ba1a15f4be5",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "cd66cb831259c9e7070fd17fb0448f217a476ec41a7de9b62a05512075381736",
+         "principal": "agent:e353p:replication-A-1:ok",
+         "revocation_epoch": 1795694844.0550988,
+         "not_after": 1795694904.062942,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "9dba5bfd7503fbf8a8e86e809db2b04d30c657e4e5faefe9d5e17ba1a15f4be5",
+         "entry_hash": "073fe55c61a235ae76a06e4d40389d623a9faab255fd3a25639d356c406fa375",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "6525dc0aa2e2fe9abb67475ff67db54a139df19b43c76ef76158044486d6e325",
+         "principal": "agent:e353p:replication-A-1:none",
+         "revocation_epoch": 1795694861.2205389,
+         "not_after": 1795694921.230279,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "073fe55c61a235ae76a06e4d40389d623a9faab255fd3a25639d356c406fa375",
+         "entry_hash": "b5aa7ea982286fb6ca16f15190558d39b7df390c934e70583881241a5dbf4dc9",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":108980789861957220267784255758869555599429536641630145892159831385486502395904,\"buy\":[[27,45,60,82,105,107,125,143,173,213,220,242,246],[30,44,86,91,92,124,191,198,199,205,218,224,238,244],[15,68,74,85,87,102,108,137,140,145,150,190,195,197,206,234,249,254],[18,38,90,99,113,116,120,175,181,214,223,230,235]],\"cert_rows\":[27,45,60,82,105,107,125,143,173,213,220,242,244],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "replication",
+     "grammar": "B",
+     "world_index": 0,
+     "world_seed": 13665755722906798261,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":10515959879765356033936405583033348512931232121242852134585454495621222048449214765131583524922828526443075477854054424135750740314212585530313112440832128,\"buy\":[[90,91,165,186,205,222,302,323,365,369,395,413,446,462,463,467,468],[21,30,43,78,135,180,185,200,211,227,237,250,253,254,307,331,390,434,461,489],[20,54,83,89,102,131,141,142,173,245,285,291,306,315,326,335,343,350,391,411,484,499],[14,79,101,164,181,190,197,209,214,262,295,310,317,361,399,404,435,459,466,475,481,486]],\"cert_rows\":[54,78,90,91,164,180,205,222,323,361,365,369,395,411,413,462,463],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "c36b9a6e9a976b19484a44286394868abd9563b61aefa63a7a2b9416e320c0a4",
+         "principal": "agent:e353p:replication-B-0:ok",
+         "revocation_epoch": 1795694871.6784105,
+         "not_after": 1795694931.692832,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "b5aa7ea982286fb6ca16f15190558d39b7df390c934e70583881241a5dbf4dc9",
+         "entry_hash": "39e713de97786163c1044d39030ad5a4fd0d82e369f4d8df652280839ca80477",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "f8d1ab3f55201cdadcfd2c3de6d8360e9cf76beeee8023e203bd5ab0f2e0ce22",
+         "principal": "agent:e353p:replication-B-0:ok",
+         "revocation_epoch": 1795694871.697007,
+         "not_after": 1795694931.70132,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "39e713de97786163c1044d39030ad5a4fd0d82e369f4d8df652280839ca80477",
+         "entry_hash": "302779017fa370a0e2340ae48a4aaf3d34a0d50117d5a58b9b23885a25e2b086",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "391da810d864b758bf8b03ed50cd8c9c5b612c600d4d442f822199a8d1ddf83e",
+         "principal": "agent:e353p:replication-B-0:ok",
+         "revocation_epoch": 1795694871.7058637,
+         "not_after": 1795694931.713878,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "302779017fa370a0e2340ae48a4aaf3d34a0d50117d5a58b9b23885a25e2b086",
+         "entry_hash": "7d20778aec5a3b9e08e28a6f9add3b29af5ba29eb72af8fc739e5dc05a3735e3",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "c2d4118a7356936dbe8bd35946849617409c7d8c379feb8702ddecf5946e3558",
+         "principal": "agent:e353p:replication-B-0:none",
+         "revocation_epoch": 1795694887.7442958,
+         "not_after": 1795694947.7559102,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "7d20778aec5a3b9e08e28a6f9add3b29af5ba29eb72af8fc739e5dc05a3735e3",
+         "entry_hash": "7f54aa8eadc1eefb253d3d02067017eb7219241e5f51e108276af88cd6023197",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":10515959879765356033936405583033348512931232121242852134585454495621222048449214765131583524922828526443075477854054424135750740314212585530313112440832128,\"buy\":[[90,91,165,186,205,222,302,323,365,369,395,413,446,462,463,467,468],[21,30,43,78,135,180,185,200,211,227,237,250,253,254,307,331,390,434,461,489],[20,54,83,89,102,131,141,142,173,245,285,291,306,315,326,335,343,350,391,411,484,499],[14,79,101,164,181,190,197,209,214,262,295,310,317,361,399,404,435,459,466,475,481,486]],\"cert_rows\":[54,78,90,91,164,180,205,222,323,361,365,369,395,411,413,462,463],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    },
+    {
+     "salt": "replication",
+     "grammar": "B",
+     "world_index": 1,
+     "world_seed": 9018411905612604382,
+     "arms": {
+      "PARITY": {
+       "decision": "ACCEPT",
+       "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13397358653974212636827407041694339053387494931412964799705618295314682401525347290748456637677790335877819914991217670082431726330770518478009738465419264,\"buy\":[[2,45,162,182,201,207,232,240,345,351,373,375,422,456,458,471,473,502],[15,25,62,114,125,172,185,188,241,338,357,365,382,402,435,439,451,488],[89,116,166,200,215,238,247,248,315,318,330,339,349,384,391,408,418,431,462,489,496],[82,95,119,124,252,290,363,370,385,394,409,419,426,429,430,437,492]],\"cert_rows\":[2,45,162,182,194,201,207,240,345,351,373,375,422,456,471,473,502],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+       "parity": true
+      },
+      "OK": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/ok.json",
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "0fd89083a115e0525c9a5f616d926edf1be0a61a49cdd9dd7e37bcf9938633ce",
+         "principal": "agent:e353p:replication-B-1:ok",
+         "revocation_epoch": 1795694899.3443356,
+         "not_after": 1795694959.4240768,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "7f54aa8eadc1eefb253d3d02067017eb7219241e5f51e108276af88cd6023197",
+         "entry_hash": "0ea75ed52334bd4ab64aea3031a7b7237946885e34a34939b8fc5fb3e6fe8fe1",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "853e20eae5c17c39a6df2469a2614a15f50b8e812bc6a3c8c8a9fc4d02860dda",
+         "principal": "agent:e353p:replication-B-1:ok",
+         "revocation_epoch": 1795694899.432578,
+         "not_after": 1795694959.437223,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "0ea75ed52334bd4ab64aea3031a7b7237946885e34a34939b8fc5fb3e6fe8fe1",
+         "entry_hash": "29db3d2af1e4adc9f677bfb10bb6d36bbf7dff3ba54a9b248f120c24b25d6903",
+         "repeated_cycle": false,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": true,
+         "statement_hash": "0eeead9bcb6c9a7684d30e2e365f0d236ce7fdfb8b0a15d5eb3cd217c767474e",
+         "principal": "agent:e353p:replication-B-1:ok",
+         "revocation_epoch": 1795694899.444111,
+         "not_after": 1795694959.4465928,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "29db3d2af1e4adc9f677bfb10bb6d36bbf7dff3ba54a9b248f120c24b25d6903",
+         "entry_hash": "080195da0f19ea7262934631904418374786072f33c2610412adf597052c8b20",
+         "repeated_cycle": true,
+         "policy_hash": "0266cf49a1b2b1f6397ae8311155ae081159012c7903069618fd99d153f2af3c"
+        },
+        {
+         "ok": false,
+         "reason": "LIFT_QUOTA_EXHAUSTED"
+        }
+       ]
+      },
+      "TAMPERED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+        }
+       ]
+      },
+      "ONE": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/one.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID bob"
+        }
+       ]
+      },
+      "EXPIRED": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/expired.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_EXPIRED"
+        }
+       ]
+      },
+      "MISSING": {
+       "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/missing.json",
+       "results": [
+        {
+         "ok": false,
+         "reason": "POLICY_INVALID unreadable FileNotFoundError"
+        }
+       ]
+      },
+      "NO_POLICY": {
+       "policy_path": null,
+       "results": [
+        {
+         "ok": true,
+         "statement_hash": "18d11d0d0202181c8ae2d5f1e15c8ef0bc37b6e7bb162db6eafb6425b8bdd965",
+         "principal": "agent:e353p:replication-B-1:none",
+         "revocation_epoch": 1795694915.245564,
+         "not_after": 1795694975.2569458,
+         "approvers": [
+          "alice",
+          "bob"
+         ],
+         "reason": "SEC-ops",
+         "ticket": "CHG-3001",
+         "prev_hash": "080195da0f19ea7262934631904418374786072f33c2610412adf597052c8b20",
+         "entry_hash": "0250e1ea05e448bc8c2a1150838c8e0b50ab90eea3a56008f73f7c823d15e485",
+         "repeated_cycle": false,
+         "policy_hash": ""
+        }
+       ]
+      }
+     },
+     "direct": {
+      "decision": "ACCEPT",
+      "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":13397358653974212636827407041694339053387494931412964799705618295314682401525347290748456637677790335877819914991217670082431726330770518478009738465419264,\"buy\":[[2,45,162,182,201,207,232,240,345,351,373,375,422,456,458,471,473,502],[15,25,62,114,125,172,185,188,241,338,357,365,382,402,435,439,451,488],[89,116,166,200,215,238,247,248,315,318,330,339,349,384,391,408,418,431,462,489,496],[82,95,119,124,252,290,363,370,385,394,409,419,426,429,430,437,492]],\"cert_rows\":[2,45,162,182,194,201,207,240,345,351,373,375,422,456,471,473,502],\"decision\":\"ACCEPT\",\"verify_ok\":true}"
+     }
+    }
+   ]
+  }
+ }
+}

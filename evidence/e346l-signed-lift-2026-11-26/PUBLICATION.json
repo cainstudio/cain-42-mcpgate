@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.e346l.publication.v1",
+ "evolution": "E346-L",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T04:42:43Z",
+ "verdict": "SIGNED_TIMEBOXED_LIFT",
+ "merkle_root": "3b0beee928cf130b939969e95120bdc03cee9cc8678a80340d19d79900bb0a32",
+ "seal": "OMEGA-000000342",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e346l.html",
+  "mcpgate": "https://mcpgate.online/e346l.html",
+  "clawx": "https://clawx.click/e346l.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e346l_offline.py",
+ "verifier_checks": "39/39",
+ "tamper": "19/19 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "Approver keys are study-generated Ed25519 keys; the private keys stay private, the public keys and signatures are published for verification. Real identity/KMS is not solved.",
+  "The lift window is capped at 300 s; a lift is bound to the exact revocation epoch and expires automatically.",
+  "The lift does not erase the revocation record; it is a time-boxed exception and the principal is revoked again afterwards.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ],
+ "production_change": "opt-in signed lift verification; default unchanged"
+}

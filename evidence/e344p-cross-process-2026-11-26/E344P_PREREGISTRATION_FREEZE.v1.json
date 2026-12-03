@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.e344p.preregistration_freeze.v1",
+ "evolution": "E344-P",
+ "frozen_at": "2026-11-26T03:24:54Z",
+ "preregistration_sha256": "298fac6d0ca0e40fc84a00a017ebb490b5412f21b110ee23e049d4da91d13bf6",
+ "salt_commitment_sha256": {
+  "primary": "1f02410d3718e52b20d0b3a9a9530886497fad6883e5bc2248ae2c1024cf47f5",
+  "replication": "e13366879afa429be7066e766bcda820c2e55ca808d83aca8ef9556dac2f795e"
+ },
+ "jit_key_commitment_sha256": "8836c264e57478353b8db279d4722134512b8d8ce1f916a78a0a67e5e7f5a643",
+ "engine_sha256": {
+  "cain/cain2027/e344p/run.py": "da07db6b7407c6da01a3968940a08d884ca0b6357b1cde8fdf291450b492368c",
+  "cain/cain2027/e344p/worker.py": "3e32990198eb0e3f7217adf06e36039add0324f0f566be417ebf9c4334d5a142",
+  "cain/cain2027/e344p/shared.py": "1a2c05e302f0cddfce2f612e27ceb8049182b7701b3de89f2d0fc58a86adb6a0"
+ },
+ "dependency_sha256": {
+  "cain/jit_capability.py": "6080f351af4717092de610a3cfe07f02a4b957bb5fd6de909d9470a25e590f64",
+  "cain/mcp_proxy.py": "5790143b9135cc9e67985f2a50c71fd67232852a547d63fce2b94195462715fe",
+  "cain/quarantine.py": "4440126db88010953a2eef0f76b3c50103404b7aa7425b77e7968c2cc2ac238c",
+  "cain/cain2027/e306/certificate.py": "afefa4919c25bb33a0e07cb8c696debe1cdcc183580fe85e2663c837c8ec0700",
+  "cain/cain2027/e306/grammar.py": "d65074fa963135ee591d13ef366f48e116d6341258890a7735094e1697da9ad1",
+  "cain/cain2027/e306/learner.py": "ab78bf53e9257ef7d47fb5178d0e95be0e52ba63eecd743a70c1ec84a7f88693",
+  "cain/cain2027/e306/oracles.py": "df90253a63874430769471163d3b570d224d29a23dd4627272325ca6cd0fe456",
+  "cain/cain2027/e306/world.py": "c995cb45600f74cb931315a079990e5de450433bffb3c927b9c5db7edc755788",
+  "cain/cain2027/e334/build_seq.py": "308de688e0fbfe62973eec9dce5bf3050f25bf05633b99f0482c6d3030f9053d",
+  "cain/cain2027/e343g/run.py": "ed0e6cdf4937b845f070e52ec794de3da93a90e63445745f9a8382821b49829d"
+ },
+ "head": "47613aa15419d98871c97170a3b3a51b439124e3",
+ "note": "Salts and the shared JIT signing key are committed by SHA-256 before any sealed world; the key itself stays private."
+}

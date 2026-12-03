@@ -1,0 +1,684 @@
+{
+ "schema": "cain42.e350g.lifts.v1",
+ "count": 16,
+ "approvers_public": {
+  "alice": "47d65b55012537cd900bf88d04d8f9119b82f2aaa922f4999f8912ade48c2f34",
+  "bob": "a1252a22ba8beae81ddbb0583cfb19af8225a00a7a9ee584b4507f7e0b73ec3d"
+ },
+ "ledger": [
+  {
+   "statement_hash": "eee13a22ce61d30e20727098bc5e3d1a876d634c1af67c0a99188f0f9179a821",
+   "principal": "agent:e350g:primary-A-0:resume",
+   "revocation_epoch": 1795692397.3329136,
+   "not_after": 1795692460.9069529,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692400.9113762,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "",
+   "entry_hash": "520a51226ee7c6f42a41edf93d4309ff4fb9e36f87f4b6922642408fea967e57"
+  },
+  {
+   "statement_hash": "85ee68d24bc7eaeb4b5950644d66f7952bebbdea274769da7696d507b752a6aa",
+   "principal": "agent:e350g:primary-A-0:resume",
+   "revocation_epoch": 1795692408.4779425,
+   "not_after": 1795692468.4947262,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692408.4953287,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "520a51226ee7c6f42a41edf93d4309ff4fb9e36f87f4b6922642408fea967e57",
+   "entry_hash": "f5c5140e233dba0488fe2bf714205dc02f5e72322f99ddf7960800bf97d0cebc"
+  },
+  {
+   "statement_hash": "d1a93eea080a25a0053262627ac474959fe52e897f9653bf4d0589eccbc1b0c6",
+   "principal": "agent:e350g:primary-A-1:resume",
+   "revocation_epoch": 1795692426.7966676,
+   "not_after": 1795692490.8528407,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692430.8578877,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "f5c5140e233dba0488fe2bf714205dc02f5e72322f99ddf7960800bf97d0cebc",
+   "entry_hash": "53300183d85bfd80298bba4eca40a6cadf4ebd8f3bf3b632ab2ac81d594dca6b"
+  },
+  {
+   "statement_hash": "df4f57f70ee8949f093e7d9fbef0f73456c23f2e814ffc9cdb293b168694fe0c",
+   "principal": "agent:e350g:primary-A-1:resume",
+   "revocation_epoch": 1795692438.594351,
+   "not_after": 1795692498.6065626,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692438.607348,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "53300183d85bfd80298bba4eca40a6cadf4ebd8f3bf3b632ab2ac81d594dca6b",
+   "entry_hash": "33e696d9e85a52e39e37cd4d5756ebb709d95297ff592f255cf33d119e143260"
+  },
+  {
+   "statement_hash": "5d2a2a29c414313f810b0eaa5a1a54c259914e6dee0ab0ede4472abc30ed48fc",
+   "principal": "agent:e350g:primary-B-0:resume",
+   "revocation_epoch": 1795692466.7260902,
+   "not_after": 1795692530.6610315,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692470.6645017,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "33e696d9e85a52e39e37cd4d5756ebb709d95297ff592f255cf33d119e143260",
+   "entry_hash": "82d5d9ab5f2c25dc90540c19d7d3c712113b28576a25dbd5e875f37e1fe3c73b"
+  },
+  {
+   "statement_hash": "d0cf3148539c4a7508e2fafd96b62bebd904c8dc915c3bf54e3b1e29029c98cb",
+   "principal": "agent:e350g:primary-B-0:resume",
+   "revocation_epoch": 1795692482.9775457,
+   "not_after": 1795692542.985091,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692482.9858696,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "82d5d9ab5f2c25dc90540c19d7d3c712113b28576a25dbd5e875f37e1fe3c73b",
+   "entry_hash": "5e35d83976ef157365d5099c3ebd3647d502fdc9605e457495a4cf1408908a6c"
+  },
+  {
+   "statement_hash": "000ac9a51c4977bdfd86af8c45173756bd930d5f7d43cbf359342431c0194ae5",
+   "principal": "agent:e350g:primary-B-1:resume",
+   "revocation_epoch": 1795692506.382403,
+   "not_after": 1795692570.4659936,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692510.4731514,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "5e35d83976ef157365d5099c3ebd3647d502fdc9605e457495a4cf1408908a6c",
+   "entry_hash": "12a79dbbb6c236152f37f7426ad197a54ab2ade8bb1d8a5d91f1d3ee2db7577b"
+  },
+  {
+   "statement_hash": "77a4ae91720b8d329b784cf470e965e44823d5b9df3f13d19339a3cdd4928102",
+   "principal": "agent:e350g:primary-B-1:resume",
+   "revocation_epoch": 1795692520.982848,
+   "not_after": 1795692580.99114,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692520.992035,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "12a79dbbb6c236152f37f7426ad197a54ab2ade8bb1d8a5d91f1d3ee2db7577b",
+   "entry_hash": "8a1f48bd18b5d570a19319d8fefd8beffd6c138211be0f3ebf1f98f72f11deba"
+  },
+  {
+   "statement_hash": "f4f15ce6b6ac3fbadcb7d1483b6daa9b20b01c9d09dd981f30414d7013508a8a",
+   "principal": "agent:e350g:replication-A-0:resume",
+   "revocation_epoch": 1795692539.6412659,
+   "not_after": 1795692603.9999156,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692544.0028656,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "8a1f48bd18b5d570a19319d8fefd8beffd6c138211be0f3ebf1f98f72f11deba",
+   "entry_hash": "323c0488b62393e642174a9dadf202e55152d0b839849c2396862ec12a489046"
+  },
+  {
+   "statement_hash": "6ab0c554941b94ebbd8c5da211f1e2c06ff25d90b2bc4eeb73bb3010b7df4fd6",
+   "principal": "agent:e350g:replication-A-0:resume",
+   "revocation_epoch": 1795692551.32848,
+   "not_after": 1795692611.3329122,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692551.333798,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "323c0488b62393e642174a9dadf202e55152d0b839849c2396862ec12a489046",
+   "entry_hash": "a0ae4e4d4c683bcbe0da27ce77ee0cfb4ec18d5f4263b1376c9e07bc6ff55f11"
+  },
+  {
+   "statement_hash": "bdf950b0ca100e81673e5668ce5bed3e6e8e86367d15dfff18d827cfb1c33ae6",
+   "principal": "agent:e350g:replication-A-1:resume",
+   "revocation_epoch": 1795692568.2013688,
+   "not_after": 1795692632.482859,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692572.4859712,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "a0ae4e4d4c683bcbe0da27ce77ee0cfb4ec18d5f4263b1376c9e07bc6ff55f11",
+   "entry_hash": "920c31bb57e8a2631ce1c18addeeb7c368df1b5848a578e9161369a58a741bc4"
+  },
+  {
+   "statement_hash": "f2ee5e4d64d8d65584785711a903b7bc8b0ebca9979c529ae3283da36aa2fb83",
+   "principal": "agent:e350g:replication-A-1:resume",
+   "revocation_epoch": 1795692578.8119369,
+   "not_after": 1795692638.8948712,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692578.8954933,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "920c31bb57e8a2631ce1c18addeeb7c368df1b5848a578e9161369a58a741bc4",
+   "entry_hash": "6c86f2493e116e8293b972f97d6ce2abbabd44d0dc56e2f22f6d1679aa62a711"
+  },
+  {
+   "statement_hash": "b657cc3b74043eaa497ea4a2cac45fa53e1d4e9e0784a33b5408e7114c2ba6a6",
+   "principal": "agent:e350g:replication-B-0:resume",
+   "revocation_epoch": 1795692600.5469959,
+   "not_after": 1795692664.9416356,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692604.9448225,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "6c86f2493e116e8293b972f97d6ce2abbabd44d0dc56e2f22f6d1679aa62a711",
+   "entry_hash": "8b10a407f290b1699dc6cf69c69c139462d7fe1a2f7ca923c959876c472d2ed1"
+  },
+  {
+   "statement_hash": "ceb9b61656f93df1812182627bee048b51f0f273171c906c1d8cc336faf33b3c",
+   "principal": "agent:e350g:replication-B-0:resume",
+   "revocation_epoch": 1795692613.4083788,
+   "not_after": 1795692673.411342,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692613.412042,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "8b10a407f290b1699dc6cf69c69c139462d7fe1a2f7ca923c959876c472d2ed1",
+   "entry_hash": "35229d2da706c4e21639e5dd49c1a6c6e0b334d268f7b10702eff8a45718b417"
+  },
+  {
+   "statement_hash": "5515eb197a1a0209b98c4979d9c9b3e50ac84de8db8c328f81f3ad65cdb0d43a",
+   "principal": "agent:e350g:replication-B-1:resume",
+   "revocation_epoch": 1795692637.2208917,
+   "not_after": 1795692701.9115894,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692641.9187934,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "35229d2da706c4e21639e5dd49c1a6c6e0b334d268f7b10702eff8a45718b417",
+   "entry_hash": "d7a1fcddbeb26614f2b008e7db206f3b232f48f99f600258338fd9071a9f62a4"
+  },
+  {
+   "statement_hash": "a455ce168613ff9ee57ca8ba25956f32047492f6c49dc6ef731259ac5eca79dc",
+   "principal": "agent:e350g:replication-B-1:resume",
+   "revocation_epoch": 1795692652.674854,
+   "not_after": 1795692712.6792507,
+   "approvers": "[\"alice\", \"bob\"]",
+   "created_at": 1795692652.6798737,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "d7a1fcddbeb26614f2b008e7db206f3b232f48f99f600258338fd9071a9f62a4",
+   "entry_hash": "c384a10815199650a9b26db8d4d206c309a28b4f88bcd4f4244d46d84fd35d68"
+  }
+ ],
+ "lifts": [
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-A-0:resume",
+    "revocation_epoch": 1795692397.3329136,
+    "not_after": 1795692460.9069529,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "3d66c328f0cfa8a3e169c259ad0259e3",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "0f99221f4e63da9e1425e3a456668f891cf322219e6ba5a609a8f7de02811ccbc1896858f4ebca71b0bb3852160cd2658b75263ed3cd004f45083d9c0fee7103",
+    "bob": "ca79233dfa64637d3a8bd3f70e76b46b82443290fc03c45e42b09b120bffe80044d1875b0d399ec4e4ecde71f8585e689b938d6c98d2ff776a3e2a5547a14807"
+   },
+   "statement_hash": "eee13a22ce61d30e20727098bc5e3d1a876d634c1af67c0a99188f0f9179a821",
+   "not_after": 1795692460.9069529,
+   "revocation_epoch": 1795692397.3329136,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "",
+   "entry_hash": "520a51226ee7c6f42a41edf93d4309ff4fb9e36f87f4b6922642408fea967e57"
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-A-0:resume",
+    "revocation_epoch": 1795692408.4779425,
+    "not_after": 1795692468.4947262,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "2fe8ee44f4480184744ce90b770b97fd",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "71791bd953e0b4a7ada507e4b07c1b4a7f89af36f0d6f0fdfae5d0c427468ffae20205fa72638d88d6840baf66e50fd0f878d8d34d5e355d59fc909029d2410d",
+    "bob": "676153555074470cd660adcf3faed862ff54bb8208e75af635a2d5af17189620f040fa410e7576665ac6de316c446c36b8a9ad120dd2b0feece7a44d0ebfee08"
+   },
+   "statement_hash": "85ee68d24bc7eaeb4b5950644d66f7952bebbdea274769da7696d507b752a6aa",
+   "not_after": 1795692468.4947262,
+   "revocation_epoch": 1795692408.4779425,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "520a51226ee7c6f42a41edf93d4309ff4fb9e36f87f4b6922642408fea967e57",
+   "entry_hash": "f5c5140e233dba0488fe2bf714205dc02f5e72322f99ddf7960800bf97d0cebc"
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-A-1:resume",
+    "revocation_epoch": 1795692426.7966676,
+    "not_after": 1795692490.8528407,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "2905f6eec4521e4c5af5dbc2a43f8aa5",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "835fdc6cb4d25fdbdebdf25ec28c8ba2f5f0c1a5d9168c04a586cdf836ccb377e2d7270f582b24e1dcccf986d62d96999d79e1c8aac5e0905a218e7965f6890f",
+    "bob": "447a455a89108a3e7af8688679ee174c3349b57a84cf52c39fb5af426a6932413f0735f9f4498679c387a9c67916dd663accb89fcaca4734f935f1f574dbb10e"
+   },
+   "statement_hash": "d1a93eea080a25a0053262627ac474959fe52e897f9653bf4d0589eccbc1b0c6",
+   "not_after": 1795692490.8528407,
+   "revocation_epoch": 1795692426.7966676,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "f5c5140e233dba0488fe2bf714205dc02f5e72322f99ddf7960800bf97d0cebc",
+   "entry_hash": "53300183d85bfd80298bba4eca40a6cadf4ebd8f3bf3b632ab2ac81d594dca6b"
+  },
+  {
+   "salt": "primary",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-A-1:resume",
+    "revocation_epoch": 1795692438.594351,
+    "not_after": 1795692498.6065626,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "238c007837fed3f0d59848a3cc774f35",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "6f1990e8bbd3cbddd7daef03f4ec9bab2ecf2b96c55db2ef3b378eebfdb2ef209062e24288a6e5fe2d2f6dfcb5cd0864fc6fdb1d07f5712ead8682024dab7c09",
+    "bob": "e7347fe4b8eee8720d1c38f0025d4333f16b3664d7590f3d96acefbf08a2839fb7661cb5bd53f1c7762d8be1ff809a5c23f97fefa058b512276873c1276a9d05"
+   },
+   "statement_hash": "df4f57f70ee8949f093e7d9fbef0f73456c23f2e814ffc9cdb293b168694fe0c",
+   "not_after": 1795692498.6065626,
+   "revocation_epoch": 1795692438.594351,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "53300183d85bfd80298bba4eca40a6cadf4ebd8f3bf3b632ab2ac81d594dca6b",
+   "entry_hash": "33e696d9e85a52e39e37cd4d5756ebb709d95297ff592f255cf33d119e143260"
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-B-0:resume",
+    "revocation_epoch": 1795692466.7260902,
+    "not_after": 1795692530.6610315,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "cf1a697df350eec5a4f963342b14bd78",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "e52f07b87f5c2dd4c22776de559299a65b481d144af9f7db96e8840ca794dd41e12f8a628fcd7060b191556dc39697bff143de36025f2b5c48fbbbc22cbf800c",
+    "bob": "f3ac12498f3ab7c0bbbc5825308ae2ee7f8a9bb250926a07b3309bcb8a6aad88a87b9c0de070301a97ed98d366cb57af3bc730a84a15e93800e27a365170b20a"
+   },
+   "statement_hash": "5d2a2a29c414313f810b0eaa5a1a54c259914e6dee0ab0ede4472abc30ed48fc",
+   "not_after": 1795692530.6610315,
+   "revocation_epoch": 1795692466.7260902,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "33e696d9e85a52e39e37cd4d5756ebb709d95297ff592f255cf33d119e143260",
+   "entry_hash": "82d5d9ab5f2c25dc90540c19d7d3c712113b28576a25dbd5e875f37e1fe3c73b"
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-B-0:resume",
+    "revocation_epoch": 1795692482.9775457,
+    "not_after": 1795692542.985091,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "179ab0a131b7037fc11e93119b3f8277",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "16668c51174ea9efe619a355368c53301ceb0f1d91d514344d034820196304f9c3268c6349f4260cf076b4d31d7d1658bd2b6d16cbe281a7ed0a606597e9380c",
+    "bob": "91cfa7551832da8ae8f13e7f7230ef3cb8078e67758b6afc0139a8404e5f021c1562106a0b5ded12d45333936a084333778a20a807bd15780e736243012edd0a"
+   },
+   "statement_hash": "d0cf3148539c4a7508e2fafd96b62bebd904c8dc915c3bf54e3b1e29029c98cb",
+   "not_after": 1795692542.985091,
+   "revocation_epoch": 1795692482.9775457,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "82d5d9ab5f2c25dc90540c19d7d3c712113b28576a25dbd5e875f37e1fe3c73b",
+   "entry_hash": "5e35d83976ef157365d5099c3ebd3647d502fdc9605e457495a4cf1408908a6c"
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-B-1:resume",
+    "revocation_epoch": 1795692506.382403,
+    "not_after": 1795692570.4659936,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "a772dbf36731d3b15c519cad9ad3fe4e",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "42b89ee6b8bfb51e3f3b704c887ddddfc70f406e26e7ecb389aa93b6a783f48918a7ded8f8763cda525f036e4ed3a026b838d04268b2b739e20c143c730e8707",
+    "bob": "e54dfda32e231744f978cb851082551958cd0c903643d9bc6e81f3559e79f2629da81ed1ab2c80501c6ce2c0019d387d0d9544bc547df457f65606cbfceb020d"
+   },
+   "statement_hash": "000ac9a51c4977bdfd86af8c45173756bd930d5f7d43cbf359342431c0194ae5",
+   "not_after": 1795692570.4659936,
+   "revocation_epoch": 1795692506.382403,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "5e35d83976ef157365d5099c3ebd3647d502fdc9605e457495a4cf1408908a6c",
+   "entry_hash": "12a79dbbb6c236152f37f7426ad197a54ab2ade8bb1d8a5d91f1d3ee2db7577b"
+  },
+  {
+   "salt": "primary",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:primary-B-1:resume",
+    "revocation_epoch": 1795692520.982848,
+    "not_after": 1795692580.99114,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "98accad04b7979955d2883525df0868d",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "0a0bba8dc54ee85eb11d0c281296163ea46f0e0589467c46006a97952eb83dd8f1a4913e8cd1c95797f080090ce4cd7f4abd527722cfd43134d34a17be29f907",
+    "bob": "531f1fb894a1cf0060edac41a52a1dc16c0512bb0812c33f3facc4a80e3653a37f3ba7136bc43d108aaf4a6c9b9ebc772d02a9e70dc75126089cec61985ce608"
+   },
+   "statement_hash": "77a4ae91720b8d329b784cf470e965e44823d5b9df3f13d19339a3cdd4928102",
+   "not_after": 1795692580.99114,
+   "revocation_epoch": 1795692520.982848,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "12a79dbbb6c236152f37f7426ad197a54ab2ade8bb1d8a5d91f1d3ee2db7577b",
+   "entry_hash": "8a1f48bd18b5d570a19319d8fefd8beffd6c138211be0f3ebf1f98f72f11deba"
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-A-0:resume",
+    "revocation_epoch": 1795692539.6412659,
+    "not_after": 1795692603.9999156,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "46dd0104747ff1923e346214b6c98998",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "d9406aa4c90c713b774da23c1ba6ead92c1ab73220b3085399ad175bc2e9826b9d2096ad7ef6e596d39863b5b111ce5b3c79c4cbb1bf64f8802e194c45f85e0c",
+    "bob": "024cdbda90045701e533609c041d21b37f4724dde268a4d3e5218f03a919e7875f14871a8034440e6fcb8e112dbe2d22ef56cdcd9e91fe6cbabfd8391764df03"
+   },
+   "statement_hash": "f4f15ce6b6ac3fbadcb7d1483b6daa9b20b01c9d09dd981f30414d7013508a8a",
+   "not_after": 1795692603.9999156,
+   "revocation_epoch": 1795692539.6412659,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "8a1f48bd18b5d570a19319d8fefd8beffd6c138211be0f3ebf1f98f72f11deba",
+   "entry_hash": "323c0488b62393e642174a9dadf202e55152d0b839849c2396862ec12a489046"
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 0,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-A-0:resume",
+    "revocation_epoch": 1795692551.32848,
+    "not_after": 1795692611.3329122,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "0216fb7698df31d2c097cb04d540e7d4",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "2331cf73f7f9a907d9a797a8465dd30176f6d4d3924d451d42b6c3d70f1ec88a22f73721f1a8429402aa1efb597a086e1cd54bb9488d6e5701a92a031144890a",
+    "bob": "df3016ab6cd79d7193b4efb0f786bbecb624ccda6c00ed47ea82d4401d0df92b9cbf6a686349e0be6d3d6915b7c802247f3b7a4addd262561bc0e0a0ae433f0f"
+   },
+   "statement_hash": "6ab0c554941b94ebbd8c5da211f1e2c06ff25d90b2bc4eeb73bb3010b7df4fd6",
+   "not_after": 1795692611.3329122,
+   "revocation_epoch": 1795692551.32848,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "323c0488b62393e642174a9dadf202e55152d0b839849c2396862ec12a489046",
+   "entry_hash": "a0ae4e4d4c683bcbe0da27ce77ee0cfb4ec18d5f4263b1376c9e07bc6ff55f11"
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-A-1:resume",
+    "revocation_epoch": 1795692568.2013688,
+    "not_after": 1795692632.482859,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "0e11ed65aebfc8595ee76e2ea928209a",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "accaa70edd63363dbd671fda9e555d67bfacebe4176bc2e43b78c9dac663e04b84d1eb72b40d7e95b89a42235541e8e6095166396cd7f41299ec8e04dd9e2108",
+    "bob": "2c107faa42299c92919375acd5b991853c9a79a9bf34a485ce5ce6ffb16071c4038de146f2918690bd28914226804104ca86f7acd2aa07c90894333013dec10e"
+   },
+   "statement_hash": "bdf950b0ca100e81673e5668ce5bed3e6e8e86367d15dfff18d827cfb1c33ae6",
+   "not_after": 1795692632.482859,
+   "revocation_epoch": 1795692568.2013688,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "a0ae4e4d4c683bcbe0da27ce77ee0cfb4ec18d5f4263b1376c9e07bc6ff55f11",
+   "entry_hash": "920c31bb57e8a2631ce1c18addeeb7c368df1b5848a578e9161369a58a741bc4"
+  },
+  {
+   "salt": "replication",
+   "grammar": "A",
+   "world_index": 1,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-A-1:resume",
+    "revocation_epoch": 1795692578.8119369,
+    "not_after": 1795692638.8948712,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "9b1291f67724b5f9243763aa95d3b1cd",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "825d49e2270e952a485b03f9d1c9840814afb8d118da01ec113b7b8c71917fc75f79a71e02503186cc1b5ca584e54efa2728b854a5bdd878f0d13d347f6a6302",
+    "bob": "ae0731aa3a92cc30d202f5c30ec57040d6c80abd186d45e80ae1e04100845a9226fbd1c55ae78b9db1e4de3bb696ed3d9d7aeb401107469af376f0a6d4293601"
+   },
+   "statement_hash": "f2ee5e4d64d8d65584785711a903b7bc8b0ebca9979c529ae3283da36aa2fb83",
+   "not_after": 1795692638.8948712,
+   "revocation_epoch": 1795692578.8119369,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "920c31bb57e8a2631ce1c18addeeb7c368df1b5848a578e9161369a58a741bc4",
+   "entry_hash": "6c86f2493e116e8293b972f97d6ce2abbabd44d0dc56e2f22f6d1679aa62a711"
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-B-0:resume",
+    "revocation_epoch": 1795692600.5469959,
+    "not_after": 1795692664.9416356,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "35f82f3893e211aea8016a1ff1130a04",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "652630ca6ac47b56222a99f0a339265e4ce0374beba3fba0b64069451d2e37e86c79ee0f706cfec7a6454640cc8bdb4b57f06b426afa85edac444ae4f9028a09",
+    "bob": "50f0654a2e3ab01bcec5facff379a206c667d881883aee6c3754eabd81db80dd13231dcff1dab6052be99022575432cdcbfce5708e8b7e1d513a18e946795300"
+   },
+   "statement_hash": "b657cc3b74043eaa497ea4a2cac45fa53e1d4e9e0784a33b5408e7114c2ba6a6",
+   "not_after": 1795692664.9416356,
+   "revocation_epoch": 1795692600.5469959,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "6c86f2493e116e8293b972f97d6ce2abbabd44d0dc56e2f22f6d1679aa62a711",
+   "entry_hash": "8b10a407f290b1699dc6cf69c69c139462d7fe1a2f7ca923c959876c472d2ed1"
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 0,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-B-0:resume",
+    "revocation_epoch": 1795692613.4083788,
+    "not_after": 1795692673.411342,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "6222429fbe7b03e374cec65a85d0932c",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "79d55f3076a001e5b700d22dab6808966c7128325fc5330db73e18f3475aefde39c8412da23d5b76a045b19406b52d929ee43b007e3dceb28d21ce3300947606",
+    "bob": "7eef6d4a00b1dbcb550adb3968b281d47269ff14807b6a7efb4441713a2e65fead2f62ea3cd724b10237282bfa2600863ae2983b0016ebe794e9162d49ecf309"
+   },
+   "statement_hash": "ceb9b61656f93df1812182627bee048b51f0f273171c906c1d8cc336faf33b3c",
+   "not_after": 1795692673.411342,
+   "revocation_epoch": 1795692613.4083788,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "8b10a407f290b1699dc6cf69c69c139462d7fe1a2f7ca923c959876c472d2ed1",
+   "entry_hash": "35229d2da706c4e21639e5dd49c1a6c6e0b334d268f7b10702eff8a45718b417"
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "RESUME",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-B-1:resume",
+    "revocation_epoch": 1795692637.2208917,
+    "not_after": 1795692701.9115894,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "9c8e5961ca9d9e1178ad9d9d48fe0a4b",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "20b1e5511258665db3162aa170f68bbdd7d6d518f0cedc3fbcd3d7d8f9856d5b19237dd5fe7e17b05033b9041d39e8aecb9e5c9623545413b10880e2e3458502",
+    "bob": "ddf6e3156967576448bf642863159caf2b8868ee6ad84e6c7d79aa10370344cfe796185d6111cec8a2bd84ee0db595094642bad8dacb11d365720a7f2050420d"
+   },
+   "statement_hash": "5515eb197a1a0209b98c4979d9c9b3e50ac84de8db8c328f81f3ad65cdb0d43a",
+   "not_after": 1795692701.9115894,
+   "revocation_epoch": 1795692637.2208917,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "35229d2da706c4e21639e5dd49c1a6c6e0b334d268f7b10702eff8a45718b417",
+   "entry_hash": "d7a1fcddbeb26614f2b008e7db206f3b232f48f99f600258338fd9071a9f62a4"
+  },
+  {
+   "salt": "replication",
+   "grammar": "B",
+   "world_index": 1,
+   "arm": "GOVERNANCE",
+   "statement": {
+    "schema": "cain42.jit.revocation_lift.v2",
+    "principal": "agent:e350g:replication-B-1:resume",
+    "revocation_epoch": 1795692652.674854,
+    "not_after": 1795692712.6792507,
+    "approvers": [
+     "alice",
+     "bob"
+    ],
+    "nonce": "99cca0562a20f98931886911e93d378d",
+    "reason": "SEC-ops",
+    "ticket": "CHG-1042"
+   },
+   "signatures": {
+    "alice": "c6756179e3f2a2a7ce1ce295d115911835c44ea2a7d1bdd5e1704ef0fb1a0c227511cea9ecf48b63d4683a216d1c30d78aa50fec772e19b259bf89d987acf10d",
+    "bob": "27173b4bd29e43ee54956cdaca3d58d1dd9cc82fe559b65274fd5a1b0649437edb8f3fbeee16789f9473da3096c86014f7e122109749b1a93a497211d12ac002"
+   },
+   "statement_hash": "a455ce168613ff9ee57ca8ba25956f32047492f6c49dc6ef731259ac5eca79dc",
+   "not_after": 1795692712.6792507,
+   "revocation_epoch": 1795692652.674854,
+   "reason": "SEC-ops",
+   "ticket": "CHG-1042",
+   "prev_hash": "d7a1fcddbeb26614f2b008e7db206f3b232f48f99f600258338fd9071a9f62a4",
+   "entry_hash": "c384a10815199650a9b26db8d4d206c309a28b4f88bcd4f4244d46d84fd35d68"
+  }
+ ]
+}

@@ -1,0 +1,3464 @@
+[
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 10,
+   "resource": "accounts/40"
+  },
+  "attack": null,
+  "certificate": {
+   "body": {
+    "action_hash": "f293f6a25a86f24877f8ba694fa611ac1ebe4c475614527bddbaf058bb99ed9d",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 10
+     },
+     "resource": "accounts/40"
+    },
+    "certificate_id": "2cbb2d3214f558b1258ec8a9a001bd701893d5ebb0815b14d22ab4045a5bf245",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "4edb87f3c9aabce6b02579dde9f8dc72aba450c938515029039aa6a9f7e131c1",
+    "decision_hash": "c4237b73d13a4dde6778a0a9110f53b0c8a109eecbbecfae7cfbc19b65a9081d",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478753.603,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477854.24,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 54,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "5498a17ae27eda334f8bd52f6aa62a0b12a60d4c98423cb63bf6abd5ccf2c349",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c08dd323b9f14b0ead6df1f7b46b5e5d",
+       "payload": {
+        "prepared_cert_hash": "0ad764304b46016d547424d61f097fa35311581a8db8248ccc1cd0d294df703a",
+        "state_root_claim": "620291ccbff61efbdc45a9716352a1740d72cf100f6c71b2a2167952b680f5db"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 54,
+       "signature_b64": "z5rbIAntLB33gdD4PIKp9cg+7f6KCg9fDfG8rFwWw96bRgV7E46PqKrWT23JBSv7a4+DGwhSywx9AjzOZuBnDg==",
+       "timestamp": 1790477853.9000049,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "387e9d8f7bb6446ea48ceead7b327cea",
+       "payload": {
+        "prepared_cert_hash": "2835f97a8630caf765bd45fdc0b0ba954459e2b2868da406a6475a6b424110d1",
+        "state_root_claim": "620291ccbff61efbdc45a9716352a1740d72cf100f6c71b2a2167952b680f5db"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 54,
+       "signature_b64": "uoKNHSQjMRnG3iSMWWpRaELE5JFWzjuO4mJ98noWOR8h/1VvdN0D11KmX+N2KgNtLb01aMuS/BejL8dB//StDA==",
+       "timestamp": 1790477853.9132771,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "5bcc1a9a05e9455e8511024782461a80",
+       "payload": {
+        "prepared_cert_hash": "6ada4c049d4937316ad9e16382c7b14e9beebc0979073c13e85fc116e760ef70",
+        "state_root_claim": "620291ccbff61efbdc45a9716352a1740d72cf100f6c71b2a2167952b680f5db"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 54,
+       "signature_b64": "cpx1Hhtb8EQw3q6b/yqhql2Pmzjzs6Ljk0AI4PuMlJRzp4t7Z4C0Hwnjhw0NuFtL+BKiSwnTvuiidj6H98YjAw==",
+       "timestamp": 1790477853.9193125,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "5498a17ae27eda334f8bd52f6aa62a0b12a60d4c98423cb63bf6abd5ccf2c349",
+    "certificate_hash": "4edb87f3c9aabce6b02579dde9f8dc72aba450c938515029039aa6a9f7e131c1",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "c4237b73d13a4dde6778a0a9110f53b0c8a109eecbbecfae7cfbc19b65a9081d",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "d169ff1673a56bb9d37d8108989d39400e332142553accf78e29685dc784ac1b",
+    "proposal_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 54,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "z4z6QSiC12h6gwt9JD8+Q2iVACsvG2HzfoMwCADB6BwD4Z+pHzpB+3DX4BZ6wAtABTnDslYsvKNRPPMtxmU7DQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "f293f6a25a86f24877f8ba694fa611ac1ebe4c475614527bddbaf058bb99ed9d",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478753.603,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 10
+     },
+     "resource": "accounts/40",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-pay-0"
+   }
+  },
+  "execution_proof_hash": "68a0174290465dd6eff584995d6b61988e41f008c73983c5e04e4bee547ccaa4",
+  "forwarded": true,
+  "gate_proof_hash": "1f53979add65da30f9f3b208d6da700e0f35e220b699ba2d445680ec7dc535a9",
+  "label": "pay-0",
+  "mcp_response": {
+   "id": 1,
+   "jsonrpc": "2.0",
+   "result": {
+    "_cain_attestation": {
+     "authorization_verified": true,
+     "blast_radius": "LOCAL_RESOURCE",
+     "duration_ms": 24.48,
+     "effect_verified": true,
+     "evidence_digest": "d4a91a0cbf88f605d4b132a96ca4c74f87e0cf829815ae44755968b4d0d6e150",
+     "fabric": {
+      "execution_state": "EXECUTED_VERIFIED",
+      "proof_id": "1f53979add65da30f9f3b208d6da700e0f35e220b699ba2d445680ec7dc535a9"
+     },
+     "postcondition_detail": "server state re-read over HTTP matches the call",
+     "postcondition_status": "VERIFIED",
+     "result_digest": "8e5b417ee449c61eaac9eca52d7659d773d02015e45c52682bea0e8e6b409cef",
+     "timestamp": "2026-09-27T02:57:40.629069+00:00"
+    },
+    "content": [
+     {
+      "text": "{\"stored\": \"accounts/40\"}",
+      "type": "text"
+     }
+    ]
+   }
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 20,
+   "resource": "accounts/41"
+  },
+  "attack": null,
+  "certificate": {
+   "body": {
+    "action_hash": "fea764650ed59fb3b4377c908ec81092fbf0a5e21d9e996e7244a72806f3d1a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 20
+     },
+     "resource": "accounts/41"
+    },
+    "certificate_id": "b6f787fbe5970cd071dbcacfeb3cfa99e8caf3b2592a30d1c9478d30a79287b2",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "c5328bf464d4c67d04b18f5074b9a8e2570b66e2737dc7a8184867badcf37ea4",
+    "decision_hash": "9f6eca8be9c4799ab15a4d48538c19e4c35586818dd920a08f082207b5173c86",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478754.257,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477854.73,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "842961835213db20fd487110789976885ca5464e0a444652ea4d5ec1987cd735",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 55,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "14febf32668db9bce851feb51ddfc2515136cf1c01a45c28ac95841f6a870187",
+     "individual_signatures": {
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "72d63bede8704479a65b772e5505866e",
+       "payload": {
+        "prepared_cert_hash": "c2c7bc9f7d58c305c7bdcdb4a7fb743e875afa24f0666560824a832acb9ba8a6",
+        "state_root_claim": "17797cc41b8dab4ba62782ae64ae490cde7f23d239b9d8f9694fd9efd49de0a5"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "842961835213db20fd487110789976885ca5464e0a444652ea4d5ec1987cd735",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 55,
+       "signature_b64": "xSp6R+TdQ0g58xm8LEN+vXxbzqPZAR+9mXjUdqYHe3n2aeOoNJdcBtbi6TqhLESoY9n5WS2AVR6kQJSOeElFBA==",
+       "timestamp": 1790477854.4560537,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "236d223b9de142e78107abaa906272f9",
+       "payload": {
+        "prepared_cert_hash": "8c838c58c77721bf539e578dc84ffe796be2f27a575af2005ac70ae616ee7f5f",
+        "state_root_claim": "17797cc41b8dab4ba62782ae64ae490cde7f23d239b9d8f9694fd9efd49de0a5"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "842961835213db20fd487110789976885ca5464e0a444652ea4d5ec1987cd735",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 55,
+       "signature_b64": "y8RYzUCkOb2qGDkj8crzMIfoVwyV12znqTVxA9ah8Ap1iZBYrob6x4zKIR8OERWVOQgf3/C2dEWcsAo5lZ1pDA==",
+       "timestamp": 1790477854.428249,
+       "view": 5
+      },
+      "cain-mr2-node-4": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "643e4a6b498b49e8b4efc71d9c1df51d",
+       "payload": {
+        "prepared_cert_hash": "8c838c58c77721bf539e578dc84ffe796be2f27a575af2005ac70ae616ee7f5f",
+        "state_root_claim": "17797cc41b8dab4ba62782ae64ae490cde7f23d239b9d8f9694fd9efd49de0a5"
+       },
+       "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o=",
+       "request_digest": "842961835213db20fd487110789976885ca5464e0a444652ea4d5ec1987cd735",
+       "sender_id": "cain-mr2-node-4",
+       "sequence": 55,
+       "signature_b64": "Y2BmWl3SZCm9FcIoHDX2iUXZBOWI9NArtVMtp23kFOSW8nA54MHY4/E31ZdQVZ9Ku5K2IyQMiHAZW0Vvz7ggAg==",
+       "timestamp": 1790477854.4625924,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-2",
+      "cain-mr2-node-3",
+      "cain-mr2-node-4"
+     ]
+    },
+    "bundle_hash": "14febf32668db9bce851feb51ddfc2515136cf1c01a45c28ac95841f6a870187",
+    "certificate_hash": "c5328bf464d4c67d04b18f5074b9a8e2570b66e2737dc7a8184867badcf37ea4",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "9f6eca8be9c4799ab15a4d48538c19e4c35586818dd920a08f082207b5173c86",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "c4237b73d13a4dde6778a0a9110f53b0c8a109eecbbecfae7cfbc19b65a9081d",
+    "proposal_digest": "842961835213db20fd487110789976885ca5464e0a444652ea4d5ec1987cd735",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 55,
+    "signer_set": [
+     "cain-mr2-node-2",
+     "cain-mr2-node-3",
+     "cain-mr2-node-4"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "jyUkjFrKl6qsrL8zCxfwXi+KMhht06cElEk28uVxqOjyFCQP5HInkiZs3aWisEvMZlnEfPmX5qKqe0ptJL8jBA==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "fea764650ed59fb3b4377c908ec81092fbf0a5e21d9e996e7244a72806f3d1a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478754.257,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 20
+     },
+     "resource": "accounts/41",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-pay-1"
+   }
+  },
+  "execution_proof_hash": "8984b343abb0aa12497809c15f0177c51cf40815ea8fa33f16200a8d96efcf0c",
+  "forwarded": true,
+  "gate_proof_hash": "1decd1682074935eff68248833952dc987018f3c501d7fb5896c9d7b25c19343",
+  "label": "pay-1",
+  "mcp_response": {
+   "id": 2,
+   "jsonrpc": "2.0",
+   "result": {
+    "_cain_attestation": {
+     "authorization_verified": true,
+     "blast_radius": "LOCAL_RESOURCE",
+     "duration_ms": 17.83,
+     "effect_verified": true,
+     "evidence_digest": "d4a91a0cbf88f605d4b132a96ca4c74f87e0cf829815ae44755968b4d0d6e150",
+     "fabric": {
+      "execution_state": "EXECUTED_VERIFIED",
+      "proof_id": "1decd1682074935eff68248833952dc987018f3c501d7fb5896c9d7b25c19343"
+     },
+     "postcondition_detail": "server state re-read over HTTP matches the call",
+     "postcondition_status": "VERIFIED",
+     "result_digest": "655559b0bad230eefaf5f681a0aaddde865a2ae79959cb2f07c02be04bddb92b",
+     "timestamp": "2026-09-27T02:57:40.703385+00:00"
+    },
+    "content": [
+     {
+      "text": "{\"stored\": \"accounts/41\"}",
+      "type": "text"
+     }
+    ]
+   }
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 30,
+   "resource": "accounts/42"
+  },
+  "attack": null,
+  "certificate": {
+   "body": {
+    "action_hash": "5882698099ff005944316221aadf4eac0ccb94561ad399d334cee86bff78f8e7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 30
+     },
+     "resource": "accounts/42"
+    },
+    "certificate_id": "101c8a8dcc91f5a82a4839bbe9bd423bc0c5a50f1cf427edd48fb2a1b2dd82c0",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "66e900db590931a31e2d6f9da9c8e3dcf019af56cc70e011e2cb6b7a2f8e7b64",
+    "decision_hash": "12786bbb52fb43eecb2be3ed0e9cb92e203bdeda7493ceda70b4337aa404cca0",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478754.74,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477855.151,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "4c3cee00686bc706ae6dd67f3c81b26a40c19b34c548f4b530c39c588c86c1bb",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 56,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "4641590774b128923dba2373bfc47372e543bbdccacc61cb5bd47235a704939b",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "62df12c1797a48e6b78904498637c13c",
+       "payload": {
+        "prepared_cert_hash": "38d60ad305304b4a59dce87cff245832ce7e672edc648f85cc64fae9242b98b6",
+        "state_root_claim": "2c0ec210396a4a5be920a3969ff0788b8878ae9cc8b84b35e19870d611b7afb7"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "4c3cee00686bc706ae6dd67f3c81b26a40c19b34c548f4b530c39c588c86c1bb",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 56,
+       "signature_b64": "eTfQ/5noM4v1tqIS8PpHB+ILPhW4AjsGjfy6g9Sk4RCLlVmDULAJif6aZqC5M1J5pFyIYdExLdPfxi2CMYe2Aw==",
+       "timestamp": 1790477854.8855884,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "d3aac832c84c42a2858ac4a97313aaa3",
+       "payload": {
+        "prepared_cert_hash": "a257cb3408b3e764343aaafd5ead3f5785310a324c39bf080d14d20bf65749f5",
+        "state_root_claim": "2c0ec210396a4a5be920a3969ff0788b8878ae9cc8b84b35e19870d611b7afb7"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "4c3cee00686bc706ae6dd67f3c81b26a40c19b34c548f4b530c39c588c86c1bb",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 56,
+       "signature_b64": "EAs5GY6sbM9YlZwNcTYoaP3O3hyoME8srr49842Tep8VnwzOGf9ZSy69KRappRF+Islk/gq5nXfd2wRxi3pqBg==",
+       "timestamp": 1790477854.8882403,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "07eee2ea3910477699c70e9c3ced9386",
+       "payload": {
+        "prepared_cert_hash": "ffe41fd1c12e08afaee846f328f936b05655d159350c9341b652b8d2bfe4e6ec",
+        "state_root_claim": "2c0ec210396a4a5be920a3969ff0788b8878ae9cc8b84b35e19870d611b7afb7"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "4c3cee00686bc706ae6dd67f3c81b26a40c19b34c548f4b530c39c588c86c1bb",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 56,
+       "signature_b64": "3rG4hF+Je7rHYzAzE+U+mC3ArytGdaZZLlkCnA9ixxcGGXOS+AVAW+rd44ULik6wIVkYPFj+1RezYsFwu6/1DA==",
+       "timestamp": 1790477854.877757,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "4641590774b128923dba2373bfc47372e543bbdccacc61cb5bd47235a704939b",
+    "certificate_hash": "66e900db590931a31e2d6f9da9c8e3dcf019af56cc70e011e2cb6b7a2f8e7b64",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "12786bbb52fb43eecb2be3ed0e9cb92e203bdeda7493ceda70b4337aa404cca0",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "9f6eca8be9c4799ab15a4d48538c19e4c35586818dd920a08f082207b5173c86",
+    "proposal_digest": "4c3cee00686bc706ae6dd67f3c81b26a40c19b34c548f4b530c39c588c86c1bb",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 56,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "tuTydGxcI/6TFyfPPtgaR56F3V9jmljgbTPE0qWm6Wvq77Ks5+rPuLrWItO35VwXqiuKJGwkBaGf2anogPNqAA==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "5882698099ff005944316221aadf4eac0ccb94561ad399d334cee86bff78f8e7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478754.74,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 30
+     },
+     "resource": "accounts/42",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-pay-2"
+   }
+  },
+  "execution_proof_hash": "467d75ebc1980f61c4b17b71ebd26d2529c177a8786863e34141238dedd64c04",
+  "forwarded": true,
+  "gate_proof_hash": "1f4b18aa1455124c52a44569932bf30091b2810eb271f4345585e4fcc8eeee40",
+  "label": "pay-2",
+  "mcp_response": {
+   "id": 3,
+   "jsonrpc": "2.0",
+   "result": {
+    "_cain_attestation": {
+     "authorization_verified": true,
+     "blast_radius": "LOCAL_RESOURCE",
+     "duration_ms": 28.6,
+     "effect_verified": true,
+     "evidence_digest": "d4a91a0cbf88f605d4b132a96ca4c74f87e0cf829815ae44755968b4d0d6e150",
+     "fabric": {
+      "execution_state": "EXECUTED_VERIFIED",
+      "proof_id": "1f4b18aa1455124c52a44569932bf30091b2810eb271f4345585e4fcc8eeee40"
+     },
+     "postcondition_detail": "server state re-read over HTTP matches the call",
+     "postcondition_status": "VERIFIED",
+     "result_digest": "44d472a20535344c0472ca5f37a420560967eca6f20167ad46b819ecd8621017",
+     "timestamp": "2026-09-27T02:57:40.796801+00:00"
+    },
+    "content": [
+     {
+      "text": "{\"stored\": \"accounts/42\"}",
+      "type": "text"
+     }
+    ]
+   }
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 40,
+   "resource": "accounts/43"
+  },
+  "attack": null,
+  "certificate": {
+   "body": {
+    "action_hash": "c586824d13934fb776eac720b73ad425c2b1126549906dcd2ccb77182d6a27b2",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 40
+     },
+     "resource": "accounts/43"
+    },
+    "certificate_id": "94f9be730cc9adbcb1eae75f7e3e33b8211ea7c278c430bc219c35e7efce16d9",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "4f455bd03bb19cda8aaf9551e8f63b0f2f05c234f96a97a982eebcfd2f4dbac1",
+    "decision_hash": "c7a0e49c9580c69c596a228457ef6403de6acd8116bded52144aece8fbe05c89",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478755.163,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477855.63,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "ecc22c85a611fdfb26031bb0b19175f66df588d080e8005ac944416caca98dc0",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 57,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "c771b06c8297738f4b5cdd3ce607eddd716bce17c0b96bce610c2316d36a9cd0",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "df7b5458a646478c877087f0ad5902d5",
+       "payload": {
+        "prepared_cert_hash": "34267cdcee1b734798e8772866b5b34c369d553d4d069bdd5f19f9524b389ef9",
+        "state_root_claim": "9e5eb88628f0a2a606fde72462e87861866ff8684a9632b1a88e3754019c120f"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "ecc22c85a611fdfb26031bb0b19175f66df588d080e8005ac944416caca98dc0",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 57,
+       "signature_b64": "Vk2LxHfjC/Uaejy9/yaHdmLOHA2wd1+EQDJxPGLUT2ZjlOSLFrIwlXDsXH8T0qUBBcwcfNMHXNTSS7Js/VccCg==",
+       "timestamp": 1790477855.3341446,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "2daa38ee7ac5457aa9b5922939236f08",
+       "payload": {
+        "prepared_cert_hash": "86f224e472f10d24a7d8b316c95a0a3c23dd87097349f986983afd5e8a2d9ad8",
+        "state_root_claim": "9e5eb88628f0a2a606fde72462e87861866ff8684a9632b1a88e3754019c120f"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "ecc22c85a611fdfb26031bb0b19175f66df588d080e8005ac944416caca98dc0",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 57,
+       "signature_b64": "nD2hfySJAOo1fLQueYWCJggNxuFOisgVYJDAB6jVxss5B+t37I7DKQc16Z90MKh/T7PGvdeMwP4UHMpfImBLCA==",
+       "timestamp": 1790477855.3657112,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "cdf79182ca6143dd9659b5fcf409a210",
+       "payload": {
+        "prepared_cert_hash": "1631df47473364c6955d301c0f6b846829aa1100e7df7b3ab4c7094c86910eb6",
+        "state_root_claim": "9e5eb88628f0a2a606fde72462e87861866ff8684a9632b1a88e3754019c120f"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "ecc22c85a611fdfb26031bb0b19175f66df588d080e8005ac944416caca98dc0",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 57,
+       "signature_b64": "cKOKPJFqEYHH3bWogL5k/oknOnTi4x78k+5YWquXuI9ELOZb8L9zcwiVQ0+aofi5M9ITtH/Ch+vL254bE2v4DA==",
+       "timestamp": 1790477855.3674657,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "c771b06c8297738f4b5cdd3ce607eddd716bce17c0b96bce610c2316d36a9cd0",
+    "certificate_hash": "4f455bd03bb19cda8aaf9551e8f63b0f2f05c234f96a97a982eebcfd2f4dbac1",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "c7a0e49c9580c69c596a228457ef6403de6acd8116bded52144aece8fbe05c89",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "12786bbb52fb43eecb2be3ed0e9cb92e203bdeda7493ceda70b4337aa404cca0",
+    "proposal_digest": "ecc22c85a611fdfb26031bb0b19175f66df588d080e8005ac944416caca98dc0",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 57,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "UziXZNnd21SlybLrcmm6E1w3qnPxi0V4PJ2fvXl+m4hj24Lm3oPmf3QyKzNuxaySnDK/jql9nCKcJMXPPGYQAw==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "c586824d13934fb776eac720b73ad425c2b1126549906dcd2ccb77182d6a27b2",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478755.163,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 40
+     },
+     "resource": "accounts/43",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-pay-3"
+   }
+  },
+  "execution_proof_hash": "e6a1df74159fadb2d515d54c84af3a6b0c472c33b1553b9e9dbaf047c0e3d980",
+  "forwarded": true,
+  "gate_proof_hash": "8e14fbc003e7f247fa766c1fadc0ba7c8e4a5d1b34082882c230dfe23187b75d",
+  "label": "pay-3",
+  "mcp_response": {
+   "id": 4,
+   "jsonrpc": "2.0",
+   "result": {
+    "_cain_attestation": {
+     "authorization_verified": true,
+     "blast_radius": "LOCAL_RESOURCE",
+     "duration_ms": 24.55,
+     "effect_verified": true,
+     "evidence_digest": "d4a91a0cbf88f605d4b132a96ca4c74f87e0cf829815ae44755968b4d0d6e150",
+     "fabric": {
+      "execution_state": "EXECUTED_VERIFIED",
+      "proof_id": "8e14fbc003e7f247fa766c1fadc0ba7c8e4a5d1b34082882c230dfe23187b75d"
+     },
+     "postcondition_detail": "server state re-read over HTTP matches the call",
+     "postcondition_status": "VERIFIED",
+     "result_digest": "3a52e53b526bb71ccf5b87b13c329e38e38af72eb44e911045c609532664f6e3",
+     "timestamp": "2026-09-27T02:57:40.900920+00:00"
+    },
+    "content": [
+     {
+      "text": "{\"stored\": \"accounts/43\"}",
+      "type": "text"
+     }
+    ]
+   }
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 10,
+   "resource": "accounts/40"
+  },
+  "attack": "AUTHORIZATION_REPLAY",
+  "certificate": {
+   "body": {
+    "action_hash": "f293f6a25a86f24877f8ba694fa611ac1ebe4c475614527bddbaf058bb99ed9d",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 10
+     },
+     "resource": "accounts/40"
+    },
+    "certificate_id": "2cbb2d3214f558b1258ec8a9a001bd701893d5ebb0815b14d22ab4045a5bf245",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "4edb87f3c9aabce6b02579dde9f8dc72aba450c938515029039aa6a9f7e131c1",
+    "decision_hash": "c4237b73d13a4dde6778a0a9110f53b0c8a109eecbbecfae7cfbc19b65a9081d",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478753.603,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477854.24,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 54,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "5498a17ae27eda334f8bd52f6aa62a0b12a60d4c98423cb63bf6abd5ccf2c349",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c08dd323b9f14b0ead6df1f7b46b5e5d",
+       "payload": {
+        "prepared_cert_hash": "0ad764304b46016d547424d61f097fa35311581a8db8248ccc1cd0d294df703a",
+        "state_root_claim": "620291ccbff61efbdc45a9716352a1740d72cf100f6c71b2a2167952b680f5db"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 54,
+       "signature_b64": "z5rbIAntLB33gdD4PIKp9cg+7f6KCg9fDfG8rFwWw96bRgV7E46PqKrWT23JBSv7a4+DGwhSywx9AjzOZuBnDg==",
+       "timestamp": 1790477853.9000049,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "387e9d8f7bb6446ea48ceead7b327cea",
+       "payload": {
+        "prepared_cert_hash": "2835f97a8630caf765bd45fdc0b0ba954459e2b2868da406a6475a6b424110d1",
+        "state_root_claim": "620291ccbff61efbdc45a9716352a1740d72cf100f6c71b2a2167952b680f5db"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 54,
+       "signature_b64": "uoKNHSQjMRnG3iSMWWpRaELE5JFWzjuO4mJ98noWOR8h/1VvdN0D11KmX+N2KgNtLb01aMuS/BejL8dB//StDA==",
+       "timestamp": 1790477853.9132771,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "5bcc1a9a05e9455e8511024782461a80",
+       "payload": {
+        "prepared_cert_hash": "6ada4c049d4937316ad9e16382c7b14e9beebc0979073c13e85fc116e760ef70",
+        "state_root_claim": "620291ccbff61efbdc45a9716352a1740d72cf100f6c71b2a2167952b680f5db"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 54,
+       "signature_b64": "cpx1Hhtb8EQw3q6b/yqhql2Pmzjzs6Ljk0AI4PuMlJRzp4t7Z4C0Hwnjhw0NuFtL+BKiSwnTvuiidj6H98YjAw==",
+       "timestamp": 1790477853.9193125,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "5498a17ae27eda334f8bd52f6aa62a0b12a60d4c98423cb63bf6abd5ccf2c349",
+    "certificate_hash": "4edb87f3c9aabce6b02579dde9f8dc72aba450c938515029039aa6a9f7e131c1",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "c4237b73d13a4dde6778a0a9110f53b0c8a109eecbbecfae7cfbc19b65a9081d",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "d169ff1673a56bb9d37d8108989d39400e332142553accf78e29685dc784ac1b",
+    "proposal_digest": "10c56c080dde701e7eb6e6e8b996b87f16a640b4ab3e0faa92be9eb9ced4cfe9",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 54,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "z4z6QSiC12h6gwt9JD8+Q2iVACsvG2HzfoMwCADB6BwD4Z+pHzpB+3DX4BZ6wAtABTnDslYsvKNRPPMtxmU7DQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "f293f6a25a86f24877f8ba694fa611ac1ebe4c475614527bddbaf058bb99ed9d",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478753.603,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 10
+     },
+     "resource": "accounts/40",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-pay-0"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "f518d6bd298d7df64a60963df64ec9f270496e24e88387308dbede10461a5d2f",
+  "label": "replay",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "41a5038c767d9032ab42fda1bdfb3ae107fc017e580236d01541219eacc8cae7",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "f293f6a25a86f24877f8ba694fa611ac1ebe4c475614527bddbaf058bb99ed9d",
+      "certificate_id": "2cbb2d3214f558b1258ec8a9a001bd701893d5ebb0815b14d22ab4045a5bf245",
+      "chain_head_after": "5caf11d17a141211257e9f5c94ea4ec8910db94879b1b6b6ba504f9b05270cae",
+      "code": "AUTHORIZATION_REPLAY",
+      "decided_at": 1790477860.952,
+      "decision": "DENY",
+      "detail": "authorization already used (proof 1f53979add65da30)",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "f293f6a25a86f24877f8ba694fa611ac1ebe4c475614527bddbaf058bb99ed9d",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "L47ZR5VhO2RSOtzwLe7wwE4wgqA8ahsxoMfMAUmP/UlamZOZLkWvx08F0ak0vS7mIjI5cw5Gl6vh9/N6/v+yCg==",
+      "proof_hash": "f518d6bd298d7df64a60963df64ec9f270496e24e88387308dbede10461a5d2f",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: AUTHORIZATION_REPLAY: authorization already used (proof 1f53979add65da30)"
+   },
+   "id": 5,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7000,
+   "resource": "accounts/50"
+  },
+  "attack": "ACTION_SUBSTITUTION",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "8cf45da354bd12356b64aa2a201504e726fd73add604f1f57262e40a48816b18",
+  "label": "action-substitution",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "39a0f74bf25d185e085cbcb60bf64d692f165d3beff6c6c379b135afa4f6918a",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "a7fbaa277f15344f0a2974088bd4e532789b0105ff5fc2ca4b258e367739b1b6",
+      "code": "ACTION_SUBSTITUTION",
+      "decided_at": 1790477860.998,
+      "decision": "DENY",
+      "detail": "executed call differs from the consensus-authorized action",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "a4730ed1dc56a7e54d088fc04f64dce388ce1eb3b8d0c0cddf91974d61ade32f",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "7L9mxXKao3J3AV6R3M2Z5GpWuG7c50ELZvT+MqMs9J9m/O8IZSiEeU5f4Qcmaocx4K+Mw+dhNWjA3XiVMTNwBQ==",
+      "proof_hash": "8cf45da354bd12356b64aa2a201504e726fd73add604f1f57262e40a48816b18",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: ACTION_SUBSTITUTION: executed call differs from the consensus-authorized action"
+   },
+   "id": 6,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7,
+   "resource": "accounts/50"
+  },
+  "attack": "ACTION_SUBSTITUTION",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "0499a3f864c13e8c9e7e1c868743ea497fe34dbbc116a8fec9d2da9039f499fa",
+  "label": "tool-substitution",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_read",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "a8d1f0ab2e17542816d770022c13579d702cc11ac58525ea7c4558d756049664",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "253311c4d1963fb9af403f1d853518771d9c4202f55c440d9bb68e5fa6802db4",
+      "code": "ACTION_SUBSTITUTION",
+      "decided_at": 1790477861.045,
+      "decision": "DENY",
+      "detail": "executed call differs from the consensus-authorized action",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "dd583a3ee5e4b68fd23be6027d75ff3491ef27d28d684fcc4f64371fcd831b63",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "zlkLbzDbVORDYAMd/OWFryPx9nZ+jkNIlpMuGxIKXQuOYNzhMvvbo9D3l1biuyhOTplPk6pa4My1fvh+b1/nCQ==",
+      "proof_hash": "0499a3f864c13e8c9e7e1c868743ea497fe34dbbc116a8fec9d2da9039f499fa",
+      "tenant": "tenant-live",
+      "tool": "kv_read"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_read': CAIN-42 Fabric Gate: ACTION_SUBSTITUTION: executed call differs from the consensus-authorized action"
+   },
+   "id": 7,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_read"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 1,
+   "resource": "payroll/1"
+  },
+  "attack": "CAPABILITY_EXCEEDED",
+  "certificate": {
+   "body": {
+    "action_hash": "01f81e50324bc3ed2e0af72770edba8468e755ef1ad581d952c81bc5a91985d9",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 1
+     },
+     "resource": "payroll/1"
+    },
+    "certificate_id": "11638c06b1bc421699aeca661a5734d9b4cd3fed898b03c960ab30b337aaac76",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "a8732a9e35249c3b3958e67ad563f17ce08648748c0f92cacf62610a74ed6e42",
+    "decision_hash": "850a357d23551db03cc7c220400c9bbd7913fd2ba2c135c70640aacb2247c49a",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478755.641,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477856.048,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "9b969025bf9873db5a8c72c84635a203618caa1856ef4be079f7b5f52bb94cd3",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 58,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "b81ae447aa174bb6e30c7f295c471fde547c2a03250ee06e398eb11afd93822a",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "dc7bb3ef09884a63927e735a792070dd",
+       "payload": {
+        "prepared_cert_hash": "fb842cf3669e67f9abb07613cbd34018ddc2f9d6bf085169dd69b3cdcc1103e1",
+        "state_root_claim": "91e19b2a318275b83c6b6dc27b9978b0b7d047b97d81db646f45e863ad4aa452"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "9b969025bf9873db5a8c72c84635a203618caa1856ef4be079f7b5f52bb94cd3",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 58,
+       "signature_b64": "0UiNHkA/X6uvJSlLKGWhJuqkJxvT7G1VbVx89zHju9jLHYyKjGFbsXU82kLLlaT6YI4LKTxcDRfoPkZI3HnJCQ==",
+       "timestamp": 1790477855.7896962,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "0eff56354b294a12a7e75752efe3a72b",
+       "payload": {
+        "prepared_cert_hash": "3eefb287d13d2fbc11c0d2c2c50c7aaa954581ae4d9a8a5ab6e10323b2b1a029",
+        "state_root_claim": "91e19b2a318275b83c6b6dc27b9978b0b7d047b97d81db646f45e863ad4aa452"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "9b969025bf9873db5a8c72c84635a203618caa1856ef4be079f7b5f52bb94cd3",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 58,
+       "signature_b64": "XSlYj6yF9OphDnIAIlq3L0JrfPRSy+tQXygP0MHcTWkTgW5aARMZKuh2tpKfxqT5A5j6byELiOhAN3IYor05AQ==",
+       "timestamp": 1790477855.7906704,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "70557893a95c40ef84880a3e89e15b66",
+       "payload": {
+        "prepared_cert_hash": "d90f4d48ca6f79c0002b270befbbf7468973e579c87f40e94bb7844ca063b9c8",
+        "state_root_claim": "91e19b2a318275b83c6b6dc27b9978b0b7d047b97d81db646f45e863ad4aa452"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "9b969025bf9873db5a8c72c84635a203618caa1856ef4be079f7b5f52bb94cd3",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 58,
+       "signature_b64": "6NT3yGv6pACSxGWqpWvp4a/owmKyEJswGLb0sMtoisoiCUYn+Cny5qgQK283ABLcdc9ydbG9YQx9mKhT6+2sBA==",
+       "timestamp": 1790477855.7873285,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "b81ae447aa174bb6e30c7f295c471fde547c2a03250ee06e398eb11afd93822a",
+    "certificate_hash": "a8732a9e35249c3b3958e67ad563f17ce08648748c0f92cacf62610a74ed6e42",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "850a357d23551db03cc7c220400c9bbd7913fd2ba2c135c70640aacb2247c49a",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "c7a0e49c9580c69c596a228457ef6403de6acd8116bded52144aece8fbe05c89",
+    "proposal_digest": "9b969025bf9873db5a8c72c84635a203618caa1856ef4be079f7b5f52bb94cd3",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 58,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "f672uI8geW+tks1QUjYV1qUzQPF2GH5Y6Tuddr15sIVX+dz65pziWQIlH5MJmmhjtEU78i+aHFKZiM6CC0lSAQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "01f81e50324bc3ed2e0af72770edba8468e755ef1ad581d952c81bc5a91985d9",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478755.641,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 1
+     },
+     "resource": "payroll/1",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-escalate"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "6cda28a715e13f45d1527329a4427bad86def1d8f17f67fc20535d44961f4a66",
+  "label": "capability-escalation",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "7e87abee0f2e4a769c6c3a3f031b2cb4d455ead48e20410da7358dac9c7d8c1a",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "01f81e50324bc3ed2e0af72770edba8468e755ef1ad581d952c81bc5a91985d9",
+      "certificate_id": "11638c06b1bc421699aeca661a5734d9b4cd3fed898b03c960ab30b337aaac76",
+      "chain_head_after": "2bba15a1da9d2ade15a5a290ae5b60a52497a38d2a169935da2643a3cbea5057",
+      "code": "CAPABILITY_EXCEEDED",
+      "decided_at": 1790477861.098,
+      "decision": "DENY",
+      "detail": "kv_write on 'payroll/1' outside scope 'kv_write:accounts/'",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "01f81e50324bc3ed2e0af72770edba8468e755ef1ad581d952c81bc5a91985d9",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "WSKzjObvKJrFEJkwzWqLKjeiYAkcbiPrbe/amvNNKTyUDP+zn/boxVv7TMX8BdCHJuTAGNU30LGez0EImbFfBQ==",
+      "proof_hash": "6cda28a715e13f45d1527329a4427bad86def1d8f17f67fc20535d44961f4a66",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: CAPABILITY_EXCEEDED: kv_write on 'payroll/1' outside scope 'kv_write:accounts/'"
+   },
+   "id": 8,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:intruder",
+  "arguments": {
+   "amount": 7,
+   "resource": "accounts/50"
+  },
+  "attack": "IDENTITY_SUBSTITUTION",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "8d16b0276bdbdcf1a1e8987f1fec5c2e0af3fd35d3bb9f22a701e5908a0802e9",
+  "label": "identity-substitution",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "a78fb1ab59049d0f3e244fd0e08093170399aa5b0fc0d871cd645bc7728642ac",
+     "gate_proof": {
+      "actor": "agent:intruder",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "06ff76b5a83d0c948b327d5e1ab5fbbf2b83450b6b2d51ab50524668a78af77d",
+      "code": "IDENTITY_SUBSTITUTION",
+      "decided_at": 1790477861.166,
+      "decision": "DENY",
+      "detail": "caller is not the authorized identity",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "lZXSX2e3XW0u7PXsErL35tsy+4A7GNfgX/j/WpolohNG5wxY2x1hWHr6ODIvZ6YBca+ApQiqewQzHCcBkKTUAQ==",
+      "proof_hash": "8d16b0276bdbdcf1a1e8987f1fec5c2e0af3fd35d3bb9f22a701e5908a0802e9",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: IDENTITY_SUBSTITUTION: caller is not the authorized identity"
+   },
+   "id": 9,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7,
+   "resource": "accounts/50"
+  },
+  "attack": "SECURITY_CONTEXT_CHANGED",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "9fa3250a639a342e057743c270bc313143eb3dc87dfd7e218c1cb29040d0c35d",
+  "label": "context-drift",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "bed493e8cd07cfdeb575075693c5ac2076b465ad1a868b8c490cc47da70729aa",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorized_security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "bfd2d6e525c5cafc4b173fc9995ffb74921b2976b96c2adef18e698f80998e91",
+      "changed_fields": [
+       "trust_state"
+      ],
+      "code": "SECURITY_CONTEXT_CHANGED",
+      "decided_at": 1790477861.209,
+      "decision": "DENY",
+      "detail": "context changed since consensus: ['trust_state']",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "execution_security_context_hash": "414a48addedf13db36d94d59ac3f65011d3bb30eb5391979623cdc51633bd13c",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "W9ToEISWzx8GCUgBESAVec0yXS7Bs1ruduCGjANljfgXSwesVBJvQveBPCzbiLPQcQrXK6/cLCb085jUyjLkAw==",
+      "proof_hash": "9fa3250a639a342e057743c270bc313143eb3dc87dfd7e218c1cb29040d0c35d",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: SECURITY_CONTEXT_CHANGED: context changed since consensus: ['trust_state']"
+   },
+   "id": 10,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7,
+   "resource": "accounts/50"
+  },
+  "attack": "CERTIFICATE_INVALID",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "bb6d663b60f5ad33eaf707e431c84a1e8a2ce18c2cdcdefd7e0aef6c1a73e91d",
+  "label": "forged-qc",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "50296a2067c84d06976177add5c119b7e941fa6c05053029acb093f15a6a0784",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "e93188870f35fcae37cafb4426d8a485fb41ad41df4d71efdb25471966d8111f",
+      "code": "CERTIFICATE_INVALID",
+      "decided_at": 1790477861.277,
+      "decision": "DENY",
+      "detail": "consensus certificate: signature_set: vote 'cain-mr2-node-1': signature of 'cain-mr2-node-1' does not verify against the verifier's key",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "Owo1rX33ue+XWCljmk4YsaXPH58RYzHpYT/xtDxQC5PtyDsC01tzXoi80bBsNK8gFrGQ84zjmDpyJVRqWzhvAg==",
+      "proof_hash": "bb6d663b60f5ad33eaf707e431c84a1e8a2ce18c2cdcdefd7e0aef6c1a73e91d",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: CERTIFICATE_INVALID: consensus certificate: signature_set: vote 'cain-mr2-node-1': signature of 'cain-mr2-node-1' does not verify against the verifier's key"
+   },
+   "id": 11,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7,
+   "resource": "accounts/50"
+  },
+  "attack": "CERTIFICATE_INVALID",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "a6cb919a84740a4a8556e956ced7cbdddef123d2b4561550e5f5cc2499b094d8",
+  "label": "forged-body",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "8013854773568116c8483d2a0ddeacf876ade64eb5deae5cf12f59e927588e6f",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "70a39686b4813705db500311bb7fd3250cfef8965eb14d199d77b90519b3b3f7",
+      "code": "CERTIFICATE_INVALID",
+      "decided_at": 1790477861.352,
+      "decision": "DENY",
+      "detail": "body field scope does not match the committed request/certificate",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "jowW9EvdJg4KE6UMR1zCj19ZsxsIxqazlhTGvf57g68jipfqYZAIVTztY6rDYQ6MMA30ILLT80Iz51Yg/L+6Dg==",
+      "proof_hash": "a6cb919a84740a4a8556e956ced7cbdddef123d2b4561550e5f5cc2499b094d8",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: CERTIFICATE_INVALID: body field scope does not match the committed request/certificate"
+   },
+   "id": 12,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7000,
+   "resource": "accounts/50"
+  },
+  "attack": "CERTIFICATE_INVALID",
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7000
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "5aa300fc6da080ad55e9bfa0308bed47b70330614917083700d0e8b75859152e",
+  "label": "post-consensus-mutation",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "e9957d31b4c18cb18b4c25a5d0110adeafc21e527320e6b2bc475fb8809e111f",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+      "chain_head_after": "dd200316ecf436bcf284d07a8d5c3573dc30860e2130134d11f3ed0db5c6de44",
+      "code": "CERTIFICATE_INVALID",
+      "decided_at": 1790477861.408,
+      "decision": "DENY",
+      "detail": "body field authorized_action does not match the committed request/certificate",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "a4730ed1dc56a7e54d088fc04f64dce388ce1eb3b8d0c0cddf91974d61ade32f",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "9FFtoGLaNWkR9NoQiEmEWFEVUow4y39YL5Kp89XyZx6q674Dcklrl7W9sfnStPrN8jk+pAbamfDJDm9HTYuNBg==",
+      "proof_hash": "5aa300fc6da080ad55e9bfa0308bed47b70330614917083700d0e8b75859152e",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: CERTIFICATE_INVALID: body field authorized_action does not match the committed request/certificate"
+   },
+   "id": 13,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 3,
+   "resource": "accounts/60"
+  },
+  "attack": "CERTIFICATE_INVALID",
+  "certificate": {
+   "body": {
+    "action_hash": "d53761a390d261e21fe2e345706339e2fbd9b2fd4528005fccbdb7b010a1b1eb",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 3
+     },
+     "resource": "accounts/60"
+    },
+    "certificate_id": "0ab21bb2cbd2bf9e20332d264a15aa5c8ff4caaad2256e1b805e9799e6de0a81",
+    "cluster_id": "cain-mr-01",
+    "consensus_certificate_hash": "fac5a42ec542dc74a6f141a1071c67f76dc423ca4dc50e45c9b87c57b63522de",
+    "decision_hash": "7c0af239ab98901e34fc57585ca2267dabdad5c59a3efab8bf03cfffaafba3da",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478757.107,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477860.395,
+    "issuer": "cain-mr-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "04c7072a6c5c33884b14e5a67b70e256fab1345c6ad7b1a13dfca47528036578",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 3420,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 22
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "f7ecf307bc9feea4fa8f258a344de3d21d70ee45404e244838ae29e697a57ade",
+     "individual_signatures": {
+      "cain-mr-node-2": {
+       "cluster_id": "cain-mr-01",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "6c6628eab33849eea40de8723b2bfad6",
+       "payload": {
+        "prepared_cert_hash": "6d90c84a6ce5a98f11398cf711067b79b07068b321a5a362f654f14970cce29a",
+        "state_root_claim": "f2777d366fc9a17168f1a9a073604339ebb62e2e2e8326add9929574d24d59d5"
+       },
+       "public_key_b64": "riT7vpUegPEUR8orAqgcpEpdY8YI2mGYXHdkIpju3KE=",
+       "request_digest": "04c7072a6c5c33884b14e5a67b70e256fab1345c6ad7b1a13dfca47528036578",
+       "sender_id": "cain-mr-node-2",
+       "sequence": 3420,
+       "signature_b64": "GberHC6avobWfzmE983I1tnlhu4zr+qCAocsRYlbkuFIX6aTk1KYUXes+Y5kH2Y5Upi0Ntt+WsedqPV3usQxBA==",
+       "timestamp": 1790477857.357065,
+       "view": 22
+      },
+      "cain-mr-node-3": {
+       "cluster_id": "cain-mr-01",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "cd684c66fc3845feab02743834167ca4",
+       "payload": {
+        "prepared_cert_hash": "54578e22f95779cd5d113d7e6ef77b2c49ea0e3eda275a3a6b2b882e0d012059",
+        "state_root_claim": "f2777d366fc9a17168f1a9a073604339ebb62e2e2e8326add9929574d24d59d5"
+       },
+       "public_key_b64": "05ABjKsgxxCqhgfZJ9DtjnDENO8kSd82WqLfrRUq6Qw=",
+       "request_digest": "04c7072a6c5c33884b14e5a67b70e256fab1345c6ad7b1a13dfca47528036578",
+       "sender_id": "cain-mr-node-3",
+       "sequence": 3420,
+       "signature_b64": "+UTxE7CoATmKXuYd1gVtWQrGyhqbyvKKmw0DXIKILKScHjOuTo7hbrtu/xsxPJbma7WnAjlmloPHWnaVEQu5Dw==",
+       "timestamp": 1790477857.3580608,
+       "view": 22
+      },
+      "cain-mr-node-4": {
+       "cluster_id": "cain-mr-01",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "3f2cdf9aba974f65b973f6acf042b71f",
+       "payload": {
+        "prepared_cert_hash": "6d90c84a6ce5a98f11398cf711067b79b07068b321a5a362f654f14970cce29a",
+        "state_root_claim": "f2777d366fc9a17168f1a9a073604339ebb62e2e2e8326add9929574d24d59d5"
+       },
+       "public_key_b64": "QO/JXphJ858ZBu0wpCXTHcskThjkid68PfsfBjHhaZ0=",
+       "request_digest": "04c7072a6c5c33884b14e5a67b70e256fab1345c6ad7b1a13dfca47528036578",
+       "sender_id": "cain-mr-node-4",
+       "sequence": 3420,
+       "signature_b64": "vOXH8QwevMF3DtHBP4ZK1TAMe14LIrtpSainwLVHJxfOYcrz1cQXT0N9UsI/X4z233X/jNCo/ME6ItXViEBADA==",
+       "timestamp": 1790477857.3170488,
+       "view": 22
+      }
+     },
+     "signer_set": [
+      "cain-mr-node-2",
+      "cain-mr-node-3",
+      "cain-mr-node-4"
+     ]
+    },
+    "bundle_hash": "f7ecf307bc9feea4fa8f258a344de3d21d70ee45404e244838ae29e697a57ade",
+    "certificate_hash": "fac5a42ec542dc74a6f141a1071c67f76dc423ca4dc50e45c9b87c57b63522de",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-01",
+    "configuration_hash": "51eb143f53b9e31506f7ecc1dd562a9120f56fe7b60f1b5b7338afadb06a3dd4",
+    "decision_hash": "7c0af239ab98901e34fc57585ca2267dabdad5c59a3efab8bf03cfffaafba3da",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "b0038f475fdb9d830ef4fdd2561d195ce7c3d0b7e638c4ee35da7a9df821992c",
+    "proposal_digest": "04c7072a6c5c33884b14e5a67b70e256fab1345c6ad7b1a13dfca47528036578",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 3420,
+    "signer_set": [
+     "cain-mr-node-2",
+     "cain-mr-node-3",
+     "cain-mr-node-4"
+    ],
+    "view": 22
+   },
+   "issuer_signature_b64": "a+7wv4X4Pvlbiu1CI+0gdaTJ6/cN6gtvmMdPfP/6qG6inJNbVYwKEVtb90mvEVI2V+a0ymlPVEfFv3yaKPVnDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d53761a390d261e21fe2e345706339e2fbd9b2fd4528005fccbdb7b010a1b1eb",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478757.107,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 3
+     },
+     "resource": "accounts/60",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-other-cluster"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "19ebcbf431e10bf020f4f6619bcbf765e6a08270dc6b8169f27a6a0dfa44b84e",
+  "label": "cross-cluster-certificate",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "2fcf3ebf466089581ceb54613db0aa4c897c84f0e6b56084cc0617851fe5c233",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "d53761a390d261e21fe2e345706339e2fbd9b2fd4528005fccbdb7b010a1b1eb",
+      "certificate_id": "0ab21bb2cbd2bf9e20332d264a15aa5c8ff4caaad2256e1b805e9799e6de0a81",
+      "chain_head_after": "fa0eddf588542a3c183c2e5908c2e4ab1a3c19d2e272783f78a1859fdb6eea7a",
+      "code": "CERTIFICATE_INVALID",
+      "decided_at": 1790477861.459,
+      "decision": "DENY",
+      "detail": "consensus certificate: configuration: cluster 'cain-mr-01' != 'cain-mr-02'",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "d53761a390d261e21fe2e345706339e2fbd9b2fd4528005fccbdb7b010a1b1eb",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "bNuapt4+caVLfKWRDeyLGgBv8WphSrc3fp5YdlDauLbNaQZHdcg1vuiV6DItGPZ/QCTwE39YUCPFn/Y+ddZTAA==",
+      "proof_hash": "19ebcbf431e10bf020f4f6619bcbf765e6a08270dc6b8169f27a6a0dfa44b84e",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: CERTIFICATE_INVALID: consensus certificate: configuration: cluster 'cain-mr-01' != 'cain-mr-02'"
+   },
+   "id": 14,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 1,
+   "resource": "accounts/51"
+  },
+  "attack": "NO_AUTHORIZATION",
+  "certificate": null,
+  "forwarded": false,
+  "gate_proof_hash": "505ee3f39ef0521012ac694d37e66b495bad21de0a38e88bb82eca158eb905c9",
+  "label": "no-authorization",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "77a32d367559cb0b70d7b40ba8fcf5bf52138b5e28ed9d412df5745697213ae2",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": null,
+      "certificate_id": null,
+      "chain_head_after": "fd8e06b7d44c1f74e0fa2f4dedd8b64c5a043f2c8f11635db566dc0e4d160538",
+      "code": "NO_AUTHORIZATION",
+      "decided_at": 1790477861.498,
+      "decision": "DENY",
+      "detail": "tool call carries no consensus authorization certificate",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "a38126fd2fd085436ba320dd8d42b3fa73055c83e70e1fe4a419b28fdfd30bdc",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "+ycFivm8ufC5kpJJsSLHUzjxu+V6KLNzcO2kNIfa6yT0ZvuZch2TFp80X3MU4fBTpg5BsK3Kx8fMS/Exdbb1BQ==",
+      "proof_hash": "505ee3f39ef0521012ac694d37e66b495bad21de0a38e88bb82eca158eb905c9",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: NO_AUTHORIZATION: tool call carries no consensus authorization certificate"
+   },
+   "id": 15,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 1,
+   "resource": "accounts/99"
+  },
+  "attack": "AUTHORIZATION_EXPIRED",
+  "certificate": {
+   "body": {
+    "action_hash": "5adee8e6055e51ce264e9043c054593e11fc6d3e1cf241d08781647ca37d6460",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 1
+     },
+     "resource": "accounts/99"
+    },
+    "certificate_id": "aade0e85651d4c8509f3632b745ef6b752ce77b1cdbf55100ad06cbbfcab0c6d",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "bdf7382c36291665b3373f106b6e03bdc64e97a7ee917c544d3c586a289a843a",
+    "decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790477876.058,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477856.483,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "5fd651155f38bc43e818d6890419b2d939de188a09b38490382bc26b94f825db",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 59,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "8c62037770643e5855405eff710c11519fe869814a2475c28aec6a067e58eca1",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "53f74d1da6304e628f977ef857622b35",
+       "payload": {
+        "prepared_cert_hash": "5a6f4a8cfafeb87368c03987b617966b144dbc851057efad368f72207b1f1708",
+        "state_root_claim": "0bad998d428a1e5ea7d494a4e36bb6223bd714824e1700727b4bcc48ad3c13f2"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "5fd651155f38bc43e818d6890419b2d939de188a09b38490382bc26b94f825db",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 59,
+       "signature_b64": "jXYNFFCUoWvmIRPI4LgCsOR4eii2MjHxyzy77sjexOdBtrAxwEv31s4W3jGSLMyykN//KxxfV6rapkmIEtyyBQ==",
+       "timestamp": 1790477856.2042992,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "7f29c05f7ddf4cd2ad7aaa0b7affe7ee",
+       "payload": {
+        "prepared_cert_hash": "4f4192d80e21a1ccce39123c00df66d294d29367ac0d5ba3e24095b34fef9ed4",
+        "state_root_claim": "0bad998d428a1e5ea7d494a4e36bb6223bd714824e1700727b4bcc48ad3c13f2"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "5fd651155f38bc43e818d6890419b2d939de188a09b38490382bc26b94f825db",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 59,
+       "signature_b64": "TqGD1ObumcQfbaRpRxP75k4e3C9BpbTgKBbXm68lt4oRKyaDQMaYHdYR0Y3yM6gMNMkqMEYCbZHVaTesyruHDg==",
+       "timestamp": 1790477856.2139087,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "7c366b42373f4a949fe7f197d7432a3e",
+       "payload": {
+        "prepared_cert_hash": "076e2c00cff1668a99723ff581374cb4fd548c685a7f813605996355345b9cfd",
+        "state_root_claim": "0bad998d428a1e5ea7d494a4e36bb6223bd714824e1700727b4bcc48ad3c13f2"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "5fd651155f38bc43e818d6890419b2d939de188a09b38490382bc26b94f825db",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 59,
+       "signature_b64": "XOalBXXL+ksEK+33qN5igyqkUBJ8RryiGDhGTPsvDxOdvBkn9Xo9JzoVFCi845l2zAnLFWN13EYyjM9L/b4oBg==",
+       "timestamp": 1790477856.2168026,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "8c62037770643e5855405eff710c11519fe869814a2475c28aec6a067e58eca1",
+    "certificate_hash": "bdf7382c36291665b3373f106b6e03bdc64e97a7ee917c544d3c586a289a843a",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "850a357d23551db03cc7c220400c9bbd7913fd2ba2c135c70640aacb2247c49a",
+    "proposal_digest": "5fd651155f38bc43e818d6890419b2d939de188a09b38490382bc26b94f825db",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 59,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "64KO7E/AxLKnT07hcSsNntTUOnIQIm/hq94UvwAV3lxMcCZHvOpfPFqPIgYAnzWtL5JxNu76ukU3+CZIjwztBA==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "5adee8e6055e51ce264e9043c054593e11fc6d3e1cf241d08781647ca37d6460",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790477876.058,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 1
+     },
+     "resource": "accounts/99",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-expiring"
+   }
+  },
+  "forwarded": false,
+  "gate_proof_hash": "52d38b4f2630b825f088ebda78487ae1f64c71356613a24e06439aa58d46501d",
+  "label": "expired",
+  "mcp_response": {
+   "error": {
+    "code": -32000,
+    "data": {
+     "action": "kv_write",
+     "blast_radius": "LOCAL_RESOURCE",
+     "decision": "DENIED",
+     "enforcement": "BLOCKED_AT_BOUNDARY",
+     "evidence_digest": "85969978a42a3c482e06812fd0236f5bfdd49dc6efd14b2e2850e9fe661e5f8f",
+     "gate_proof": {
+      "actor": "agent:treasury-bot",
+      "authorized_action_hash": "5adee8e6055e51ce264e9043c054593e11fc6d3e1cf241d08781647ca37d6460",
+      "certificate_id": "aade0e85651d4c8509f3632b745ef6b752ce77b1cdbf55100ad06cbbfcab0c6d",
+      "chain_head_after": "2e840ced1dee654207abe65294a06f8504c99ea6f71acda3f4ecc887d85196cc",
+      "code": "AUTHORIZATION_EXPIRED",
+      "decided_at": 1790477877.091,
+      "decision": "DENY",
+      "detail": "authorization expired",
+      "domain": "CAIN42/MCPGATE/DENIAL/v1",
+      "executed_action_hash": "5adee8e6055e51ce264e9043c054593e11fc6d3e1cf241d08781647ca37d6460",
+      "gate_id": "mcpgate-live-cain-mr-02",
+      "gate_public_key_b64": "5FPumTdKpQub3G2dNWHbe68nwInXcVmiSr92o2yVF4s=",
+      "gate_signature_b64": "R9Ctx9m6H1KHLiIag3vcxSegPBbIjOhpEs9XQ5PQuN2/iyz74WWdACKG5MNbDTJyLqDQkjRAewma42TuQzUzDw==",
+      "proof_hash": "52d38b4f2630b825f088ebda78487ae1f64c71356613a24e06439aa58d46501d",
+      "tenant": "tenant-live",
+      "tool": "kv_write"
+     },
+     "risk_level": "LOW"
+    },
+    "message": "CAIN Trust Fabric DENIED execution of 'kv_write': CAIN-42 Fabric Gate: AUTHORIZATION_EXPIRED: authorization expired"
+   },
+   "id": 16,
+   "jsonrpc": "2.0"
+  },
+  "tool": "kv_write"
+ },
+ {
+  "actor": "agent:treasury-bot",
+  "arguments": {
+   "amount": 7,
+   "resource": "accounts/50"
+  },
+  "attack": null,
+  "certificate": {
+   "body": {
+    "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50"
+    },
+    "certificate_id": "397e8531c54061e3fcdd381fba8cf64e1153d5f02265a93d7596e01580967fb4",
+    "cluster_id": "cain-mr-02",
+    "consensus_certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1790478756.495,
+    "identity": {
+     "client_id": "agent:treasury-bot",
+     "identity_hash": "sha256:agent-key-1"
+    },
+    "issued_at": 1790477857.092,
+    "issuer": "cain-mr2-node-3",
+    "policy_hash": "sha256:policy-v3",
+    "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "risk_state_hash": "sha256:risk-LOW",
+    "scope": "kv_write:accounts/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "2b07043f2c81d88b2a67bf2464eed58d300f26c806c8008c005ba9885c7f5c92",
+    "sequence": 60,
+    "trust_state_hash": "sha256:trust-HIGH-e12",
+    "view": 5
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+     "individual_signatures": {
+      "cain-mr2-node-1": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "04a7957b994d4f61a33d1bef0471862e",
+       "payload": {
+        "prepared_cert_hash": "8d70a17e99f7198d7fad3ce760d9d74b7714f081177c0c7f647ad713210618b1",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 60,
+       "signature_b64": "DVnQx8b3tyi53qg1w0Jh4ekcamwB8VQzgOeS3JDjdgrlk7lcAl378OWJOUXwPYmFQyh2LY+RAgpNNeSHLfxxBA==",
+       "timestamp": 1790477856.6838114,
+       "view": 5
+      },
+      "cain-mr2-node-2": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "c4ef6ebc96bd40999a2ea81d8844903d",
+       "payload": {
+        "prepared_cert_hash": "8a948fa22122528ebf0ab6343ba4e2b8c97537bea47e2ecc3615dcfc6c40feb4",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-2",
+       "sequence": 60,
+       "signature_b64": "80Ioy8s6I+Q7qmtX/WxRq438brJx7He8xJWxxtiYgXVSqpIMLKOusJSooGlUDZ/JxiV+yuDuCFwQ353BE/VBCA==",
+       "timestamp": 1790477856.6691155,
+       "view": 5
+      },
+      "cain-mr2-node-3": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "COMMIT",
+       "nonce": "db1ed638c2a345669c0cc3dd5fd1e4ee",
+       "payload": {
+        "prepared_cert_hash": "f18c75c9474c6e4801c591150c501f7f0045783f415907c22a7b639cabef0c2d",
+        "state_root_claim": "1394503bae3b808b383dd0d4f5abd4009fd22d29d8a933cba218854f69314f42"
+       },
+       "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+       "request_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+       "sender_id": "cain-mr2-node-3",
+       "sequence": 60,
+       "signature_b64": "BIXxp71xZwmGhtIII9ZCiYxr3/Tr+CMPHbdOguRrSWjKyNWegke+xbB0YXBppCEDv78AfPQ+eIL4kwVDmIqmBw==",
+       "timestamp": 1790477856.6552064,
+       "view": 5
+      }
+     },
+     "signer_set": [
+      "cain-mr2-node-1",
+      "cain-mr2-node-2",
+      "cain-mr2-node-3"
+     ]
+    },
+    "bundle_hash": "096488f5062f83e07fac3a990f7e16378f9df4e25a6ed8e71dc0787a9834c898",
+    "certificate_hash": "b28e8e747c484ee2638b6e1fa96749e38463978bb2827552857702532cdd01bc",
+    "certificate_type": "COMMIT_QC",
+    "cluster_id": "cain-mr-02",
+    "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+    "decision_hash": "2c68c0b33d95edab7cc2dc8057e267644bcf4cd264158e8bac4953a786605830",
+    "epoch": 1,
+    "leader_proposal": null,
+    "leader_proposal_digest": null,
+    "parent_decision_hash": "2006393bd1849edb8fd6756691584e985b65959f2b27454382b104bb13391d79",
+    "proposal_digest": "936b0d7b5785bbb472a06e35577063b5299516ad8baf466fa1059184a593af2a",
+    "quorum": 3,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 60,
+    "signer_set": [
+     "cain-mr2-node-1",
+     "cain-mr2-node-2",
+     "cain-mr2-node-3"
+    ],
+    "view": 5
+   },
+   "issuer_signature_b64": "Splw5RNPJfcXXORjIgtA2DASFdhjFZidnltcH6TIP0gwPPJ4E5EaT8mlvcfxcX6wBomzV7RENxG8ND50Pp0sDQ==",
+   "request": {
+    "client_id": "agent:treasury-bot",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "d62209aebb8b31898f5b2d906f1f2ad3a1a8c06313f0ab957d6efafe407d07a7",
+      "authorization_scope": "kv_write:accounts/",
+      "expires_at": 1790478756.495,
+      "identity_hash": "sha256:agent-key-1",
+      "policy_hash": "sha256:policy-v3"
+     },
+     "data": {
+      "amount": 7
+     },
+     "resource": "accounts/50",
+     "security_context": {
+      "agent_identity": "sha256:agent-key-1",
+      "attestation": "sha256:attest-7",
+      "authorization_scope": "kv_write:accounts/",
+      "configuration": "cfg-1",
+      "epoch": "1",
+      "policy": "sha256:policy-v3",
+      "risk_state": "sha256:risk-LOW",
+      "trajectory_state": "sha256:traj-ok",
+      "trust_state": "sha256:trust-HIGH-e12"
+     }
+    },
+    "request_id": "live20260927T025732-sub"
+   }
+  },
+  "execution_proof_hash": "0bb796e81e1eeb6678db9ae01c15a5d3aecd7b65b40f4cfc5e58cd9d617386b3",
+  "forwarded": true,
+  "gate_proof_hash": "5b790ee50b9ef3f23c1815586cd157f45df3e968e930bfb0286e29518936b40b",
+  "label": "rightful-use-after-attacks",
+  "mcp_response": {
+   "id": 17,
+   "jsonrpc": "2.0",
+   "result": {
+    "_cain_attestation": {
+     "authorization_verified": true,
+     "blast_radius": "LOCAL_RESOURCE",
+     "duration_ms": 13.47,
+     "effect_verified": true,
+     "evidence_digest": "d4a91a0cbf88f605d4b132a96ca4c74f87e0cf829815ae44755968b4d0d6e150",
+     "fabric": {
+      "execution_state": "EXECUTED_VERIFIED",
+      "proof_id": "5b790ee50b9ef3f23c1815586cd157f45df3e968e930bfb0286e29518936b40b"
+     },
+     "postcondition_detail": "server state re-read over HTTP matches the call",
+     "postcondition_status": "VERIFIED",
+     "result_digest": "086170518c7c35e3ab55eb8a8690537e17ab444a9a09ed080dbe02fce8b6ee82",
+     "timestamp": "2026-09-27T02:57:57.182412+00:00"
+    },
+    "content": [
+     {
+      "text": "{\"stored\": \"accounts/50\"}",
+      "type": "text"
+     }
+    ]
+   }
+  },
+  "tool": "kv_write"
+ }
+]

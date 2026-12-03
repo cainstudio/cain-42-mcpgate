@@ -1,0 +1,19 @@
+{
+ "final_state": {
+  "accounts/40": {
+   "amount": 10
+  },
+  "accounts/41": {
+   "amount": 20
+  },
+  "accounts/42": {
+   "amount": 30
+  },
+  "accounts/43": {
+   "amount": 40
+  },
+  "accounts/50": {
+   "amount": 7
+  }
+ }
+}

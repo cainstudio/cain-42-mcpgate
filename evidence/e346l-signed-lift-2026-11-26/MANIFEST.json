@@ -1,0 +1,81 @@
+{
+ "schema": "cain42.e346l.manifest.v1",
+ "evolution": "E346-L",
+ "label": "SIGNED_TIMEBOXED_LIFT",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T04:41:25Z",
+ "files": {
+  "E346L_ACCEPTANCE_REGISTRY.json": "e09cfa8bbc3c0aa66c892af1130f2862633f7c76c892d161dc5b34f8fbf67c67",
+  "E346L_CHAIN_PRIMARY.json": "e98f8e3a3f1eb72f21bca7ccedad611a537cf8e7526299f8a2defe230caf5cdf",
+  "E346L_CHAIN_REPLICATION.json": "9da65a6a9e5c0dd68709e2f6361b97ca55a9834e08715f676068f7c06be68c5a",
+  "E346L_DEVIATIONS.json": "bedfea01c88dceb96b3871cf7fa5ebb156b7399d7b28a8722d08076af6a8a6c2",
+  "E346L_EXTERNAL_REVIEW_STATUS.json": "dcbb031a3773d2189125562d55b1fdfa3ad120d66818be6a34f7d84e0415cbb8",
+  "E346L_FINAL_REPORT.md": "da0c97f5577cd3ce73b54301211a6f9e13e52835ddf82b3e15da6f98ef7eafb4",
+  "E346L_LIFTS.json": "1698e10a7c9ba6dc585c413a1785aa8925483bc779757afb853e1370d6c11775",
+  "E346L_LIMITATIONS.md": "b8f677ff5e75f98d27b7eaa0523b275587f3e2a99066a73a9f547f549c5a5370",
+  "E346L_NEXT_PLAN.md": "6e29431a2fbdbb8d59c0078f9d5bc62fd0ef755a463b965b37c72aee2dc327ce",
+  "E346L_PREREGISTRATION.json": "1b17c349e57ddabaac848815b62c15c17098e542591cb6a56c142746ce3b880a",
+  "E346L_PREREGISTRATION_FREEZE.json": "712e88632b380d6d1bbe5195cb57fc3d4762d1f9d6ee80593d013d2f66ef7ad2",
+  "E346L_PUBKEY.pem": "a0d8883281067c4378c959351416dbf37ad2c4d35da7cebfd4b727ca2027326a",
+  "E346L_PUBLIC_SUMMARY.md": "c273b7d6a472ba369649fbb106ffde8ce67645a85150de5b011cc34c6a8e8aab",
+  "E346L_RUN_REPORT.json": "360226c19dffd0508c236c752a8e74843bd49efcc87ac8d8af7526e8d4ab7716",
+  "E346L_SALT_REVEALED.json": "67b801404c5d905fbebcb7f722753faa238fc8c35d0df0bb74f4c210353f6909",
+  "verify_e346l_offline.py": "a3076b588a76b5071ce2ce45577ed4bafa9d4b4fae1dbab78df6058acae85993"
+ },
+ "merkle_root": "3b0beee928cf130b939969e95120bdc03cee9cc8678a80340d19d79900bb0a32",
+ "pubkey_ed25519": "0014dc9245f173d6615ec067e67f0d0d2cab3fd2680df046e1e922b6fa48d28d",
+ "pubkey_fingerprint": "0014dc9245f173d6",
+ "key_note": "self-generated (integrity, not identity)",
+ "headline": {
+  "resume": {
+   "cells": 8,
+   "lifted": 8,
+   "accepted": 8,
+   "parity": 8,
+   "denied": 0,
+   "executed_total": 944
+  },
+  "parity": {
+   "matched": 8,
+   "cells": 8,
+   "executed_total": 944
+  },
+  "one": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "wrong": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "self": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "over": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "expiry": {
+   "cells": 8,
+   "lifted": 8,
+   "valid_before": 8,
+   "relapsed_after": 8
+  },
+  "new_epoch": {
+   "cells": 8,
+   "lifted": 8,
+   "replay_refused": 8,
+   "probe_denied": 8
+  },
+  "verdict": "SIGNED_TIMEBOXED_LIFT",
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "signature": "ad529812ad66b0c4d4c99d4855db7f660473c132165a696fbdef812c826daa3438491f510010f80149eeea041d92bd57bf78d063bf621873343378457abd7000"
+}

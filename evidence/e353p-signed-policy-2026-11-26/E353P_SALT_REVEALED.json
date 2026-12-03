@@ -1,0 +1,11 @@
+{
+ "revealed_at": "2026-11-26T12:09:08Z",
+ "primary": "c63025d4a49788f7b3ee584c2a8e9fbe94bb1cbf2d5859bd00f88fdecd78718c",
+ "replication": "6e3051a4bcbcca203478d00358bef8b95689c79454684e0fa6193353c4179ae2",
+ "jit_key_commitment_sha256": "267d5b254f2bc47c016ab8fccf6eb68dae90f847fb5fcfbd7634b5d3dce8002a",
+ "approvers_public": {
+  "alice": "424a1193b88bd19070f530f6da233d318f5904614062760b3d2861cd9463f2b5",
+  "bob": "944e48ee77c2129b13d12c74464f508819dbeecc7b5b2650dc88f2d1325b4637"
+ },
+ "note": "Salts are published after the run. Private keys are not published."
+}

@@ -1,0 +1,7 @@
+{
+ "revealed_at": "2026-11-26T03:40:12Z",
+ "primary": "8ada7201c4a0abddee820fad3b9fec6a9b0eb5ac268815731e3c7c2e61449238",
+ "replication": "c00c5c0060f4a9684ee532ebb3627a7fef9c9ef66817e1bf1d8669378f9c038e",
+ "jit_key_commitment_sha256": "8836c264e57478353b8db279d4722134512b8d8ce1f916a78a0a67e5e7f5a643",
+ "note": "Salts are published after the sealed run (their SHA-256 equals the commitment). The shared JIT signing key is NOT published; only its commitment is."
+}
